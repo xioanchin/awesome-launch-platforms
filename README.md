@@ -117,27 +117,28 @@ These platforms provide backlinks and consistent referral traffic with strong do
 | 18 | F6S | The global startup platform | Founders, accelerators, investors | 1M+ | Free | 80 | [Link](https://f6s.com) |
 | 19 | Fazier | Startups that matter | Startup founders, early adopters | 70K | Free | 36 | [Link](https://fazier.com) |
 | 20 | FeedMyStartup | Feed your startup ecosystem | Startup founders, entrepreneurs | 90K | Free | 42 | [Link](https://feedmystartup.com) |
-| 21 | Future Tools | The largest directory of AI tools | AI enthusiasts, builders | 400K+ | Free | 65 | [Link](https://futuretools.io) |
-| 22 | Futurepedia | The most comprehensive AI tools directory | AI tool users, tech professionals | 350K+ | Free | 62 | [Link](https://futurepedia.io) |
-| 23 | G2 | The leading software marketplace | Enterprise buyers, CTOs | 4M+ | Paid ($500-5000/mo) | 87 | [Link](https://g2.com) |
-| 24 | GetApp | Business software at the click of a button | Business software buyers | 1M+ | Free | 81 | [Link](https://getapp.com) |
-| 25 | Hackers and Founders | Community for tech founders | Tech founders, engineers | 200K | Free | 55 | [Link](https://hackersandfounders.com) |
-| 26 | Index.co | The startup encyclopedia | Tech companies, investors | 80K | Free | 44 | [Link](https://index.co) |
-| 27 | KillerStartups | Discover innovative startups | Startup news readers, investors | 180K | Free | 52 | [Link](https://killerstartups.com) |
-| 28 | Launch | New product launches | Early adopters, tech enthusiasts | 120K | Free | 45 | [Link](https://launch.co) |
-| 29 | Launching Next | Your next big product discovery | Early adopters, investors | 100K | Free | 46 | [Link](https://launchingnext.com) |
-| 30 | Launching Tomorrow | Where ideas become products | Product hunters, early adopters | 90K | Free | 43 | [Link](https://launchingtomorrow.com) |
-| 31 | Launching.io | Product launches for everyone | Entrepreneurs, builders | 110K | Free | 47 | [Link](https://launching.io) |
-| 32 | Makerlog | Built in public, together | Makers, builders, solopreneurs | 200K | Free | 54 | [Link](https://getmakerlog.com) |
-| 33 | MicroLaunch | Micro-SaaS marketplace | Micro-SaaS builders, indie makers | 70K | Free | 39 | [Link](https://microlaunch.net) |
-| 34 | Peerlist | Your professional identity | Tech professionals, builders | 250K | Free | 56 | [Link](https://peerlist.io) |
-| 35 | PitchWall | Startup pitch & feedback platform | Founders, investors | 60K | Free | 37 | [Link](https://pitchwall.co) |
-| 36 | PromoteHour | Promote your startup like a pro | Startup marketers, founders | 50K | Paid ($39-129/mo) | 34 | [Link](https://promotehour.com) |
-| 37 | SaaS Genius | SaaS software comparison platform | SaaS buyers, B2B buyers | 300K | Free | 58 | [Link](https://saasgenius.com) |
-| 38 | SaaS Hub | Find the right SaaS for you | SaaS seekers, business leaders | 350K | Free | 60 | [Link](https://saashub.com) |
-| 39 | SaaS Mag | The SaaS industry magazine | SaaS professionals, founders | 200K | Free | 51 | [Link](https://saasmag.com) |
-| 40 | SaaS Products | Discover SaaS products | SaaS buyers, business leaders | 280K | Free | 57 | [Link](https://saasproducts.com) |
-| 41 | SaaSCity | Launch on a live isometric city map | SaaS founders, indie hackers | 208 | Free | 46 | [Link](https://saascity.io) |
+| 21 | Findstack | Compare business software by reviews, pricing and features | B2B software buyers, SaaS makers | - | Free/Paid | - | [Link](https://www.findstack.com/products/add/new) |
+| 22 | Future Tools | The largest directory of AI tools | AI enthusiasts, builders | 400K+ | Free | 65 | [Link](https://futuretools.io) |
+| 23 | Futurepedia | The most comprehensive AI tools directory | AI tool users, tech professionals | 350K+ | Free | 62 | [Link](https://futurepedia.io) |
+| 24 | G2 | The leading software marketplace | Enterprise buyers, CTOs | 4M+ | Paid ($500-5000/mo) | 87 | [Link](https://g2.com) |
+| 25 | GetApp | Business software at the click of a button | Business software buyers | 1M+ | Free | 81 | [Link](https://getapp.com) |
+| 26 | Hackers and Founders | Community for tech founders | Tech founders, engineers | 200K | Free | 55 | [Link](https://hackersandfounders.com) |
+| 27 | Index.co | The startup encyclopedia | Tech companies, investors | 80K | Free | 44 | [Link](https://index.co) |
+| 28 | KillerStartups | Discover innovative startups | Startup news readers, investors | 180K | Free | 52 | [Link](https://killerstartups.com) |
+| 29 | Launch | New product launches | Early adopters, tech enthusiasts | 120K | Free | 45 | [Link](https://launch.co) |
+| 30 | Launching Next | Your next big product discovery | Early adopters, investors | 100K | Free | 46 | [Link](https://launchingnext.com) |
+| 31 | Launching Tomorrow | Where ideas become products | Product hunters, early adopters | 90K | Free | 43 | [Link](https://launchingtomorrow.com) |
+| 32 | Launching.io | Product launches for everyone | Entrepreneurs, builders | 110K | Free | 47 | [Link](https://launching.io) |
+| 33 | Makerlog | Built in public, together | Makers, builders, solopreneurs | 200K | Free | 54 | [Link](https://getmakerlog.com) |
+| 34 | MicroLaunch | Micro-SaaS marketplace | Micro-SaaS builders, indie makers | 70K | Free | 39 | [Link](https://microlaunch.net) |
+| 35 | Peerlist | Your professional identity | Tech professionals, builders | 250K | Free | 56 | [Link](https://peerlist.io) |
+| 36 | PitchWall | Startup pitch & feedback platform | Founders, investors | 60K | Free | 37 | [Link](https://pitchwall.co) |
+| 37 | PromoteHour | Promote your startup like a pro | Startup marketers, founders | 50K | Paid ($39-129/mo) | 34 | [Link](https://promotehour.com) |
+| 38 | SaaS Genius | SaaS software comparison platform | SaaS buyers, B2B buyers | 300K | Free | 58 | [Link](https://saasgenius.com) |
+| 39 | SaaS Hub | Find the right SaaS for you | SaaS seekers, business leaders | 350K | Free | 60 | [Link](https://saashub.com) |
+| 40 | SaaS Mag | The SaaS industry magazine | SaaS professionals, founders | 200K | Free | 51 | [Link](https://saasmag.com) |
+| 41 | SaaS Products | Discover SaaS products | SaaS buyers, business leaders | 280K | Free | 57 | [Link](https://saasproducts.com) |
+| 42 | SaaSCity | Launch on a live isometric city map | SaaS founders, indie hackers | 208 | Free | 46 | [Link](https://saascity.io) |
 
 ---
 
