@@ -18,11 +18,11 @@
   "mcp_url": null,
   "api_docs_url": null,
   "tips": "",
-  "status": "active",
-  "http_status": 200,
+  "status": "degraded",
+  "http_status": 403,
   "dns_ok": true,
   "ssl_expires_at": "2027-01-31",
   "open_pagerank": null,
   "consecutive_failures": 0,
-  "last_verified": "2026-12-13"
+  "last_verified": "2026-12-14"
 }

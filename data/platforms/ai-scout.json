@@ -19,10 +19,10 @@
   "api_docs_url": null,
   "tips": "",
   "status": "degraded",
-  "http_status": null,
+  "http_status": 520,
   "dns_ok": true,
-  "ssl_expires_at": null,
+  "ssl_expires_at": "2027-02-09",
   "open_pagerank": null,
-  "consecutive_failures": 1,
-  "last_verified": "2026-12-13"
+  "consecutive_failures": 2,
+  "last_verified": "2026-12-14"
 }
