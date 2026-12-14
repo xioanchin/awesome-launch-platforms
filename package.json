@@ -1,0 +1,16 @@
+{
+  "name": "awesome-launch-platforms",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Structured, health-verified list of platforms to launch your startup, SaaS, AI tool, or dev tool.",
+  "scripts": {
+    "validate": "node scripts/build-readme.mjs --validate-only",
+    "build": "node scripts/build-readme.mjs",
+    "check-health": "node scripts/check-health.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

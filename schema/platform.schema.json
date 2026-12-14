@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Launch Platform Entry",
+  "type": "object",
+  "required": ["name", "slug", "tier", "tagline", "primary_audience", "mau", "cost", "url", "submit_url", "submission_type", "status"],
+  "properties": {
+    "name": { "type": "string", "minLength": 1 },
+    "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "tier": {
+      "type": "string",
+      "enum": ["featured", "tier-1", "tier-2", "tier-3", "tier-4"]
+    },
+    "featured": { "type": "boolean" },
+    "featured_badge": { "type": "string" },
+    "tagline": { "type": "string", "minLength": 1 },
+    "category": { "type": "string" },
+    "primary_audience": { "type": "string" },
+    "mau": { "type": "string" },
+    "cost": { "type": "string" },
+    "best_for": { "type": "string" },
+    "submission_time": { "type": "string" },
+    "authority": {
+      "type": ["number", "null"],
+      "description": "Reported DA/DR score (0-100)."
+    },
+    "authority_source": { "type": "string" },
+    "dofollow": { "type": ["boolean", "null"] },
+    "url": { "type": "string", "format": "uri" },
+    "submit_url": { "type": "string", "format": "uri" },
+    "submission_type": {
+      "type": "string",
+      "enum": ["manual", "api", "mcp", "hybrid"]
+    },
+    "mcp_url": { "type": ["string", "null"] },
+    "api_docs_url": { "type": ["string", "null"] },
+    "tips": { "type": "string" },
+    "status": {
+      "type": "string",
+      "enum": ["active", "degraded", "offline", "unverified"]
+    },
+    "http_status": { "type": ["number", "null"] },
+    "dns_ok": { "type": ["boolean", "null"] },
+    "ssl_expires_at": { "type": ["string", "null"] },
+    "open_pagerank": { "type": ["number", "null"] },
+    "consecutive_failures": { "type": "number", "minimum": 0 },
+    "last_verified": { "type": ["string", "null"] }
+  },
+  "additionalProperties": false
+}
