@@ -2,7 +2,7 @@
 
 > A curated, structured, health-checked list of **84 launch platforms** to promote your startup, SaaS, AI tool, or developer tool.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Platforms](https://img.shields.io/badge/Platforms-84-blue) ![Verified Live](https://img.shields.io/badge/Verified%20Live-39-brightgreen) ![MCP%20%2F%20API%20Ready](https://img.shields.io/badge/MCP%20%2F%20API%20Ready-0-purple)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Platforms](https://img.shields.io/badge/Platforms-84-blue) ![Verified Live](https://img.shields.io/badge/Verified%20Live-44-brightgreen) ![MCP%20%2F%20API%20Ready](https://img.shields.io/badge/MCP%20%2F%20API%20Ready-0-purple)
 
 Every entry is stored as structured JSON in [`data/platforms/`](data/platforms/) so pull requests never conflict, dead links get flagged automatically by GitHub Actions, and tools can consume this dataset directly.
 
@@ -13,6 +13,7 @@ Every entry is stored as structured JSON in [`data/platforms/`](data/platforms/)
 - [Tier 2: Startup Platforms](#tier-2-startup-platforms)
 - [Tier 3: AI & Tool Platforms](#tier-3-ai--tool-platforms)
 - [Tier 4: Niche & Specialized Platforms](#tier-4-niche--specialized-platforms)
+- [Offline / Paused Platforms](#offline--paused-platforms)
 - [Launch Strategy Guide](#launch-strategy-guide)
 - [For Directory Owners: MCP & API Ready](#for-directory-owners-mcp--api-ready)
 - [Automated Health Checks](#automated-health-checks)
@@ -107,38 +108,33 @@ Startup directories and review platforms for backlinks and steady referral traff
 | 5 | **AngelList (Wellfound)** | The operating system for startups | 1M+ | Free | 84 | 🟢 Live | Manual | [Submit](https://wellfound.com) |
 | 6 | **AppSumo** | Deals on software tools | 500K | Paid ($299-799) | 76 | 🟢 Live | Manual | [Submit](https://appsumo.com) |
 | 7 | **AppVita** | Discover web apps | 100K | Free | 42 | 🟢 Live | Manual | [Submit](https://appvita.com) |
-| 8 | **Aura++** | Authentic connections for startup founders | 80K | Free | 38 | 🟡 Check | Manual | [Submit](https://auraplusplus.com) |
+| 8 | **Aura++** | Authentic connections for startup founders | 80K | Free | 38 | 🟢 Live | Manual | [Submit](https://auraplusplus.com) |
 | 9 | **BetaPage** | Launch and grow your startup | 120K | Free | 48 | 🟢 Live | Manual | [Submit](https://betapage.co) |
 | 10 | **BetaTesting** | Professional beta testing platform | 80K | Paid ($50-200/mo) | 55 | 🟢 Live | Manual | [Submit](https://betatesting.com) |
-| 11 | **Bulletin** | Direct channel to makers | 75K | Free | 40 | 🟡 Check | Manual | [Submit](https://bulletin.so) |
-| 12 | **Capterra** | Find the right software | 3M+ | Free/Paid | 85 | 🟡 Check | Manual | [Submit](https://capterra.com) |
-| 13 | **Cool Startup** | Cool new digital products | 60K | Free | 38 | 🟡 Check | Manual | [Submit](https://coolstartup.io) |
-| 14 | **Crozdesk** | Business software research platform | 1M+ | Free | 75 | 🟢 Live | Manual | [Submit](https://crozdesk.com) |
-| 15 | **Crunchbase** | The #1 platform for discovering innovative companies | 2M+ | Free/Paid | 89 | 🟢 Live | Manual | [Submit](https://crunchbase.com) |
-| 16 | **EarlyHunt** | Curated early-stage products | 150K | Free | 50 | 🟡 Check | Manual | [Submit](https://earlyhunt.com) |
-| 17 | **Erli Bird** | Early adopter community for product discovery | 100K | Paid ($99/mo) | 48 | 🟡 Check | Manual | [Submit](https://erlibird.com) |
-| 18 | **F6S** | The global startup platform | 1M+ | Free | 80 | 🟡 Check | Manual | [Submit](https://f6s.com) |
-| 19 | **Fazier** | Startups that matter | 70K | Free | 36 | 🟢 Live | Manual | [Submit](https://fazier.com) |
-| 20 | **FeedMyStartup** | Feed your startup ecosystem | 90K | Free | 42 | 🟡 Check | Manual | [Submit](https://feedmystartup.com) |
-| 21 | **G2** | The leading software marketplace | 4M+ | Paid ($500-5000/mo) | 87 | 🟡 Check | Manual | [Submit](https://g2.com) |
-| 22 | **GetApp** | Business software at the click of a button | 1M+ | Free | 81 | 🟡 Check | Manual | [Submit](https://getapp.com) |
-| 23 | **Hackers and Founders** | Community for tech founders | 200K | Free | 55 | 🟡 Check | Manual | [Submit](https://hackersandfounders.com) |
-| 24 | **Index.co** | The startup encyclopedia | 80K | Free | 44 | 🟡 Check | Manual | [Submit](https://index.co) |
-| 25 | **KillerStartups** | Discover innovative startups | 180K | Free | 52 | 🟢 Live | Manual | [Submit](https://killerstartups.com) |
-| 26 | **Launch** | New product launches | 120K | Free | 45 | 🟢 Live | Manual | [Submit](https://launch.co) |
-| 27 | **Launching Next** | Your next big product discovery | 100K | Free | 46 | 🟡 Check | Manual | [Submit](https://launchingnext.com) |
-| 28 | **Launching Tomorrow** | Where ideas become products | 90K | Free | 43 | 🟡 Check | Manual | [Submit](https://launchingtomorrow.com) |
-| 29 | **Launching.io** | Product launches for everyone | 110K | Free | 47 | 🟡 Check | Manual | [Submit](https://launching.io) |
-| 30 | **Makerlog** | Built in public, together | 200K | Free | 54 | 🟢 Live | Manual | [Submit](https://getmakerlog.com) |
-| 31 | **MicroLaunch** | Micro-SaaS marketplace | 70K | Free | 39 | 🟢 Live | Manual | [Submit](https://microlaunch.net) |
-| 32 | **Peerlist** | Your professional identity | 250K | Free | 56 | 🟡 Check | Manual | [Submit](https://peerlist.io) |
-| 33 | **PitchWall** | Startup pitch & feedback platform | 60K | Free | 37 | 🟢 Live | Manual | [Submit](https://pitchwall.co) |
-| 34 | **PromoteHour** | Promote your startup like a pro | 50K | Paid ($39-129/mo) | 34 | 🟢 Live | Manual | [Submit](https://promotehour.com) |
-| 35 | **SaaS Genius** | SaaS software comparison platform | 300K | Free | 58 | 🟢 Live | Manual | [Submit](https://saasgenius.com) |
-| 36 | **SaaS Hub** | Find the right SaaS for you | 350K | Free | 60 | 🟢 Live | Manual | [Submit](https://saashub.com) |
-| 37 | **SaaS Mag** | The SaaS industry magazine | 200K | Free | 51 | 🟢 Live | Manual | [Submit](https://saasmag.com) |
-| 38 | **SaaS Products** | Discover SaaS products | 280K | Free | 57 | 🟡 Check | Manual | [Submit](https://saasproducts.com) |
-| 39 | **SaaSCity** | Launch on a live isometric city map | 208 | Free | 46 | 🟢 Live | Manual | [Submit](https://saascity.io) |
+| 11 | **Capterra** | Find the right software | 3M+ | Free/Paid | 85 | 🟡 Check | Manual | [Submit](https://capterra.com) |
+| 12 | **Crozdesk** | Business software research platform | 1M+ | Free | 75 | 🟢 Live | Manual | [Submit](https://crozdesk.com) |
+| 13 | **Crunchbase** | The #1 platform for discovering innovative companies | 2M+ | Free/Paid | 89 | 🟢 Live | Manual | [Submit](https://crunchbase.com) |
+| 14 | **EarlyHunt** | Curated early-stage products | 150K | Free | 50 | 🟢 Live | Manual | [Submit](https://earlyhunt.com) |
+| 15 | **F6S** | The global startup platform | 1M+ | Free | 80 | 🟡 Check | Manual | [Submit](https://f6s.com) |
+| 16 | **Fazier** | Startups that matter | 70K | Free | 36 | 🟢 Live | Manual | [Submit](https://fazier.com) |
+| 17 | **FeedMyStartup** | Feed your startup ecosystem | 90K | Free | 42 | 🟢 Live | Manual | [Submit](https://feedmystartup.com) |
+| 18 | **G2** | The leading software marketplace | 4M+ | Paid ($500-5000/mo) | 87 | 🟡 Check | Manual | [Submit](https://g2.com) |
+| 19 | **GetApp** | Business software at the click of a button | 1M+ | Free | 81 | 🟡 Check | Manual | [Submit](https://getapp.com) |
+| 20 | **Hackers and Founders** | Community for tech founders | 200K | Free | 55 | 🟢 Live | Manual | [Submit](https://hackersandfounders.com) |
+| 21 | **Index.co** | The startup encyclopedia | 80K | Free | 44 | 🟡 Check | Manual | [Submit](https://index.co) |
+| 22 | **KillerStartups** | Discover innovative startups | 180K | Free | 52 | 🟢 Live | Manual | [Submit](https://killerstartups.com) |
+| 23 | **Launch** | New product launches | 120K | Free | 45 | 🟢 Live | Manual | [Submit](https://launch.co) |
+| 24 | **Launching Next** | Your next big product discovery | 100K | Free | 46 | 🟡 Check | Manual | [Submit](https://launchingnext.com) |
+| 25 | **Launching.io** | Product launches for everyone | 110K | Free | 47 | 🟡 Check | Manual | [Submit](https://launching.io) |
+| 26 | **Makerlog** | Built in public, together | 200K | Free | 54 | 🟢 Live | Manual | [Submit](https://getmakerlog.com) |
+| 27 | **MicroLaunch** | Micro-SaaS marketplace | 70K | Free | 39 | 🟢 Live | Manual | [Submit](https://microlaunch.net) |
+| 28 | **Peerlist** | Your professional identity | 250K | Free | 56 | 🟡 Check | Manual | [Submit](https://peerlist.io) |
+| 29 | **PitchWall** | Startup pitch & feedback platform | 60K | Free | 37 | 🟢 Live | Manual | [Submit](https://pitchwall.co) |
+| 30 | **PromoteHour** | Promote your startup like a pro | 50K | Paid ($39-129/mo) | 34 | 🟢 Live | Manual | [Submit](https://promotehour.com) |
+| 31 | **SaaS Genius** | SaaS software comparison platform | 300K | Free | 58 | 🟢 Live | Manual | [Submit](https://saasgenius.com) |
+| 32 | **SaaS Hub** | Find the right SaaS for you | 350K | Free | 60 | 🟢 Live | Manual | [Submit](https://saashub.com) |
+| 33 | **SaaS Mag** | The SaaS industry magazine | 200K | Free | 51 | 🟢 Live | Manual | [Submit](https://saasmag.com) |
+| 34 | **SaaSCity** | Launch on a live isometric city map | 208 | Free | 46 | 🟢 Live | Manual | [Submit](https://saascity.io) |
 
 ---
 
@@ -152,22 +148,18 @@ Specialized directories focused on AI tools, agents, and apps.
 | 2 | **AI Depot** | Your AI arsenal | All AI products | 120K | Free | 🟢 Live | Manual | [Submit](https://aidepot.co) |
 | 3 | **AI Directory** | The largest AI tools database | All AI tools | 180K | Free | 🟢 Live | Manual | [Submit](https://aidirectory.com) |
 | 4 | **AI Finder** | Find your perfect AI tool | Enterprise AI tools | 140K | Free | 🟢 Live | Manual | [Submit](https://aifinder.io) |
-| 5 | **AI Hubs** | Connect with AI startups | AI startups | 110K | Free | 🟢 Live | Manual | [Submit](https://aihubs.io) |
-| 6 | **AI Scout** | Discover cutting-edge AI tools | Latest AI tools | 130K | Free | 🟡 Check | Manual | [Submit](https://aiscout.net) |
-| 7 | **AI Tool Guru** | Your AI tools guide | B2B AI tools | 125K | Free | 🟡 Check | Manual | [Submit](https://aitoolguru.com) |
-| 8 | **AI Tool Hunt** | Find the perfect AI tool | All AI categories | 160K | Free | 🟢 Live | Manual | [Submit](https://aitoolhunt.com) |
-| 9 | **AI Tool Kit** | AI tools for everyone | Diverse AI tools | 135K | Free | 🟢 Live | Manual | [Submit](https://aitoolkit.org) |
-| 10 | **AI Tools Directory** | Comprehensive AI tools catalog | Enterprise AI | 170K | Free | 🟡 Check | Manual | [Submit](https://aitools.directory) |
-| 11 | **AI Top** | Top-rated AI tools | Best AI tools | 145K | Free | 🟡 Check | Manual | [Submit](https://aitop.io) |
-| 12 | **AI Valley** | Silicon Valley's AI marketplace | AI startups | 100K | Free | 🟡 Check | Manual | [Submit](https://aivalley.ai) |
-| 13 | **AI Wizard** | AI tools for every task | Consumer AI | 150K | Free | 🟢 Live | Manual | [Submit](https://aiwizard.ai) |
-| 14 | **Easy With AI** | AI tools made easy | Beginner-friendly AI | 110K | Free | 🟡 Check | Manual | [Submit](https://easywithai.com) |
-| 15 | **Future Tools** | The largest directory of AI tools | All AI tools | 400K+ | Free | 🟡 Check | Manual | [Submit](https://futuretools.io) |
-| 16 | **Futurepedia** | The most comprehensive AI tools directory | Research, enterprise | 350K+ | Free | 🟡 Check | Manual | [Submit](https://futurepedia.io) |
-| 17 | **Insidr AI** | Inside the AI revolution | Advanced AI | 95K | Free | 🟢 Live | Manual | [Submit](https://insidr.ai) |
-| 18 | **Supertools** | AI tools by The Rundown | Premium AI tools | 140K | Free | 🟢 Live | Manual | [Submit](https://supertools.therundown.ai) |
-| 19 | **There is an AI for That** | Directory of AI tools | All AI tools | 200K+ | Free | 🟡 Check | Manual | [Submit](https://theresanaiforthat.com) |
-| 20 | **Top AI Tools** | Ranking the best AI tools | Top-rated tools | 160K | Free | 🟡 Check | Manual | [Submit](https://topai.tools) |
+| 5 | **AI Hubs** | Connect with AI startups | AI startups | 110K | Free | 🟡 Check | Manual | [Submit](https://aihubs.io) |
+| 6 | **AI Tool Hunt** | Find the perfect AI tool | All AI categories | 160K | Free | 🟢 Live | Manual | [Submit](https://aitoolhunt.com) |
+| 7 | **AI Tool Kit** | AI tools for everyone | Diverse AI tools | 135K | Free | 🟡 Check | Manual | [Submit](https://aitoolkit.org) |
+| 8 | **AI Valley** | Silicon Valley's AI marketplace | AI startups | 100K | Free | 🟢 Live | Manual | [Submit](https://aivalley.ai) |
+| 9 | **AI Wizard** | AI tools for every task | Consumer AI | 150K | Free | 🟢 Live | Manual | [Submit](https://aiwizard.ai) |
+| 10 | **Easy With AI** | AI tools made easy | Beginner-friendly AI | 110K | Free | 🟡 Check | Manual | [Submit](https://easywithai.com) |
+| 11 | **Future Tools** | The largest directory of AI tools | All AI tools | 400K+ | Free | 🟢 Live | Manual | [Submit](https://futuretools.io) |
+| 12 | **Futurepedia** | The most comprehensive AI tools directory | Research, enterprise | 350K+ | Free | 🟡 Check | Manual | [Submit](https://futurepedia.io) |
+| 13 | **Insidr AI** | Inside the AI revolution | Advanced AI | 95K | Free | 🟢 Live | Manual | [Submit](https://insidr.ai) |
+| 14 | **Supertools** | AI tools by The Rundown | Premium AI tools | 140K | Free | 🟢 Live | Manual | [Submit](https://supertools.therundown.ai) |
+| 15 | **There is an AI for That** | Directory of AI tools | All AI tools | 200K+ | Free | 🟡 Check | Manual | [Submit](https://theresanaiforthat.com) |
+| 16 | **Top AI Tools** | Ranking the best AI tools | Top-rated tools | 160K | Free | 🟡 Check | Manual | [Submit](https://topai.tools) |
 
 ---
 
@@ -177,26 +169,44 @@ Platforms tailored to specific audiences, communities, and verticals.
 
 | # | Name | Category | Primary Audience | MAU | Cost | Status | Type | Submit |
 |---|------|----------|------------------|-----|------|--------|------|--------|
-| 1 | **SaaS Scout** | Niche | B2B buyers, SaaS professionals | 250K | Free | 🟡 Check | Manual | [Submit](https://saasscout.com) |
-| 2 | **SaaS Worthy** | Niche | Business leaders, decision makers | 200K | Free | 🟡 Check | Manual | [Submit](https://saasworthy.com) |
-| 3 | **SideProjectors** | Niche | Entrepreneurs, investors | 80K | Free | 🟡 Check | Manual | [Submit](https://sideprojectors.com) |
-| 4 | **Software Advice** | Niche | Enterprise buyers | 1M+ | Paid | 🟡 Check | Manual | [Submit](https://softwareadvice.com) |
-| 5 | **StackShare** | Niche | Developers, CTOs, architects | 800K | Free | 🟡 Check | Manual | [Submit](https://stackshare.io) |
-| 6 | **StackSocial** | Niche | Tech deal seekers | 300K | Paid | 🟡 Check | Manual | [Submit](https://stacksocial.com) |
-| 7 | **Startup 88** | Niche | Tech enthusiasts, investors | 100K | Free | 🟢 Live | Manual | [Submit](https://startup88.com) |
-| 8 | **Startup Base** | Niche | Founders, investors, researchers | 120K | Free | 🟢 Live | Manual | [Submit](https://startupbase.io) |
-| 9 | **Startup Beat** | Niche | Startup news followers | 110K | Free | 🟢 Live | Manual | [Submit](https://startupbeat.com) |
-| 10 | **Startup Buffer** | Niche | Early-stage founders | 90K | Free | 🟡 Check | Manual | [Submit](https://startupbuffer.com) |
-| 11 | **Startup Button** | Niche | Early adopters, investors | 75K | Free | 🟢 Live | Manual | [Submit](https://startupbutton.com) |
-| 12 | **Startup Inspire** | Niche | Entrepreneurs, investors | 85K | Free | 🟡 Check | Manual | [Submit](https://startupinspire.com) |
-| 13 | **Startup Pitch** | Niche | Founders, investors | 70K | Free | 🟡 Check | Manual | [Submit](https://thestartuppitch.com) |
-| 14 | **Startup Ranking** | Niche | Investors, researchers, founders | 300K | Free/Paid | 🟡 Check | Manual | [Submit](https://startupranking.com) |
-| 15 | **Startup Stash** | Niche | Founders, entrepreneurs | 400K | Free | 🟡 Check | Manual | [Submit](https://startupstash.com) |
-| 16 | **Startup Tracker** | Niche | Investors, researchers | 150K | Free | 🟢 Live | Manual | [Submit](https://startuptracker.io) |
-| 17 | **Super Launch** | Niche | Ambitious builders | 100K | Free | 🟢 Live | Manual | [Submit](https://superlaunch.com) |
-| 18 | **TinyLaunch** | Niche | Makers, indie developers | 70K | Free | 🟡 Check | Manual | [Submit](https://tinylaunch.co) |
-| 19 | **TrustRadius** | Niche | Enterprise software buyers | 1.5M+ | Free | 🟡 Check | Manual | [Submit](https://trustradius.com) |
-| 20 | **Uneed** | Niche | Tech enthusiasts, buyers | 200K | Free | 🟢 Live | Manual | [Submit](https://uneed.best) |
+| 1 | **SaaS Worthy** | Niche | Business leaders, decision makers | 200K | Free | 🟡 Check | Manual | [Submit](https://saasworthy.com) |
+| 2 | **SideProjectors** | Niche | Entrepreneurs, investors | 80K | Free | 🟡 Check | Manual | [Submit](https://sideprojectors.com) |
+| 3 | **Software Advice** | Niche | Enterprise buyers | 1M+ | Paid | 🟡 Check | Manual | [Submit](https://softwareadvice.com) |
+| 4 | **StackShare** | Niche | Developers, CTOs, architects | 800K | Free | 🟡 Check | Manual | [Submit](https://stackshare.io) |
+| 5 | **StackSocial** | Niche | Tech deal seekers | 300K | Paid | 🟡 Check | Manual | [Submit](https://stacksocial.com) |
+| 6 | **Startup 88** | Niche | Tech enthusiasts, investors | 100K | Free | 🟢 Live | Manual | [Submit](https://startup88.com) |
+| 7 | **Startup Base** | Niche | Founders, investors, researchers | 120K | Free | 🟢 Live | Manual | [Submit](https://startupbase.io) |
+| 8 | **Startup Beat** | Niche | Startup news followers | 110K | Free | 🟢 Live | Manual | [Submit](https://startupbeat.com) |
+| 9 | **Startup Buffer** | Niche | Early-stage founders | 90K | Free | 🟡 Check | Manual | [Submit](https://startupbuffer.com) |
+| 10 | **Startup Button** | Niche | Early adopters, investors | 75K | Free | 🟢 Live | Manual | [Submit](https://startupbutton.com) |
+| 11 | **Startup Inspire** | Niche | Entrepreneurs, investors | 85K | Free | 🟡 Check | Manual | [Submit](https://startupinspire.com) |
+| 12 | **Startup Ranking** | Niche | Investors, researchers, founders | 300K | Free/Paid | 🟡 Check | Manual | [Submit](https://startupranking.com) |
+| 13 | **Startup Stash** | Niche | Founders, entrepreneurs | 400K | Free | 🟢 Live | Manual | [Submit](https://startupstash.com) |
+| 14 | **Startup Tracker** | Niche | Investors, researchers | 150K | Free | 🟢 Live | Manual | [Submit](https://startuptracker.io) |
+| 15 | **Super Launch** | Niche | Ambitious builders | 100K | Free | 🟢 Live | Manual | [Submit](https://superlaunch.com) |
+| 16 | **TrustRadius** | Niche | Enterprise software buyers | 1.5M+ | Free | 🟡 Check | Manual | [Submit](https://trustradius.com) |
+| 17 | **Uneed** | Niche | Tech enthusiasts, buyers | 200K | Free | 🟢 Live | Manual | [Submit](https://uneed.best) |
+
+---
+
+## Offline / Paused Platforms
+
+These platforms failed 3 consecutive automated health checks and are paused until they recover.
+
+| # | Name | Tagline | MAU | Cost | DA/DR | Status | Type | Submit |
+|---|------|---------|-----|------|-------|--------|------|--------|
+| 1 | **AI Scout** | Discover cutting-edge AI tools | 130K | Free | — | 🔴 Offline | Manual | [Submit](https://aiscout.net) |
+| 2 | **AI Tool Guru** | Your AI tools guide | 125K | Free | — | 🔴 Offline | Manual | [Submit](https://aitoolguru.com) |
+| 3 | **AI Tools Directory** | Comprehensive AI tools catalog | 170K | Free | — | 🔴 Offline | Manual | [Submit](https://aitools.directory) |
+| 4 | **AI Top** | Top-rated AI tools | 145K | Free | — | 🔴 Offline | Manual | [Submit](https://aitop.io) |
+| 5 | **Bulletin** | Direct channel to makers | 75K | Free | 40 | 🔴 Offline | Manual | [Submit](https://bulletin.so) |
+| 6 | **Cool Startup** | Cool new digital products | 60K | Free | 38 | 🔴 Offline | Manual | [Submit](https://coolstartup.io) |
+| 7 | **Erli Bird** | Early adopter community for product discovery | 100K | Paid ($99/mo) | 48 | 🔴 Offline | Manual | [Submit](https://erlibird.com) |
+| 8 | **Launching Tomorrow** | Where ideas become products | 90K | Free | 43 | 🔴 Offline | Manual | [Submit](https://launchingtomorrow.com) |
+| 9 | **SaaS Products** | Discover SaaS products | 280K | Free | 57 | 🔴 Offline | Manual | [Submit](https://saasproducts.com) |
+| 10 | **SaaS Scout** | SaaS research made easy | 250K | Free | — | 🔴 Offline | Manual | [Submit](https://saasscout.com) |
+| 11 | **Startup Pitch** | Pitch your startup idea | 70K | Free | — | 🔴 Offline | Manual | [Submit](https://thestartuppitch.com) |
+| 12 | **TinyLaunch** | Tiny product marketplace | 70K | Free | — | 🔴 Offline | Manual | [Submit](https://tinylaunch.co) |
 
 ---
 
@@ -275,4 +285,4 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 
 **Happy Launching! 🎉**
 
-*Last Generated: 2026-12-14 · Do not edit README.md directly — edit JSON files in `data/platforms/` and run `npm run build`.*
+*Last Generated: 2026-12-21 · Do not edit README.md directly — edit JSON files in `data/platforms/` and run `npm run build`.*

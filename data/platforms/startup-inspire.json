@@ -21,8 +21,8 @@
   "status": "degraded",
   "http_status": 403,
   "dns_ok": true,
-  "ssl_expires_at": "2027-01-20",
+  "ssl_expires_at": "2027-02-18",
   "open_pagerank": null,
   "consecutive_failures": 0,
-  "last_verified": "2026-12-14"
+  "last_verified": "2026-12-21"
 }
