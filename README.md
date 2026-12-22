@@ -2,7 +2,7 @@
 
 > A curated, health-checked list of 672 launch platforms, startup directories, and Product Hunt alternatives to launch your SaaS, promote a startup, or submit your AI and developer tool.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Platforms](https://img.shields.io/badge/Platforms-672-blue) ![Verified Live](https://img.shields.io/badge/Verified%20Live-507-brightgreen) ![MCP%20%2F%20API%20Ready](https://img.shields.io/badge/MCP%20%2F%20API%20Ready-0-purple)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Platforms](https://img.shields.io/badge/Platforms-672-blue) ![Verified Live](https://img.shields.io/badge/Verified%20Live-544-brightgreen) ![MCP%20%2F%20API%20Ready](https://img.shields.io/badge/MCP%20%2F%20API%20Ready-0-purple)
 
 Every entry is stored as structured JSON in [`data/platforms/`](data/platforms/) so pull requests never conflict, dead links get flagged automatically by GitHub Actions, and tools can consume this dataset directly.
 
@@ -95,7 +95,7 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 
 | # | Name | Tagline | MAU | Cost | DA/DR | Status | Type | Submit |
 |---|------|---------|-----|------|-------|--------|------|--------|
-| 1 | **1000 SaaS** | 1000 SaaS startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://1000saas.best) |
+| 1 | **1000 SaaS** | 1000 SaaS startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://1000saas.best) |
 | 2 | **1000 Tools** | 1000 Tools startup and software launch directory | Varies | Free/Paid | 24 | 🟢 Live | Manual | [Submit](https://1000tools.best) |
 | 3 | **10015** | 10015 startup and software launch directory | Varies | Free/Paid | 53 | 🟢 Live | Manual | [Submit](https://10015.io/product-finder/submit) |
 | 4 | **10Words** | Your product in 10 words | 50K | Free | 35 | 🟡 Check | Manual | [Submit](https://10words.io) |
@@ -133,13 +133,13 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 36 | **amaze.directory** | amaze.directory startup and software launch directory | Varies | Free/Paid | 39 | 🟢 Live | Manual | [Submit](https://amaze.directory/) |
 | 37 | **AngelList (Wellfound)** | The operating system for startups | 1M+ | Free | 84 | 🟢 Live | Manual | [Submit](https://wellfound.com) |
 | 38 | **Anoox** | Anoox startup and software launch directory | Varies | Free/Paid | 57 | 🟢 Live | Manual | [Submit](https://www.anoox.com/) |
-| 39 | **Another Directory** | Another Directory startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://another.directory) |
+| 39 | **Another Directory** | Another Directory startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://another.directory) |
 | 40 | **Ant Directory** | Ant Directory startup and software launch directory | Varies | Free/Paid | 45 | 🟡 Check | Manual | [Submit](https://antdirectory.com/) |
 | 41 | **ANYFP** | ANYFP startup and software launch directory | Varies | Free/Paid | 21 | 🟢 Live | Manual | [Submit](https://anyfp.com/) |
 | 42 | **App Rater** | App Rater startup and software launch directory | Varies | Free/Paid | 51 | 🟡 Check | Manual | [Submit](https://apprater.net/) |
 | 43 | **App Review Central** | App Review Central startup and software launch directory | Varies | Free/Paid | 25 | 🟢 Live | Manual | [Submit](https://appreviewcentral.net) |
 | 44 | **Appalist** | Appalist startup and software launch directory | Varies | Free/Paid | 53 | 🟢 Live | Manual | [Submit](https://appalist.com) |
-| 45 | **Approved Tools** | Approved Tools startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://approved.tools) |
+| 45 | **Approved Tools** | Approved Tools startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://approved.tools) |
 | 46 | **Apps and Websites** | Apps and Websites startup and software launch directory | Varies | Free/Paid | 15 | 🟢 Live | Manual | [Submit](https://appsandwebsites.com) |
 | 47 | **AppSumo** | Deals on software tools | 500K | Paid ($299-799) | 76 | 🟢 Live | Manual | [Submit](https://appsumo.com) |
 | 48 | **Appsy Tools** | Appsy Tools startup and software launch directory | Varies | Free/Paid | 44 | 🟢 Live | Manual | [Submit](https://appsytools.com/) |
@@ -159,7 +159,7 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 62 | **BetaPage** | Launch and grow your startup | 120K | Free | 48 | 🟢 Live | Manual | [Submit](https://betapage.co) |
 | 63 | **BetaTesting** | Professional beta testing platform | 80K | Paid ($50-200/mo) | 55 | 🟢 Live | Manual | [Submit](https://betatesting.com) |
 | 64 | **Betterlaunch** | Betterlaunch startup and software launch directory | Varies | Free/Paid | 58 | 🟢 Live | Manual | [Submit](https://www.betterlaunch.co/submit) |
-| 65 | **BigIdeasDB** | BigIdeasDB startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://bigideasdb.com) |
+| 65 | **BigIdeasDB** | BigIdeasDB startup and software launch directory | Varies | Free/Paid | — | 🟡 Check | Manual | [Submit](https://bigideasdb.com) |
 | 66 | **Bigkr** | Bigkr startup and software launch directory | Varies | Free/Paid | 41 | 🟢 Live | Manual | [Submit](https://bigkr.com) |
 | 67 | **Blaze Begin** | Blaze Begin startup and software launch directory | Varies | Free/Paid | 7 | 🟢 Live | Manual | [Submit](https://blazebegin.avabucks.it) |
 | 68 | **Bootstraparena** | Bootstraparena startup and software launch directory | Varies | Free/Paid | 8 | 🟢 Live | Manual | [Submit](https://bootstraparena.com) |
@@ -173,13 +173,13 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 76 | **Bunity** | Bunity startup and software launch directory | Varies | Free/Paid | 70 | 🟢 Live | Manual | [Submit](https://bunity.com) |
 | 77 | **Business Tool Vault** | Business Tool Vault startup and software launch directory | Varies | Free/Paid | 6 | 🟢 Live | Manual | [Submit](https://businesstoolvault.com) |
 | 78 | **Capterra** | Find the right software | 3M+ | Free/Paid | 85 | 🟡 Check | Manual | [Submit](https://capterra.com) |
-| 79 | **CapyLaunch** | CapyLaunch startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://capylaunch.com) |
+| 79 | **CapyLaunch** | CapyLaunch startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://capylaunch.com) |
 | 80 | **Cipinet** | Cipinet startup and software launch directory | Varies | Free/Paid | 38 | 🟢 Live | Manual | [Submit](https://cipinet.com) |
 | 81 | **Clapstorm** | Clapstorm startup and software launch directory | Varies | Free/Paid | 24 | 🟢 Live | Manual | [Submit](https://www.clapstorm.com/) |
 | 82 | **Clutch** | Clutch startup and software launch directory | Varies | Free/Paid | 91 | 🟡 Check | Manual | [Submit](https://clutch.co) |
 | 83 | **Code** | Code startup and software launch directory | Varies | Free/Paid | 72 | 🟡 Check | Manual | [Submit](https://code.market/) |
 | 84 | **ConfettiSaaS** | ConfettiSaaS startup and software launch directory | Varies | Free/Paid | 43 | 🟢 Live | Manual | [Submit](https://confettisaas.com) |
-| 85 | **CoolPot** | CoolPot startup and software launch directory | Varies | Free/Paid | 25 | 🟢 Live | Manual | [Submit](https://coolpot.com/) |
+| 85 | **CoolPot** | CoolPot startup and software launch directory | Varies | Free/Paid | 25 | 🟡 Check | Manual | [Submit](https://coolpot.com/) |
 | 86 | **Crawal Rabbit** | Crawal Rabbit startup and software launch directory | Varies | Free/Paid | 19 | 🟢 Live | Manual | [Submit](https://crawlrabbit.com/) |
 | 87 | **Crowd Reviews** | Crowd Reviews startup and software launch directory | Varies | Free/Paid | 66 | 🟡 Check | Manual | [Submit](https://crowdreviews.com) |
 | 88 | **Crozdesk** | Business software research platform | 1M+ | Free | 75 | 🟢 Live | Manual | [Submit](https://crozdesk.com) |
@@ -201,7 +201,7 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 104 | **DoFollow Tools** | DoFollow Tools startup and software launch directory | Varies | Free/Paid | 73 | 🟢 Live | Manual | [Submit](https://dofollow.tools) |
 | 105 | **Domainrank** | Domainrank startup and software launch directory | Varies | Free/Paid | 63 | 🟢 Live | Manual | [Submit](https://domainrank.app/) |
 | 106 | **DR Checker** | DR Checker startup and software launch directory | Varies | Free/Paid | 30 | 🟢 Live | Manual | [Submit](https://drchecker.org/) |
-| 107 | **DropYourURL** | DropYourURL startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://dropyoururl.app) |
+| 107 | **DropYourURL** | DropYourURL startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://dropyoururl.app) |
 | 108 | **Du Jour** | Du Jour startup and software launch directory | Varies | Free/Paid | 12 | 🟢 Live | Manual | [Submit](https://dujoor.com) |
 | 109 | **e27** | e27 startup and software launch directory | Varies | Free/Paid | 76 | 🟡 Check | Manual | [Submit](https://e27.co) |
 | 110 | **EarlyHunt** | Curated early-stage products | 150K | Free | 50 | 🟢 Live | Manual | [Submit](https://earlyhunt.com) |
@@ -219,7 +219,7 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 122 | **Featured Customers** | Featured Customers startup and software launch directory | Varies | Free/Paid | 72 | 🟢 Live | Manual | [Submit](https://www.featuredcustomers.com/) |
 | 123 | **Featured Tool** | Featured Tool startup and software launch directory | Varies | Free/Paid | 39 | 🟡 Check | Manual | [Submit](https://featuredtool.com) |
 | 124 | **FeedMyStartup** | Feed your startup ecosystem | 90K | Free | 42 | 🟢 Live | Manual | [Submit](https://feedmystartup.com) |
-| 125 | **FinancesOnline** | FinancesOnline startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://financesonline.com) |
+| 125 | **FinancesOnline** | FinancesOnline startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://financesonline.com) |
 | 126 | **Find Your SaaS** | Find Your SaaS startup and software launch directory | Varies | Free/Paid | 44 | 🟢 Live | Manual | [Submit](https://www.findyoursaas.com/) |
 | 127 | **Findalternate** | Findalternate startup and software launch directory | Varies | Free/Paid | 9 | 🟢 Live | Manual | [Submit](https://www.findalternate.com/) |
 | 128 | **FindGreatSites** | FindGreatSites startup and software launch directory | Varies | Free/Paid | 41 | 🟢 Live | Manual | [Submit](https://www.findgreatsites.com/) |
@@ -238,7 +238,7 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 141 | **freewebdirectory** | freewebdirectory startup and software launch directory | Varies | Free/Paid | 44 | 🟢 Live | Manual | [Submit](https://freeprwebdirectory.com/) |
 | 142 | **Freewebsubmission** | Freewebsubmission startup and software launch directory | Varies | Free/Paid | 74 | 🟢 Live | Manual | [Submit](https://www.freewebsubmission.com/) |
 | 143 | **FuturePedia** | FuturePedia startup and software launch directory | Varies | Free/Paid | 15 | 🟢 Live | Manual | [Submit](https://www.future-pedia.com/) |
-| 144 | **fyple** | fyple startup and software launch directory | Varies | Free/Paid | 62 | 🟡 Check | Manual | [Submit](https://fyple.com) |
+| 144 | **fyple** | fyple startup and software launch directory | Varies | Free/Paid | 62 | 🟢 Live | Manual | [Submit](https://fyple.com) |
 | 145 | **G2** | The leading software marketplace | 4M+ | Paid ($500-5000/mo) | 87 | 🟡 Check | Manual | [Submit](https://g2.com) |
 | 146 | **Gartner** | Gartner startup and software launch directory | Varies | Free/Paid | 92 | 🟡 Check | Manual | [Submit](https://gartner.com) |
 | 147 | **GetApp** | Business software at the click of a button | 1M+ | Free | 81 | 🟡 Check | Manual | [Submit](https://getapp.com) |
@@ -273,7 +273,7 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 176 | **KillerStartups** | Discover innovative startups | 180K | Free | 52 | 🟢 Live | Manual | [Submit](https://killerstartups.com) |
 | 177 | **kis.tools** | kis.tools startup and software launch directory | Varies | Free/Paid | 33 | 🟢 Live | Manual | [Submit](https://kis.tools/) |
 | 178 | **Kissreport** | Kissreport startup and software launch directory | Varies | Free/Paid | 51 | 🟢 Live | Manual | [Submit](https://kissreport.com) |
-| 179 | **KittyLaunch** | KittyLaunch startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://kittylaunch.com) |
+| 179 | **KittyLaunch** | KittyLaunch startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://kittylaunch.com) |
 | 180 | **LaChief** | LaChief startup and software launch directory | Varies | Free/Paid | 29 | 🟢 Live | Manual | [Submit](https://lachief.io) |
 | 181 | **Launch** | Launch startup and software launch directory | Varies | Free/Paid | 33 | 🟢 Live | Manual | [Submit](https://launch.cab/) |
 | 182 | **Launch** | New product launches | 120K | Free | 45 | 🟢 Live | Manual | [Submit](https://launch.co) |
@@ -283,10 +283,10 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 186 | **LAUNCH RADAR** | LAUNCH RADAR startup and software launch directory | Varies | Free/Paid | 8 | 🟢 Live | Manual | [Submit](https://www.launchradar.xyz/) |
 | 187 | **Launch Scroll** | Launch Scroll startup and software launch directory | Varies | Free/Paid | 44 | 🟢 Live | Manual | [Submit](https://launchscroll.com/) |
 | 188 | **Launch Site** | Launch Site startup and software launch directory | Varies | Free/Paid | 45 | 🟢 Live | Manual | [Submit](https://launchit.site/) |
-| 189 | **Launch01** | Launch01 startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://launch01.com) |
+| 189 | **Launch01** | Launch01 startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://launch01.com) |
 | 190 | **Launchbegin** | Launchbegin startup and software launch directory | Varies | Free/Paid | 21 | 🟢 Live | Manual | [Submit](https://launchbegin.com/) |
 | 191 | **launchclash** | launchclash startup and software launch directory | Varies | Free/Paid | 49 | 🟢 Live | Manual | [Submit](https://launchclash.com/) |
-| 192 | **LaunchHype** | LaunchHype startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://launchype.com) |
+| 192 | **LaunchHype** | LaunchHype startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://launchype.com) |
 | 193 | **Launching Next** | Your next big product discovery | 100K | Free | 46 | 🟡 Check | Manual | [Submit](https://launchingnext.com) |
 | 194 | **Launching.io** | Product launches for everyone | 110K | Free | 47 | 🟡 Check | Manual | [Submit](https://launching.io) |
 | 195 | **Launchit** | Launchit startup and software launch directory | Varies | Free/Paid | 37 | 🟢 Live | Manual | [Submit](https://launchit.fast) |
@@ -294,7 +294,7 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 197 | **Launchleague** | Launchleague startup and software launch directory | Varies | Free/Paid | 37 | 🟢 Live | Manual | [Submit](https://launchleague.xyz/) |
 | 198 | **Launchpad** | Launchpad startup and software launch directory | Varies | Free/Paid | 31 | 🟢 Live | Manual | [Submit](https://launchpad.ms/) |
 | 199 | **Launchpaddock** | Launchpaddock startup and software launch directory | Varies | Free/Paid | 26 | 🟢 Live | Manual | [Submit](https://launchpaddock.com/) |
-| 200 | **Launchpadly** | Launchpadly startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://launchpadly.co) |
+| 200 | **Launchpadly** | Launchpadly startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://launchpadly.co) |
 | 201 | **Launchrank** | Launchrank startup and software launch directory | Varies | Free/Paid | 0.3 | 🟡 Check | Manual | [Submit](https://launchrank.app/) |
 | 202 | **LaunchStall** | LaunchStall startup and software launch directory | Varies | Free/Paid | 48 | 🟢 Live | Manual | [Submit](https://launchstall.com/) |
 | 203 | **Launchtory** | Launchtory startup and software launch directory | Varies | Free/Paid | 56 | 🟢 Live | Manual | [Submit](https://launchtory.com) |
@@ -306,15 +306,15 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 209 | **linkdirectorylistings** | linkdirectorylistings startup and software launch directory | Varies | Free/Paid | 8 | 🟢 Live | Manual | [Submit](https://linkdirectorylistings.org/) |
 | 210 | **Listbulb** | Listbulb startup and software launch directory | Varies | Free/Paid | 66 | 🟢 Live | Manual | [Submit](https://www.listbulb.com/) |
 | 211 | **Listmysaas** | Listmysaas startup and software launch directory | Varies | Free/Paid | 47 | 🟢 Live | Manual | [Submit](https://listmysaas.xyz) |
-| 212 | **ListYourIdea** | ListYourIdea startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://listyouridea.com) |
+| 212 | **ListYourIdea** | ListYourIdea startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://listyouridea.com) |
 | 213 | **ListYourProject** | ListYourProject startup and software launch directory | Varies | Free/Paid | 39 | 🟢 Live | Manual | [Submit](https://www.listyourproject.com/) |
 | 214 | **Lovable App** | Lovable App startup and software launch directory | Varies | Free/Paid | 65 | 🟢 Live | Manual | [Submit](https://lovableapp.org/) |
-| 215 | **Macpip** | Macpip startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://macpip.com) |
+| 215 | **Macpip** | Macpip startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://macpip.com) |
 | 216 | **Madelaunch** | Madelaunch startup and software launch directory | Varies | Free/Paid | 0.3 | 🟡 Check | Manual | [Submit](https://madelaunch.com) |
 | 217 | **Maidensail** | Maidensail startup and software launch directory | Varies | Free/Paid | 56 | 🟢 Live | Manual | [Submit](https://maidensail.com/) |
 | 218 | **Make.rs** | Make.rs startup and software launch directory | Varies | Free/Paid | 40 | 🟢 Live | Manual | [Submit](https://make.rs/) |
 | 219 | **Maker Launch Deals** | Maker Launch Deals startup and software launch directory | Varies | Free/Paid | 1.1 | 🟢 Live | Manual | [Submit](https://makerlaunch.deals) |
-| 220 | **MakerHunt** | MakerHunt startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://makerhunt.io) |
+| 220 | **MakerHunt** | MakerHunt startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://makerhunt.io) |
 | 221 | **Makerlog** | Built in public, together | 200K | Free | 54 | 🟢 Live | Manual | [Submit](https://getmakerlog.com) |
 | 222 | **Makrketing DB** | Makrketing DB startup and software launch directory | Varies | Free/Paid | 59 | 🟢 Live | Manual | [Submit](https://marketingdb.live/) |
 | 223 | **MarketerTools** | MarketerTools startup and software launch directory | Varies | Free/Paid | 22 | 🟢 Live | Manual | [Submit](https://www.marketertools.co/) |
@@ -325,10 +325,10 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 228 | **My Cloud Media** | My Cloud Media startup and software launch directory | Varies | Free/Paid | 52 | 🟢 Live | Manual | [Submit](https://landing.mycloudmedia.co.uk) |
 | 229 | **My Launch Stash** | My Launch Stash startup and software launch directory | Varies | Free/Paid | 51 | 🟢 Live | Manual | [Submit](https://mylaunchstash.com/) |
 | 230 | **My Start Tools** | My Start Tools startup and software launch directory | Varies | Free/Paid | 43 | 🟢 Live | Manual | [Submit](https://mystarttools.com/) |
-| 231 | **Mydentify** | Mydentify startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://mydentify.com) |
+| 231 | **Mydentify** | Mydentify startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://mydentify.com) |
 | 232 | **Mytools** | Mytools startup and software launch directory | Varies | Free/Paid | 1.3 | 🟢 Live | Manual | [Submit](https://mytools.directory/) |
 | 233 | **Myviralbucket** | Myviralbucket startup and software launch directory | Varies | Free/Paid | 20 | 🟢 Live | Manual | [Submit](https://myviralbucket.com/) |
-| 234 | **Nav Folders** | Nav Folders startup and software launch directory | Varies | Free/Paid | 61 | 🟢 Live | Manual | [Submit](https://navfolders.com) |
+| 234 | **Nav Folders** | Nav Folders startup and software launch directory | Varies | Free/Paid | 61 | 🟡 Check | Manual | [Submit](https://navfolders.com) |
 | 235 | **NavGood** | NavGood startup and software launch directory | Varies | Free/Paid | 4 | 🟢 Live | Manual | [Submit](https://www.navgood.com/) |
 | 236 | **Navs Site** | Navs Site startup and software launch directory | Varies | Free/Paid | 67 | 🟢 Live | Manual | [Submit](https://navs.site/) |
 | 237 | **Neeed Directory** | Neeed Directory startup and software launch directory | Varies | Free/Paid | 75 | 🟢 Live | Manual | [Submit](https://neeed.directory/) |
@@ -351,7 +351,7 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 254 | **OpenUpvote** | OpenUpvote startup and software launch directory | Varies | Free/Paid | 4.7 | 🟢 Live | Manual | [Submit](https://openupvote.com/) |
 | 255 | **Owwly** | Owwly startup and software launch directory | Varies | Free/Paid | 26 | 🟢 Live | Manual | [Submit](https://owwly.com) |
 | 256 | **Pavelaunch** | Pavelaunch startup and software launch directory | Varies | Free/Paid | 36 | 🟢 Live | Manual | [Submit](https://www.pavelaunch.com/) |
-| 257 | **PeekLaunch** | PeekLaunch startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://peeklaunch.com) |
+| 257 | **PeekLaunch** | PeekLaunch startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://peeklaunch.com) |
 | 258 | **Peerlist** | Your professional identity | 250K | Free | 56 | 🟡 Check | Manual | [Submit](https://peerlist.io) |
 | 259 | **PeerPush** | PeerPush startup and software launch directory | Varies | Free/Paid | 80 | 🟢 Live | Manual | [Submit](https://peerpush.net) |
 | 260 | **Pikkai** | Pikkai startup and software launch directory | Varies | Free/Paid | 27 | 🟢 Live | Manual | [Submit](https://pikkai.com/) |
@@ -368,16 +368,16 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 271 | **ProductHubX** | ProductHubX startup and software launch directory | Varies | Free/Paid | 24 | 🟢 Live | Manual | [Submit](https://producthubx.com) |
 | 272 | **Productivity Directory** | Productivity Directory startup and software launch directory | Varies | Free/Paid | 40 | 🟢 Live | Manual | [Submit](https://productivity.directory) |
 | 273 | **Productlaunchify** | Productlaunchify startup and software launch directory | Varies | Free/Paid | 39 | 🟢 Live | Manual | [Submit](https://www.productlaunchify.com/) |
-| 274 | **ProductsFarm** | ProductsFarm startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://productsfarm.com) |
+| 274 | **ProductsFarm** | ProductsFarm startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://productsfarm.com) |
 | 275 | **Prolinkdirectory** | Prolinkdirectory startup and software launch directory | Varies | Free/Paid | 34 | 🟢 Live | Manual | [Submit](https://www.prolinkdirectory.com) |
 | 276 | **Promote Business Directory** | Promote Business Directory startup and software launch directory | Varies | Free/Paid | 61 | 🟢 Live | Manual | [Submit](https://promotebusinessdirectory.com/) |
-| 277 | **Promote Project** | Promote Project startup and software launch directory | Varies | Free/Paid | 49 | 🟡 Check | Manual | [Submit](https://promoteproject.com) |
+| 277 | **Promote Project** | Promote Project startup and software launch directory | Varies | Free/Paid | 49 | 🟢 Live | Manual | [Submit](https://promoteproject.com) |
 | 278 | **PromoteHour** | Promote your startup like a pro | 50K | Paid ($39-129/mo) | 34 | 🟢 Live | Manual | [Submit](https://promotehour.com) |
 | 279 | **Proofstories** | Proofstories startup and software launch directory | Varies | Free/Paid | 54 | 🟡 Check | Manual | [Submit](https://proofstories.io/) |
-| 280 | **Puthusu** | Puthusu startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://www.puthusu.com) |
+| 280 | **Puthusu** | Puthusu startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://www.puthusu.com) |
 | 281 | **qualityinternetdirectory** | qualityinternetdirectory startup and software launch directory | Varies | Free/Paid | 39 | 🟢 Live | Manual | [Submit](https://qualityinternetdirectory.com/) |
 | 282 | **Ramen tools** | Ramen tools startup and software launch directory | Varies | Free/Paid | 48 | 🟢 Live | Manual | [Submit](https://ramen.tools) |
-| 283 | **RandomSaaS** | RandomSaaS startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://randomsaas.com) |
+| 283 | **RandomSaaS** | RandomSaaS startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://randomsaas.com) |
 | 284 | **Rank Anything** | Rank Anything startup and software launch directory | Varies | Free/Paid | 12 | 🟡 Check | Manual | [Submit](https://rankanything.online) |
 | 285 | **RankFirms** | RankFirms startup and software launch directory | Varies | Free/Paid | 36 | 🟢 Live | Manual | [Submit](https://www.rankfirms.com/) |
 | 286 | **rankinpublic** | rankinpublic startup and software launch directory | Varies | Free/Paid | 51 | 🟢 Live | Manual | [Submit](https://rankinpublic.xyz/) |
@@ -407,15 +407,15 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 310 | **Scout Forge** | Scout Forge startup and software launch directory | Varies | Free/Paid | 55 | 🟢 Live | Manual | [Submit](https://scoutforge.net) |
 | 311 | **Secret Search Engine Labs** | Secret Search Engine Labs startup and software launch directory | Varies | Free/Paid | 41 | 🟢 Live | Manual | [Submit](http://www.secretsearchenginelabs.com/) |
 | 312 | **Seesaw** | Seesaw startup and software launch directory | Varies | Free/Paid | 42 | 🟢 Live | Manual | [Submit](https://seesaw.website) |
-| 313 | **SelectHub** | SelectHub startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://www.selecthub.com) |
-| 314 | **SemiLaunch** | SemiLaunch startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://semilaunch.com) |
+| 313 | **SelectHub** | SelectHub startup and software launch directory | Varies | Free/Paid | — | 🟡 Check | Manual | [Submit](https://www.selecthub.com) |
+| 314 | **SemiLaunch** | SemiLaunch startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://semilaunch.com) |
 | 315 | **Serchen** | Serchen startup and software launch directory | Varies | Free/Paid | 67 | 🟡 Check | Manual | [Submit](https://serchen.com) |
 | 316 | **Share Fast** | Share Fast startup and software launch directory | Varies | Free/Paid | 29 | 🟢 Live | Manual | [Submit](https://sharefast.co) |
-| 317 | **ShipBoost** | ShipBoost startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://shipboost.io) |
-| 318 | **ShipLaunch** | ShipLaunch startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://shiplaun.ch) |
-| 319 | **ShipNLaunch** | ShipNLaunch startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://www.shipnlaunch.com) |
+| 317 | **ShipBoost** | ShipBoost startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://shipboost.io) |
+| 318 | **ShipLaunch** | ShipLaunch startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://shiplaun.ch) |
+| 319 | **ShipNLaunch** | ShipNLaunch startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://www.shipnlaunch.com) |
 | 320 | **Shipstry** | Shipstry startup and software launch directory | Varies | Free/Paid | 46 | 🟢 Live | Manual | [Submit](https://shipstry.com/) |
-| 321 | **ShipX** | ShipX startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://shipx.live) |
+| 321 | **ShipX** | ShipX startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://shipx.live) |
 | 322 | **Shipybara** | Shipybara startup and software launch directory | Varies | Free/Paid | 52 | 🟢 Live | Manual | [Submit](https://shipybara.com) |
 | 323 | **ShowMySites** | ShowMySites startup and software launch directory | Varies | Free/Paid | 70 | 🟢 Live | Manual | [Submit](https://www.showmysites.com/) |
 | 324 | **Sidehunt** | Sidehunt startup and software launch directory | Varies | Free/Paid | 41 | 🟢 Live | Manual | [Submit](https://sidehunt.io/) |
@@ -429,8 +429,8 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 332 | **SitesOnDisplay** | SitesOnDisplay startup and software launch directory | Varies | Free/Paid | 25 | 🟡 Check | Manual | [Submit](https://www.sitesondisplay.com/) |
 | 333 | **Sky Launch** | Sky Launch startup and software launch directory | Varies | Free/Paid | 48 | 🟢 Live | Manual | [Submit](https://skylaun.ch/) |
 | 334 | **Smollaunch** | Smollaunch startup and software launch directory | Varies | Free/Paid | 73 | 🟢 Live | Manual | [Submit](https://smollaunch.com/) |
-| 335 | **SmolLaunchpad** | SmolLaunchpad startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://smollaunchpad.com) |
-| 336 | **SmolSpot** | SmolSpot startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://smolspot.com) |
+| 335 | **SmolLaunchpad** | SmolLaunchpad startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://smollaunchpad.com) |
+| 336 | **SmolSpot** | SmolSpot startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://smolspot.com) |
 | 337 | **Software Bolt** | Software Bolt startup and software launch directory | Varies | Free/Paid | 42 | 🟢 Live | Manual | [Submit](https://softwarebolt.com) |
 | 338 | **Software Review** | Software Review startup and software launch directory | Varies | Free/Paid | 73 | 🟢 Live | Manual | [Submit](https://provider.softwarereviews.com) |
 | 339 | **Software Suggest** | Software Suggest startup and software launch directory | Varies | Free/Paid | 78 | 🟢 Live | Manual | [Submit](https://softwaresuggest.com) |
@@ -447,7 +447,7 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 350 | **Spotlight by desifounder** | Spotlight by desifounder startup and software launch directory | Varies | Free/Paid | 32 | 🟡 Check | Manual | [Submit](https://desifounder.com) |
 | 351 | **Spotsaas** | Spotsaas startup and software launch directory | Varies | Free/Paid | 67 | 🟡 Check | Manual | [Submit](https://spotsaas.com) |
 | 352 | **Stack Directory** | Stack Directory startup and software launch directory | Varies | Free/Paid | 43 | 🟢 Live | Manual | [Submit](https://stackdirectory.com) |
-| 353 | **Stackboo** | Stackboo startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://stackboo.com) |
+| 353 | **Stackboo** | Stackboo startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://stackboo.com) |
 | 354 | **StarterBest** | StarterBest startup and software launch directory | Varies | Free/Paid | 62 | 🟢 Live | Manual | [Submit](https://starterbest.com) |
 | 355 | **Starthub** | Starthub startup and software launch directory | Varies | Free/Paid | 29 | 🟢 Live | Manual | [Submit](https://starthub.zip/) |
 | 356 | **Startup** | Startup startup and software launch directory | Varies | Free/Paid | 31 | 🟡 Check | Manual | [Submit](https://www.startup.sx/) |
@@ -459,7 +459,7 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 362 | **Startup Fast** | Startup Fast startup and software launch directory | Varies | Free/Paid | 72 | 🟢 Live | Manual | [Submit](https://startupfa.st) |
 | 363 | **Startup Project** | Startup Project startup and software launch directory | Varies | Free/Paid | 25 | 🟢 Live | Manual | [Submit](https://startupproject.org) |
 | 364 | **Startup Vessel** | Startup Vessel startup and software launch directory | Varies | Free/Paid | 46 | 🟢 Live | Manual | [Submit](https://startupvessel.com) |
-| 365 | **StartupBlink** | StartupBlink startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://www.startupblink.com) |
+| 365 | **StartupBlink** | StartupBlink startup and software launch directory | Varies | Free/Paid | — | 🟡 Check | Manual | [Submit](https://www.startupblink.com) |
 | 366 | **StartupDirs** | StartupDirs startup and software launch directory | Varies | Free/Paid | 43 | 🟢 Live | Manual | [Submit](https://startupdirs.com/) |
 | 367 | **Startupfound** | Startupfound startup and software launch directory | Varies | Free/Paid | 39 | 🟢 Live | Manual | [Submit](https://startupfound.com/) |
 | 368 | **Startuplibrary** | Startuplibrary startup and software launch directory | Varies | Free/Paid | 34 | 🟢 Live | Manual | [Submit](https://startuplibrary.net/) |
@@ -476,7 +476,7 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 379 | **Submission Web Directory** | Submission Web Directory startup and software launch directory | Varies | Free/Paid | 61 | 🟢 Live | Manual | [Submit](https://submissionwebdirectory.com) |
 | 380 | **SubmitHunt** | SubmitHunt startup and software launch directory | Varies | Free/Paid | 41 | 🟢 Live | Manual | [Submit](https://www.submithunt.com/) |
 | 381 | **SubmitMySaaS** | SubmitMySaaS startup and software launch directory | Varies | Free/Paid | 54 | 🟢 Live | Manual | [Submit](https://submitmysaas.com) |
-| 382 | **SubmitYourStartup** | SubmitYourStartup startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://submityourstartup.now) |
+| 382 | **SubmitYourStartup** | SubmitYourStartup startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://submityourstartup.now) |
 | 383 | **Substack** | Substack startup and software launch directory | Varies | Free/Paid | 94 | 🟡 Check | Manual | [Submit](https://substack.com) |
 | 384 | **SumoDir** | SumoDir startup and software launch directory | Varies | Free/Paid | 64 | 🟢 Live | Manual | [Submit](https://sumodir.com/) |
 | 385 | **Super Launch App** | Super Launch App startup and software launch directory | Varies | Free/Paid | 41 | 🟢 Live | Manual | [Submit](https://super-launch.app/) |
@@ -496,7 +496,7 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 399 | **The Key Tools** | The Key Tools startup and software launch directory | Varies | Free/Paid | 38 | 🟢 Live | Manual | [Submit](https://thekeytools.com) |
 | 400 | **The Mega Tools** | The Mega Tools startup and software launch directory | Varies | Free/Paid | 38 | 🟢 Live | Manual | [Submit](https://themegatools.com) |
 | 401 | **The ToolNerd** | The ToolNerd startup and software launch directory | Varies | Free/Paid | 26 | 🟢 Live | Manual | [Submit](https://tools.thetoolnerd.com/) |
-| 402 | **Theailibrary** | Theailibrary startup and software launch directory | Varies | Free/Paid | 28 | 🟡 Check | Manual | [Submit](https://www.theailibrary.co/) |
+| 402 | **Theailibrary** | Theailibrary startup and software launch directory | Varies | Free/Paid | 28 | 🟢 Live | Manual | [Submit](https://www.theailibrary.co/) |
 | 403 | **TheFastestWeb** | TheFastestWeb startup and software launch directory | Varies | Free/Paid | 34 | 🟢 Live | Manual | [Submit](https://thefastestweb.site) |
 | 404 | **TheSaaSDir** | TheSaaSDir startup and software launch directory | Varies | Free/Paid | 52 | 🟢 Live | Manual | [Submit](https://thesaasdir.com/) |
 | 405 | **TianTianWa** | TianTianWa startup and software launch directory | Varies | Free/Paid | 28 | 🟢 Live | Manual | [Submit](https://tiantianwa.com/) |
@@ -523,7 +523,7 @@ Tech startup directories, startup listing websites, and SaaS review platforms fo
 | 426 | **Top Software Companies** | Top Software Companies startup and software launch directory | Varies | Free/Paid | 67 | 🟢 Live | Manual | [Submit](https://topsoftwarecompanies.co) |
 | 427 | **Top Trend Tools** | Top Trend Tools startup and software launch directory | Varies | Free/Paid | 41 | 🟢 Live | Manual | [Submit](https://toptrendtools.com) |
 | 428 | **Toplistly** | Toplistly startup and software launch directory | Varies | Free/Paid | 6 | 🟡 Check | Manual | [Submit](https://toplistly.com) |
-| 429 | **TopSaaS** | TopSaaS startup and software launch directory | Varies | Free/Paid | — | ⚪ Unverified | Manual | [Submit](https://topsaas.space) |
+| 429 | **TopSaaS** | TopSaaS startup and software launch directory | Varies | Free/Paid | — | 🟢 Live | Manual | [Submit](https://topsaas.space) |
 | 430 | **Toshi List** | Toshi List startup and software launch directory | Varies | Free/Paid | 44 | 🟢 Live | Manual | [Submit](https://toshilist.com) |
 | 431 | **Towards Data Science** | Towards Data Science startup and software launch directory | Varies | Free/Paid | 88 | 🟡 Check | Manual | [Submit](https://towardsdatascience.com) |
 | 432 | **TrustPilot** | TrustPilot startup and software launch directory | Varies | Free/Paid | 94 | 🟡 Check | Manual | [Submit](https://trustpilot.com) |
@@ -567,7 +567,7 @@ Specialized platforms to submit your AI tool, agent, or developer app directly t
 
 | # | Name | Tagline | Best For | MAU | Cost | Status | Type | Submit |
 |---|------|---------|----------|-----|------|--------|------|--------|
-| 1 | **1000 AI** | 1000 AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | ⚪ Unverified | Manual | [Submit](https://1000ai.best) |
+| 1 | **1000 AI** | 1000 AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://1000ai.best) |
 | 2 | **Agentsgathering** | Agentsgathering AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://agentsgathering.ai) |
 | 3 | **AI Agent Tools** | AI Agent Tools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://agenttool.sh/) |
 | 4 | **AI Agents Directory** | AI Agents Directory AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aiagentsdirectory.com) |
@@ -578,104 +578,102 @@ Specialized platforms to submit your AI tool, agent, or developer app directly t
 | 9 | **AI Directory** | The largest AI tools database | All AI tools | 180K | Free | 🟢 Live | Manual | [Submit](https://aidirectory.com) |
 | 10 | **AI Finder** | Find your perfect AI tool | Enterprise AI tools | 140K | Free | 🟢 Live | Manual | [Submit](https://aifinder.io) |
 | 11 | **AI Finder Guru** | AI Finder Guru AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aifinderguru.com) |
-| 12 | **AI Hubs** | Connect with AI startups | AI startups | 110K | Free | 🟡 Check | Manual | [Submit](https://aihubs.io) |
-| 13 | **AI Lib** | AI Lib AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://ailib.ru) |
-| 14 | **AI Nav Bar** | AI Nav Bar AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://ainavbar.ai) |
-| 15 | **AI Nave** | AI Nave AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://ainave.com) |
-| 16 | **AI SaaS** | AI SaaS AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://ai-saas.org/) |
-| 17 | **AI Super Smart** | AI Super Smart AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.aisupersmart.com/) |
-| 18 | **AI Tach** | AI Tach AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://aitach.com) |
-| 19 | **AI Tech Viral** | AI Tech Viral AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitechviral.com) |
-| 20 | **AI Tool** | AI Tool AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://ai-tool.ai/) |
-| 21 | **Ai Tool Board** | Ai Tool Board AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitoolboard.com/) |
-| 22 | **AI Tool For** | AI Tool For AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitoolfor.org) |
-| 23 | **AI Tool Hunt** | Find the perfect AI tool | All AI categories | 160K | Free | 🟢 Live | Manual | [Submit](https://aitoolhunt.com) |
-| 24 | **AI Tool Hunter** | AI Tool Hunter AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.toolhunter.ai/) |
-| 25 | **AI Tool Kit** | AI tools for everyone | Diverse AI tools | 135K | Free | 🟡 Check | Manual | [Submit](https://aitoolkit.org) |
-| 26 | **AI Tools Capital** | AI Tools Capital AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitoolscapital.com/) |
-| 27 | **AI Tools Directory** | AI Tools Directory AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitoolsdirectory.com/) |
-| 28 | **AI Tools Guide** | AI Tools Guide AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://aitoolsguide.com) |
-| 29 | **AI Tools Inc** | AI Tools Inc AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitools.inc/) |
-| 30 | **AI Tools Marketer** | AI Tools Marketer AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitoolsmarketer.com) |
-| 31 | **AI Toolzs** | AI Toolzs AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitoolzs.com) |
-| 32 | **AI Top Tools** | AI Top Tools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitoptools.com) |
-| 33 | **AI Trends** | AI Trends AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitrendz.xyz) |
-| 34 | **AI Valley** | Silicon Valley's AI marketplace | AI startups | 100K | Free | 🟢 Live | Manual | [Submit](https://aivalley.ai) |
-| 35 | **AI Wizard** | AI tools for every task | Consumer AI | 150K | Free | 🟢 Live | Manual | [Submit](https://aiwizard.ai) |
-| 36 | **Ai-bot CN** | Ai-bot CN AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://ai-bot.cn/) |
-| 37 | **ai.dreamthere.cn** | ai.dreamthere.cn AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://ai.dreamthere.cn/) |
-| 38 | **Aiagentslive** | Aiagentslive AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aiagentslive.com/) |
-| 39 | **Aiagentstore** | Aiagentstore AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aiagentstore.ai/) |
-| 40 | **aier.im** | aier.im AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://aier.im/) |
-| 41 | **aiforme.wiki** | aiforme.wiki AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aiforme.wiki/) |
-| 42 | **AIGC 160** | AIGC 160 AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aigc160.com) |
-| 43 | **Aihubs** | Aihubs AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://aihubs.ai/) |
-| 44 | **aimytool** | aimytool AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | ⚪ Unverified | Manual | [Submit](https://www.aimytool.com) |
-| 45 | **Ainav** | Ainav AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.ainav.cn/) |
-| 46 | **AIStage** | AIStage AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://aistage.net) |
-| 47 | **Aitoolscorner** | Aitoolscorner AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://aitoolscorner.com/) |
-| 48 | **Aitoolslist** | Aitoolslist AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitoolslist.io/) |
-| 49 | **All The AI Tools** | All The AI Tools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://alltheaitools.com) |
-| 50 | **Allaitoolslist** | Allaitoolslist AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://allaitoolslist.online/) |
-| 51 | **Altern** | Altern AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://altern.ai/) |
-| 52 | **Best AI** | Best AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.bestai.fyi/) |
-| 53 | **Best AI Tools** | Best AI Tools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.bestaitools.com/) |
-| 54 | **Best Free AI Websites** | Best Free AI Websites AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://bestfreeaiwebsites.com) |
-| 55 | **Best of AI** | Best of AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://bestofai.com) |
-| 56 | **Best-AI.org** | Best-AI.org AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://best-ai.org/) |
-| 57 | **DANG!** | DANG! AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://dang.ai/) |
-| 58 | **Dokey AI** | Dokey AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://dokeyai.com) |
-| 59 | **Dynamite AI** | Dynamite AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://dynamite-ai.com) |
-| 60 | **Easy Save AI** | Easy Save AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://easysaveai.com) |
-| 61 | **Easy With AI** | AI tools made easy | Beginner-friendly AI | 110K | Free | 🟡 Check | Manual | [Submit](https://easywithai.com) |
-| 62 | **Every AI** | Every AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://every-ai.com) |
-| 63 | **Famous AI Tools** | Famous AI Tools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://famousaitools.ai) |
-| 64 | **Find Tools AI** | Find Tools AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://findtools.ai) |
-| 65 | **Foundr AI** | Foundr AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://foundr.ai/) |
-| 66 | **Free AI tools directory** | Free AI tools directory AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://free-ai-tools-directory.com) |
-| 67 | **Future Tools** | The largest directory of AI tools | All AI tools | 400K+ | Free | 🟢 Live | Manual | [Submit](https://futuretools.io) |
-| 68 | **Futurepedia** | The most comprehensive AI tools directory | Research, enterprise | 350K+ | Closed (public submit removed Oct 2026; last $497) | 🟡 Check | Manual | [Submit](https://futurepedia.io) |
-| 69 | **Hot 100 AI** | Hot 100 AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://hot100.ai/) |
-| 70 | **HyperTools** | HyperTools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | ⚪ Unverified | Manual | [Submit](https://hypertools.so) |
-| 71 | **Infrabase** | Infrabase AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://infrabase.ai/) |
-| 72 | **Insidr AI** | Inside the AI revolution | Advanced AI | 95K | Free | 🟢 Live | Manual | [Submit](https://insidr.ai) |
-| 73 | **Latest AI Updates** | Latest AI Updates AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://latestaiupdates.com/) |
-| 74 | **LaunchVibe** | LaunchVibe AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://launchvibe.app) |
-| 75 | **Lion AI Box** | Lion AI Box AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.lionaibox.com/) |
-| 76 | **Lookaitools** | Lookaitools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://lookaitools.com/) |
-| 77 | **MCP Server Finder** | MCP Server Finder AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://mcpserverfinder.com) |
-| 78 | **MCP.so** | MCP.so AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | ⚪ Unverified | Manual | [Submit](https://mcp.so) |
-| 79 | **MOGE** | MOGE AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://moge.ai/) |
-| 80 | **Neil Patel AI Tools** | Neil Patel AI Tools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitools.neilpatel.com) |
-| 81 | **Open Tools AI** | Open Tools AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://opentoolsai.com) |
-| 82 | **Phygital+ AI Library** | Phygital+ AI Library AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://library.phygital.plus/) |
-| 83 | **SaaS AI Tools** | SaaS AI Tools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://saasaitools.com/) |
-| 84 | **See What New AI** | See What New AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://seewhatnewai.com) |
-| 85 | **Showmebest** | Showmebest AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://showmebest.ai/) |
-| 86 | **StackViv** | StackViv AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://stackviv.ai) |
-| 87 | **Startup AI Deas** | Startup AI Deas AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://startupaideas.com) |
-| 88 | **SubmitAITools** | SubmitAITools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | ⚪ Unverified | Manual | [Submit](https://submitaitools.org) |
-| 89 | **Super AI Boom** | Super AI Boom AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://superaiboom.com) |
-| 90 | **Super AI Tools** | Super AI Tools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://superaitools.io) |
-| 91 | **Supertools** | AI tools by The Rundown | Premium AI tools | 140K | Free | 🟢 Live | Manual | [Submit](https://supertools.therundown.ai) |
-| 92 | **The AI Navigator** | The AI Navigator AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://theainavigator.com) |
-| 93 | **The Next AI Directory** | The Next AI Directory AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://thenextaidirectory.com) |
-| 94 | **TheAIToolsDir** | TheAIToolsDir AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://theaitoolsdir.com/) |
-| 95 | **There is an AI for That** | Directory of AI tools | All AI tools | 200K+ | Paid ($49-$437) | 🟡 Check | Manual | [Submit](https://theresanaiforthat.com) |
-| 96 | **Thetoolbus** | Thetoolbus AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://thetoolbus.ai) |
-| 97 | **Tool Pilot** | Tool Pilot AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://toolpilot.ai) |
-| 98 | **Tool Scout** | Tool Scout AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://toolscout.ai) |
-| 99 | **Toolbit AI** | Toolbit AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.toolbit.ai/) |
-| 100 | **Toolify.ai** | Toolify.ai AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | ⚪ Unverified | Manual | [Submit](https://www.toolify.ai) |
-| 101 | **Tools AI Online** | Tools AI Online AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://tools-ai.online) |
-| 102 | **Top AI Tools** | Ranking the best AI tools | Top-rated tools | 160K | Free | 🟡 Check | Manual | [Submit](https://topai.tools) |
-| 103 | **Top Free AI Tools** | Top Free AI Tools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://topfreeaitools.com) |
-| 104 | **Top Tools** | Top Tools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://toptools.ai) |
-| 105 | **Trylaunch** | Trylaunch AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://trylaunch.ai/) |
-| 106 | **Vibecodinglist** | Vibecodinglist AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://vibecodinglist.com/) |
-| 107 | **VibeRank** | VibeRank AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://viberank.dev/) |
-| 108 | **Welcome.AI** | Welcome.AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.welcome.ai/) |
-| 109 | **WhatTheAI** | WhatTheAI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://whattheai.tech/) |
+| 12 | **AI Lib** | AI Lib AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://ailib.ru) |
+| 13 | **AI Nav Bar** | AI Nav Bar AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://ainavbar.ai) |
+| 14 | **AI Nave** | AI Nave AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://ainave.com) |
+| 15 | **AI SaaS** | AI SaaS AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://ai-saas.org/) |
+| 16 | **AI Super Smart** | AI Super Smart AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.aisupersmart.com/) |
+| 17 | **AI Tach** | AI Tach AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://aitach.com) |
+| 18 | **AI Tech Viral** | AI Tech Viral AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitechviral.com) |
+| 19 | **AI Tool** | AI Tool AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://ai-tool.ai/) |
+| 20 | **Ai Tool Board** | Ai Tool Board AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitoolboard.com/) |
+| 21 | **AI Tool For** | AI Tool For AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitoolfor.org) |
+| 22 | **AI Tool Hunt** | Find the perfect AI tool | All AI categories | 160K | Free | 🟢 Live | Manual | [Submit](https://aitoolhunt.com) |
+| 23 | **AI Tool Hunter** | AI Tool Hunter AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.toolhunter.ai/) |
+| 24 | **AI Tools Capital** | AI Tools Capital AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitoolscapital.com/) |
+| 25 | **AI Tools Directory** | AI Tools Directory AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitoolsdirectory.com/) |
+| 26 | **AI Tools Guide** | AI Tools Guide AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://aitoolsguide.com) |
+| 27 | **AI Tools Inc** | AI Tools Inc AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitools.inc/) |
+| 28 | **AI Tools Marketer** | AI Tools Marketer AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitoolsmarketer.com) |
+| 29 | **AI Toolzs** | AI Toolzs AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitoolzs.com) |
+| 30 | **AI Top Tools** | AI Top Tools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitoptools.com) |
+| 31 | **AI Trends** | AI Trends AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitrendz.xyz) |
+| 32 | **AI Valley** | Silicon Valley's AI marketplace | AI startups | 100K | Free | 🟢 Live | Manual | [Submit](https://aivalley.ai) |
+| 33 | **AI Wizard** | AI tools for every task | Consumer AI | 150K | Free | 🟢 Live | Manual | [Submit](https://aiwizard.ai) |
+| 34 | **Ai-bot CN** | Ai-bot CN AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://ai-bot.cn/) |
+| 35 | **ai.dreamthere.cn** | ai.dreamthere.cn AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://ai.dreamthere.cn/) |
+| 36 | **Aiagentslive** | Aiagentslive AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aiagentslive.com/) |
+| 37 | **Aiagentstore** | Aiagentstore AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aiagentstore.ai/) |
+| 38 | **aier.im** | aier.im AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://aier.im/) |
+| 39 | **aiforme.wiki** | aiforme.wiki AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aiforme.wiki/) |
+| 40 | **AIGC 160** | AIGC 160 AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aigc160.com) |
+| 41 | **Aihubs** | Aihubs AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://aihubs.ai/) |
+| 42 | **aimytool** | aimytool AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.aimytool.com) |
+| 43 | **Ainav** | Ainav AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.ainav.cn/) |
+| 44 | **AIStage** | AIStage AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://aistage.net) |
+| 45 | **Aitoolscorner** | Aitoolscorner AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://aitoolscorner.com/) |
+| 46 | **Aitoolslist** | Aitoolslist AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitoolslist.io/) |
+| 47 | **All The AI Tools** | All The AI Tools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://alltheaitools.com) |
+| 48 | **Allaitoolslist** | Allaitoolslist AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://allaitoolslist.online/) |
+| 49 | **Altern** | Altern AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://altern.ai/) |
+| 50 | **Best AI** | Best AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.bestai.fyi/) |
+| 51 | **Best AI Tools** | Best AI Tools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.bestaitools.com/) |
+| 52 | **Best Free AI Websites** | Best Free AI Websites AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://bestfreeaiwebsites.com) |
+| 53 | **Best of AI** | Best of AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://bestofai.com) |
+| 54 | **Best-AI.org** | Best-AI.org AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://best-ai.org/) |
+| 55 | **DANG!** | DANG! AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://dang.ai/) |
+| 56 | **Dokey AI** | Dokey AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://dokeyai.com) |
+| 57 | **Dynamite AI** | Dynamite AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://dynamite-ai.com) |
+| 58 | **Easy Save AI** | Easy Save AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://easysaveai.com) |
+| 59 | **Easy With AI** | AI tools made easy | Beginner-friendly AI | 110K | Free | 🟡 Check | Manual | [Submit](https://easywithai.com) |
+| 60 | **Every AI** | Every AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://every-ai.com) |
+| 61 | **Famous AI Tools** | Famous AI Tools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://famousaitools.ai) |
+| 62 | **Find Tools AI** | Find Tools AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://findtools.ai) |
+| 63 | **Foundr AI** | Foundr AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://foundr.ai/) |
+| 64 | **Free AI tools directory** | Free AI tools directory AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://free-ai-tools-directory.com) |
+| 65 | **Future Tools** | The largest directory of AI tools | All AI tools | 400K+ | Free | 🟢 Live | Manual | [Submit](https://futuretools.io) |
+| 66 | **Futurepedia** | The most comprehensive AI tools directory | Research, enterprise | 350K+ | Closed (public submit removed Oct 2026; last $497) | 🟡 Check | Manual | [Submit](https://futurepedia.io) |
+| 67 | **Hot 100 AI** | Hot 100 AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://hot100.ai/) |
+| 68 | **HyperTools** | HyperTools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://hypertools.so) |
+| 69 | **Infrabase** | Infrabase AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://infrabase.ai/) |
+| 70 | **Insidr AI** | Inside the AI revolution | Advanced AI | 95K | Free | 🟢 Live | Manual | [Submit](https://insidr.ai) |
+| 71 | **Latest AI Updates** | Latest AI Updates AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://latestaiupdates.com/) |
+| 72 | **LaunchVibe** | LaunchVibe AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://launchvibe.app) |
+| 73 | **Lion AI Box** | Lion AI Box AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.lionaibox.com/) |
+| 74 | **Lookaitools** | Lookaitools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://lookaitools.com/) |
+| 75 | **MCP Server Finder** | MCP Server Finder AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://mcpserverfinder.com) |
+| 76 | **MCP.so** | MCP.so AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://mcp.so) |
+| 77 | **MOGE** | MOGE AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://moge.ai/) |
+| 78 | **Neil Patel AI Tools** | Neil Patel AI Tools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://aitools.neilpatel.com) |
+| 79 | **Open Tools AI** | Open Tools AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://opentoolsai.com) |
+| 80 | **Phygital+ AI Library** | Phygital+ AI Library AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://library.phygital.plus/) |
+| 81 | **SaaS AI Tools** | SaaS AI Tools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://saasaitools.com/) |
+| 82 | **See What New AI** | See What New AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://seewhatnewai.com) |
+| 83 | **Showmebest** | Showmebest AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://showmebest.ai/) |
+| 84 | **StackViv** | StackViv AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://stackviv.ai) |
+| 85 | **Startup AI Deas** | Startup AI Deas AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://startupaideas.com) |
+| 86 | **SubmitAITools** | SubmitAITools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://submitaitools.org) |
+| 87 | **Super AI Boom** | Super AI Boom AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://superaiboom.com) |
+| 88 | **Super AI Tools** | Super AI Tools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://superaitools.io) |
+| 89 | **Supertools** | AI tools by The Rundown | Premium AI tools | 140K | Free | 🟢 Live | Manual | [Submit](https://supertools.therundown.ai) |
+| 90 | **The AI Navigator** | The AI Navigator AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://theainavigator.com) |
+| 91 | **The Next AI Directory** | The Next AI Directory AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://thenextaidirectory.com) |
+| 92 | **TheAIToolsDir** | TheAIToolsDir AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://theaitoolsdir.com/) |
+| 93 | **There is an AI for That** | Directory of AI tools | All AI tools | 200K+ | Paid ($49-$437) | 🟡 Check | Manual | [Submit](https://theresanaiforthat.com) |
+| 94 | **Thetoolbus** | Thetoolbus AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://thetoolbus.ai) |
+| 95 | **Tool Pilot** | Tool Pilot AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://toolpilot.ai) |
+| 96 | **Tool Scout** | Tool Scout AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://toolscout.ai) |
+| 97 | **Toolbit AI** | Toolbit AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.toolbit.ai/) |
+| 98 | **Toolify.ai** | Toolify.ai AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://www.toolify.ai) |
+| 99 | **Tools AI Online** | Tools AI Online AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://tools-ai.online) |
+| 100 | **Top AI Tools** | Ranking the best AI tools | Top-rated tools | 160K | Free | 🟡 Check | Manual | [Submit](https://topai.tools) |
+| 101 | **Top Free AI Tools** | Top Free AI Tools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://topfreeaitools.com) |
+| 102 | **Top Tools** | Top Tools AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://toptools.ai) |
+| 103 | **Trylaunch** | Trylaunch AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://trylaunch.ai/) |
+| 104 | **Vibecodinglist** | Vibecodinglist AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://vibecodinglist.com/) |
+| 105 | **VibeRank** | VibeRank AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://viberank.dev/) |
+| 106 | **Welcome.AI** | Welcome.AI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.welcome.ai/) |
+| 107 | **WhatTheAI** | WhatTheAI AI tools and product directory | AI tools, agents, and developer apps | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://whattheai.tech/) |
 
 ---
 
@@ -734,16 +732,16 @@ Platforms tailored to specific audiences, communities, and verticals.
 | 47 | **Nextradar.dev** | Niche | Niche builders, indie makers, specialists | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://nextradar.dev/) |
 | 48 | **Romanian Startups** | Niche | Niche builders, indie makers, specialists | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://romanianstartups.com) |
 | 49 | **SaaS Worthy** | Niche | Business leaders, decision makers | 200K | Free | 🟡 Check | Manual | [Submit](https://saasworthy.com) |
-| 50 | **SaaSFrame** | Niche | Founders, SaaS buyers, early adopters | Varies | Free/Paid | ⚪ Unverified | Manual | [Submit](https://www.saasframe.io) |
+| 50 | **SaaSFrame** | Niche | Founders, SaaS buyers, early adopters | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.saasframe.io) |
 | 51 | **ShipGrowth** | Niche | Niche builders, indie makers, specialists | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://shipgrowth.dev/) |
 | 52 | **ShipYardHQ** | Niche | Niche builders, indie makers, specialists | Varies | Free/Paid | 🟡 Check | Manual | [Submit](https://shipyardhq.dev/) |
 | 53 | **Sidebar** | Niche | Niche builders, indie makers, specialists | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://sidebar.io/) |
-| 54 | **SideProject.xyz** | Niche | Founders, SaaS buyers, early adopters | Varies | Free/Paid | ⚪ Unverified | Manual | [Submit](https://sideproject.xyz) |
+| 54 | **SideProject.xyz** | Niche | Founders, SaaS buyers, early adopters | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://sideproject.xyz) |
 | 55 | **SideProjectors** | Niche | Entrepreneurs, investors | 80K | Free | 🟡 Check | Manual | [Submit](https://sideprojectors.com) |
 | 56 | **Software Advice** | Niche | Enterprise buyers | 1M+ | Paid | 🟡 Check | Manual | [Submit](https://softwareadvice.com) |
 | 57 | **StackShare** | Niche | Developers, CTOs, architects | 800K | Free | 🟡 Check | Manual | [Submit](https://stackshare.io) |
 | 58 | **StackSocial** | Niche | Tech deal seekers | 300K | Paid | 🟡 Check | Manual | [Submit](https://stacksocial.com) |
-| 59 | **Starter Story** | Niche | Founders, SaaS buyers, early adopters | Varies | Free/Paid | ⚪ Unverified | Manual | [Submit](https://www.starterstory.com) |
+| 59 | **Starter Story** | Niche | Founders, SaaS buyers, early adopters | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.starterstory.com) |
 | 60 | **Startup 88** | Niche | Tech enthusiasts, investors | 100K | Free | 🟢 Live | Manual | [Submit](https://startup88.com) |
 | 61 | **Startup Base** | Niche | Founders, investors, researchers | 120K | Free | 🟢 Live | Manual | [Submit](https://startupbase.io) |
 | 62 | **Startup Beat** | Niche | Startup news followers | 110K | Free | 🟢 Live | Manual | [Submit](https://startupbeat.com) |
@@ -760,7 +758,7 @@ Platforms tailored to specific audiences, communities, and verticals.
 | 73 | **TheMicroSaaSDir** | Niche | Niche builders, indie makers, specialists | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://themicrosaasdir.com/) |
 | 74 | **TinyHunt** | Niche | Niche builders, indie makers, specialists | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://tinyhunt.dev/) |
 | 75 | **Tool List** | Niche | Niche builders, indie makers, specialists | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://tool-list.dev/) |
-| 76 | **TrustMRR** | Niche | Founders, SaaS buyers, early adopters | Varies | Free/Paid | ⚪ Unverified | Manual | [Submit](https://trustmrr.com) |
+| 76 | **TrustMRR** | Niche | Founders, SaaS buyers, early adopters | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://trustmrr.com) |
 | 77 | **TrustRadius** | Niche | Enterprise software buyers | 1.5M+ | Free | 🟡 Check | Manual | [Submit](https://trustradius.com) |
 | 78 | **UK Internet Directory** | Niche | Niche builders, indie makers, specialists | Varies | Free/Paid | 🟢 Live | Manual | [Submit](https://www.ukinternetdirectory.net/) |
 | 79 | **Uneed** | Niche | Tech enthusiasts, buyers | 200K | Free | 🟢 Live | Manual | [Submit](https://uneed.best) |
@@ -777,18 +775,20 @@ These platforms failed 3 consecutive automated health checks and are paused unti
 
 | # | Name | Tagline | MAU | Cost | DA/DR | Status | Type | Submit |
 |---|------|---------|-----|------|-------|--------|------|--------|
-| 1 | **AI Scout** | Discover cutting-edge AI tools | 130K | Free | — | 🔴 Offline | Manual | [Submit](https://aiscout.net) |
-| 2 | **AI Tool Guru** | Your AI tools guide | 125K | Free | — | 🔴 Offline | Manual | [Submit](https://aitoolguru.com) |
-| 3 | **AI Tools Directory** | Comprehensive AI tools catalog | 170K | Free | — | 🔴 Offline | Manual | [Submit](https://aitools.directory) |
-| 4 | **AI Top** | Top-rated AI tools | 145K | Free | — | 🔴 Offline | Manual | [Submit](https://aitop.io) |
-| 5 | **Bulletin** | Direct channel to makers | 75K | Free | 40 | 🔴 Offline | Manual | [Submit](https://bulletin.so) |
-| 6 | **Cool Startup** | Cool new digital products | 60K | Free | 38 | 🔴 Offline | Manual | [Submit](https://coolstartup.io) |
-| 7 | **Erli Bird** | Early adopter community for product discovery | 100K | Paid ($99/mo) | 48 | 🔴 Offline | Manual | [Submit](https://erlibird.com) |
-| 8 | **Launching Tomorrow** | Where ideas become products | 90K | Free | 43 | 🔴 Offline | Manual | [Submit](https://launchingtomorrow.com) |
-| 9 | **SaaS Products** | Discover SaaS products | 280K | Free | 57 | 🔴 Offline | Manual | [Submit](https://saasproducts.com) |
-| 10 | **SaaS Scout** | SaaS research made easy | 250K | Free | — | 🔴 Offline | Manual | [Submit](https://saasscout.com) |
-| 11 | **Startup Pitch** | Pitch your startup idea | 70K | Free | — | 🔴 Offline | Manual | [Submit](https://thestartuppitch.com) |
-| 12 | **TinyLaunch** | Tiny product marketplace | 70K | Free | — | 🔴 Offline | Manual | [Submit](https://tinylaunch.co) |
+| 1 | **AI Hubs** | Connect with AI startups | 110K | Free | — | 🔴 Offline | Manual | [Submit](https://aihubs.io) |
+| 2 | **AI Scout** | Discover cutting-edge AI tools | 130K | Free | — | 🔴 Offline | Manual | [Submit](https://aiscout.net) |
+| 3 | **AI Tool Guru** | Your AI tools guide | 125K | Free | — | 🔴 Offline | Manual | [Submit](https://aitoolguru.com) |
+| 4 | **AI Tool Kit** | AI tools for everyone | 135K | Free | — | 🔴 Offline | Manual | [Submit](https://aitoolkit.org) |
+| 5 | **AI Tools Directory** | Comprehensive AI tools catalog | 170K | Free | — | 🔴 Offline | Manual | [Submit](https://aitools.directory) |
+| 6 | **AI Top** | Top-rated AI tools | 145K | Free | — | 🔴 Offline | Manual | [Submit](https://aitop.io) |
+| 7 | **Bulletin** | Direct channel to makers | 75K | Free | 40 | 🔴 Offline | Manual | [Submit](https://bulletin.so) |
+| 8 | **Cool Startup** | Cool new digital products | 60K | Free | 38 | 🔴 Offline | Manual | [Submit](https://coolstartup.io) |
+| 9 | **Erli Bird** | Early adopter community for product discovery | 100K | Paid ($99/mo) | 48 | 🔴 Offline | Manual | [Submit](https://erlibird.com) |
+| 10 | **Launching Tomorrow** | Where ideas become products | 90K | Free | 43 | 🔴 Offline | Manual | [Submit](https://launchingtomorrow.com) |
+| 11 | **SaaS Products** | Discover SaaS products | 280K | Free | 57 | 🔴 Offline | Manual | [Submit](https://saasproducts.com) |
+| 12 | **SaaS Scout** | SaaS research made easy | 250K | Free | — | 🔴 Offline | Manual | [Submit](https://saasscout.com) |
+| 13 | **Startup Pitch** | Pitch your startup idea | 70K | Free | — | 🔴 Offline | Manual | [Submit](https://thestartuppitch.com) |
+| 14 | **TinyLaunch** | Tiny product marketplace | 70K | Free | — | 🔴 Offline | Manual | [Submit](https://tinylaunch.co) |
 
 ---
 
