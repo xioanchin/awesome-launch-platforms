@@ -238,7 +238,7 @@ function buildReadme(platforms) {
   const parts = [
     "# Awesome Launch Platforms 🚀",
     "",
-    `> A curated, health-checked list of ${platforms.length} launch platforms, startup directories, and Product Hunt alternatives to launch your SaaS, promote a startup, or submit your AI and developer tool.`,
+    `> A curated, health-checked list of 1,000+ launch platforms, startup directories, and Product Hunt alternatives to launch your SaaS, promote a startup, or submit your AI and developer tool.`,
     "",
     `[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Platforms](https://img.shields.io/badge/Platforms-${platforms.length}-blue) ![Verified Live](https://img.shields.io/badge/Verified%20Live-${verifiedCount}-brightgreen) ![MCP%20%2F%20API%20Ready](https://img.shields.io/badge/MCP%20%2F%20API%20Ready-${mcpCount}-purple) [![Follow Founder on X](https://img.shields.io/badge/X-@azy7o6-black?logo=x)](https://x.com/azy7o6)`,
     "",
