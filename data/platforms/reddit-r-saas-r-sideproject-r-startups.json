@@ -2,6 +2,7 @@
   "name": "Reddit (r/SaaS, r/SideProject, r/Startups)",
   "slug": "reddit-r-saas-r-sideproject-r-startups",
   "tier": "tier-1",
+  "order": 4,
   "tagline": "The front page of the internet",
   "category": "General",
   "primary_audience": "Diverse tech community, potential customers, investors",

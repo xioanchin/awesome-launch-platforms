@@ -2,6 +2,7 @@
   "name": "Indie Hackers",
   "slug": "indie-hackers",
   "tier": "tier-1",
+  "order": 5,
   "tagline": "Work on projects that matter",
   "category": "General",
   "primary_audience": "Bootstrapped founders, indie makers, side hustlers",

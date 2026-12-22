@@ -94,6 +94,9 @@ function validatePlatform(p, filename) {
   if (!VALID_STATUSES.has(p.status)) {
     errors.push(`${filename}: invalid status "${p.status}"`);
   }
+  if (p.order !== undefined && p.order !== null && (!Number.isInteger(p.order) || p.order < 1)) {
+    errors.push(`${filename}: invalid order "${p.order}" (must be a positive integer)`);
+  }
 
   for (const urlField of ["url", "submit_url"]) {
     if (p[urlField]) {
@@ -153,24 +156,13 @@ async function loadPlatforms() {
   return platforms;
 }
 
-function renderFeaturedCard(p) {
-  const lines = [
-    `### ⭐ ${p.name} — ${p.featured_badge || "Featured Platform"}`,
-    "",
-    `> **Editor's Pick (Built by the maintainer)** · **Status:** ${statusBadge(p.status)} · **Submission:** ${typeBadge(p.submission_type)}`,
-    "",
-    `- **Tagline**: ${p.tagline}`,
-    `- **Best For**: ${p.best_for || "AI tools, developer tools, SaaS"}`,
-    `- **Primary Audience**: ${p.primary_audience}`,
-    `- **MAU**: ${p.mau}`,
-    `- **Submission Cost**: ${p.cost}`,
-    `- **Submission Time**: ${p.submission_time || "Varies"}`,
-    `- **SEO Authority**: ${p.authority != null ? `DA/DR ${p.authority}` : "—"}`,
-    `- **Website**: [${p.url}](${p.url})`,
-    `- **Submission Link**: [${p.submit_url}](${p.submit_url})`,
-  ];
-  if (p.tips) lines.push(`- **Tips**: ${p.tips}`);
-  return lines.join("\n");
+function sortPlatforms(items) {
+  return [...items].sort((a, b) => {
+    const aOrder = typeof a.order === "number" ? a.order : Number.POSITIVE_INFINITY;
+    const bOrder = typeof b.order === "number" ? b.order : Number.POSITIVE_INFINITY;
+    if (aOrder !== bOrder) return aOrder - bOrder;
+    return a.name.localeCompare(b.name);
+  });
 }
 
 function renderTier1Card(p) {
@@ -183,7 +175,7 @@ function renderTier1Card(p) {
     `- **Submission Cost**: ${p.cost}`,
     `- **Best For**: ${p.best_for || "Startups, SaaS"}`,
     `- **Submission Time**: ${p.submission_time || "Varies"}`,
-    `- **SEO Authority**: ${p.authority != null ? `DA/DR ${p.authority}` : "—"}`,
+    `- **SEO Authority**: ${p.authority != null ? `DA/DR ${p.authority}` : "Emerging"}`,
     `- **Submission Link**: [${p.submit_url}](${p.submit_url})`,
   ];
   if (p.tips) lines.push(`- **Tips**: ${p.tips}`);
@@ -193,7 +185,7 @@ function renderTier1Card(p) {
 function renderTable(items, mode) {
   if (items.length === 0) return "_No platforms in this section yet._";
 
-  const sorted = [...items].sort((a, b) => a.name.localeCompare(b.name));
+  const sorted = sortPlatforms(items);
 
   if (mode === "tier-2") {
     const header = [
@@ -234,11 +226,10 @@ function buildReadme(platforms) {
   const active = platforms.filter((p) => p.status !== "offline");
   const offline = platforms.filter((p) => p.status === "offline");
 
-  const featured = active.filter((p) => p.tier === "featured" || p.featured);
-  const tier1 = active.filter((p) => p.tier === "tier-1" && !p.featured);
-  const tier2 = active.filter((p) => p.tier === "tier-2" && !p.featured);
-  const tier3 = active.filter((p) => p.tier === "tier-3" && !p.featured);
-  const tier4 = active.filter((p) => p.tier === "tier-4" && !p.featured);
+  const tier1 = sortPlatforms(active.filter((p) => p.tier === "tier-1"));
+  const tier2 = active.filter((p) => p.tier === "tier-2");
+  const tier3 = active.filter((p) => p.tier === "tier-3");
+  const tier4 = active.filter((p) => p.tier === "tier-4");
 
   const verifiedCount = platforms.filter((p) => p.status === "active").length;
   const mcpCount = platforms.filter((p) => p.submission_type === "mcp" || p.submission_type === "api" || p.submission_type === "hybrid").length;
@@ -247,18 +238,19 @@ function buildReadme(platforms) {
   const parts = [
     "# Awesome Launch Platforms 🚀",
     "",
-    `> A curated, structured, health-checked list of **${platforms.length} launch platforms** to promote your startup, SaaS, AI tool, or developer tool.`,
+    `> A curated, health-checked list of ${platforms.length} launch platforms, startup directories, and Product Hunt alternatives to launch your SaaS, promote a startup, or submit your AI and developer tool.`,
     "",
     `[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Platforms](https://img.shields.io/badge/Platforms-${platforms.length}-blue) ![Verified Live](https://img.shields.io/badge/Verified%20Live-${verifiedCount}-brightgreen) ![MCP%20%2F%20API%20Ready](https://img.shields.io/badge/MCP%20%2F%20API%20Ready-${mcpCount}-purple)`,
     "",
     "Every entry is stored as structured JSON in [`data/platforms/`](data/platforms/) so pull requests never conflict, dead links get flagged automatically by GitHub Actions, and tools can consume this dataset directly.",
     "",
+    "> Maintained as an open dataset by Team FutureStack. For the full 2026 breakdown, DR comparisons, and 7-day rollout plan, see the [84 Best Product Launch Platforms in 2026 guide](https://www.usefuturestack.com/blog/product-launch-platforms).",
+    "",
     "## Table of Contents",
     "",
-    "- [Featured #1: Best for AI Tools & Dev Tools](#featured-1-best-for-ai-tools--dev-tools)",
-    "- [Tier 1: High-Impact Launch Platforms](#tier-1-high-impact-launch-platforms)",
-    "- [Tier 2: Startup Platforms](#tier-2-startup-platforms)",
-    "- [Tier 3: AI & Tool Platforms](#tier-3-ai--tool-platforms)",
+    "- [Tier 1: Core Launch Platforms](#tier-1-core-launch-platforms)",
+    "- [Tier 2: Startup Directories & Launch Platforms](#tier-2-startup-directories--launch-platforms)",
+    "- [Tier 3: AI Tool Directories & Launch Platforms](#tier-3-ai-tool-directories--launch-platforms)",
     "- [Tier 4: Niche & Specialized Platforms](#tier-4-niche--specialized-platforms)",
     ...(offline.length > 0 ? ["- [Offline / Paused Platforms](#offline--paused-platforms)"] : []),
     "- [Launch Strategy Guide](#launch-strategy-guide)",
@@ -269,31 +261,25 @@ function buildReadme(platforms) {
     "",
     "---",
     "",
-    "## Featured #1: Best for AI Tools & Dev Tools",
+    "## Tier 1: Core Launch Platforms",
     "",
-    featured.map(renderFeaturedCard).join("\n\n"),
-    "",
-    "---",
-    "",
-    "## Tier 1: High-Impact Launch Platforms",
-    "",
-    "Major community platforms that can drive significant launch-day traffic and strong SEO authority.",
+    "Essential launch platforms and Product Hunt alternatives covering daily leaderboards, AI and developer tool discovery, technical communities, subreddits, and founder stories.",
     "",
     tier1.map(renderTier1Card).join("\n\n"),
     "",
     "---",
     "",
-    "## Tier 2: Startup Platforms",
+    "## Tier 2: Startup Directories & Launch Platforms",
     "",
-    "Startup directories and review platforms for backlinks and steady referral traffic.",
+    "Tech startup directories, startup listing websites, and SaaS review platforms for steady referral traffic and authority.",
     "",
     renderTable(tier2, "tier-2"),
     "",
     "---",
     "",
-    "## Tier 3: AI & Tool Platforms",
+    "## Tier 3: AI Tool Directories & Launch Platforms",
     "",
-    "Specialized directories focused on AI tools, agents, and apps.",
+    "Specialized platforms to submit your AI tool, agent, or developer app directly to AI buyers.",
     "",
     renderTable(tier3, "tier-3"),
     "",

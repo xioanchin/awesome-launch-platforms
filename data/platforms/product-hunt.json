@@ -2,6 +2,7 @@
   "name": "Product Hunt",
   "slug": "product-hunt",
   "tier": "tier-1",
+  "order": 1,
   "tagline": "The best new products, every day",
   "category": "General",
   "primary_audience": "Early adopters, tech enthusiasts, venture investors",

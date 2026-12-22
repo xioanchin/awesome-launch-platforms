@@ -2,6 +2,7 @@
   "name": "Hacker News (Show HN)",
   "slug": "hacker-news-show-hn",
   "tier": "tier-1",
+  "order": 3,
   "tagline": "Anything that good hackers would find interesting",
   "category": "General",
   "primary_audience": "Developers, CTOs, startup founders, engineers",

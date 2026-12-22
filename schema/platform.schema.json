@@ -10,6 +10,10 @@
       "type": "string",
       "enum": ["featured", "tier-1", "tier-2", "tier-3", "tier-4"]
     },
+    "order": {
+      "type": ["integer", "null"],
+      "minimum": 1
+    },
     "featured": { "type": "boolean" },
     "featured_badge": { "type": "string" },
     "tagline": { "type": "string", "minLength": 1 },
