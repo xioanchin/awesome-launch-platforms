@@ -157,10 +157,30 @@ async function loadPlatforms() {
 }
 
 function sortPlatforms(items) {
+  const statusRank = { active: 0, degraded: 1, unverified: 2, offline: 3 };
   return [...items].sort((a, b) => {
     const aOrder = typeof a.order === "number" ? a.order : Number.POSITIVE_INFINITY;
     const bOrder = typeof b.order === "number" ? b.order : Number.POSITIVE_INFINITY;
     if (aOrder !== bOrder) return aOrder - bOrder;
+
+    const aRank = statusRank[a.status] ?? 2;
+    const bRank = statusRank[b.status] ?? 2;
+    if (aRank !== bRank) return aRank - bRank;
+
+    const aAuth =
+      typeof a.authority === "number"
+        ? a.authority
+        : typeof a.open_pagerank === "number"
+          ? a.open_pagerank * 10
+          : -1;
+    const bAuth =
+      typeof b.authority === "number"
+        ? b.authority
+        : typeof b.open_pagerank === "number"
+          ? b.open_pagerank * 10
+          : -1;
+    if (aAuth !== bAuth) return bAuth - aAuth;
+
     return a.name.localeCompare(b.name);
   });
 }
@@ -189,35 +209,35 @@ function renderTable(items, mode) {
 
   if (mode === "tier-2") {
     const header = [
-      "| # | Name | Tagline | MAU | Cost | DA/DR | Status | Type | Submit |",
-      "|---|------|---------|-----|------|-------|--------|------|--------|",
+      "| # | Name | Tagline | Cost | DA/DR | Status | Verified | Type | Submit |",
+      "|---|------|---------|------|-------|--------|----------|------|--------|",
     ];
     const rows = sorted.map(
       (p, i) =>
-        `| ${i + 1} | **${escapeCell(p.name)}** | ${escapeCell(p.tagline)} | ${escapeCell(p.mau)} | ${escapeCell(p.cost)} | ${formatAuthority(p)} | ${statusBadge(p.status)} | ${typeBadge(p.submission_type)} | [Submit](${p.submit_url}) |`,
+        `| ${i + 1} | **${escapeCell(p.name)}** | ${escapeCell(p.tagline)} | ${escapeCell(p.cost)} | ${formatAuthority(p)} | ${statusBadge(p.status)} | ${escapeCell(p.last_verified || "Pending")} | ${typeBadge(p.submission_type)} | [Submit](${p.submit_url}) |`,
     );
     return [...header, ...rows].join("\n");
   }
 
   if (mode === "tier-3") {
     const header = [
-      "| # | Name | Tagline | Best For | MAU | Cost | Status | Type | Submit |",
-      "|---|------|---------|----------|-----|------|--------|------|--------|",
+      "| # | Name | Tagline | Best For | Cost | DA/DR | Status | Verified | Submit |",
+      "|---|------|---------|----------|------|-------|--------|----------|--------|",
     ];
     const rows = sorted.map(
       (p, i) =>
-        `| ${i + 1} | **${escapeCell(p.name)}** | ${escapeCell(p.tagline)} | ${escapeCell(p.best_for || p.category)} | ${escapeCell(p.mau)} | ${escapeCell(p.cost)} | ${statusBadge(p.status)} | ${typeBadge(p.submission_type)} | [Submit](${p.submit_url}) |`,
+        `| ${i + 1} | **${escapeCell(p.name)}** | ${escapeCell(p.tagline)} | ${escapeCell(p.best_for || p.category)} | ${escapeCell(p.cost)} | ${formatAuthority(p)} | ${statusBadge(p.status)} | ${escapeCell(p.last_verified || "Pending")} | [Submit](${p.submit_url}) |`,
     );
     return [...header, ...rows].join("\n");
   }
 
   const header = [
-    "| # | Name | Category | Primary Audience | MAU | Cost | Status | Type | Submit |",
-    "|---|------|----------|------------------|-----|------|--------|------|--------|",
+    "| # | Name | Category | Primary Audience | Cost | DA/DR | Status | Verified | Submit |",
+    "|---|------|----------|------------------|------|-------|--------|----------|--------|",
   ];
   const rows = sorted.map(
     (p, i) =>
-      `| ${i + 1} | **${escapeCell(p.name)}** | ${escapeCell(p.category || p.tagline)} | ${escapeCell(p.primary_audience)} | ${escapeCell(p.mau)} | ${escapeCell(p.cost)} | ${statusBadge(p.status)} | ${typeBadge(p.submission_type)} | [Submit](${p.submit_url}) |`,
+      `| ${i + 1} | **${escapeCell(p.name)}** | ${escapeCell(p.category || p.tagline)} | ${escapeCell(p.primary_audience)} | ${escapeCell(p.cost)} | ${formatAuthority(p)} | ${statusBadge(p.status)} | ${escapeCell(p.last_verified || "Pending")} | [Submit](${p.submit_url}) |`,
   );
   return [...header, ...rows].join("\n");
 }
@@ -312,6 +332,13 @@ function buildReadme(platforms) {
     "---",
     "",
     "## Launch Strategy Guide",
+    "",
+    "### Playbooks by Product Type",
+    "",
+    "- **AI Tools & Agents:** Start with Product Hunt, FutureStack, Future Tools, AI Agents Directory, and MCP.so",
+    "- **Developer Tools & Open Source:** Prioritize Hacker News (Show HN), DevHunt, StackShare, and Dev Resources",
+    "- **B2B SaaS:** Build review presence early on G2, Capterra, Crunchbase, AlternativeTo, and SaaSHub",
+    "- **Pre-Launch & Waitlist:** Collect early testers on BetaList, Launching Next, MicroLaunch, and Uneed",
     "",
     "### The 7-Day Timeline",
     "",
