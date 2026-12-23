@@ -2,7 +2,7 @@
 
 Thanks for helping keep this the most accurate, up-to-date launch directory list on GitHub!
 
-Every platform lives in its own JSON file under `data/platforms/<slug>.json`. That way, pull requests never conflict with each other and our automated health checker can verify uptime, DNS, and SSL weekly.
+Every platform lives in its own JSON file under `data/platforms/<slug>.json`. That way, pull requests never conflict with each other and our automated health checker can verify uptime, DNS, and SSL daily.
 
 ## How to Add a Platform
 

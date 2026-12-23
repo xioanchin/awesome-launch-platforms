@@ -286,7 +286,7 @@ function buildReadme(platforms) {
     "",
     `> **Live Health Snapshot (${lastUpdated}):** **${platforms.length}** total platforms · **${verifiedCount}** live (200 OK) · **${degradedCount}** WAF/check · **${offline.length}** offline/paused`,
     "",
-    "> Maintained as an open dataset by Team FutureStack. For the full 2026 breakdown, DR comparisons, and 7-day rollout plan, see the [84 Best Product Launch Platforms in 2026 guide](https://www.usefuturestack.com/blog/product-launch-platforms).",
+    "> Maintained as an open dataset by Team FutureStack. For the full 2026 breakdown, DR comparisons, and 7-day rollout plan, see the [1,000+ Best Product Launch Platforms in 2026 guide](https://www.usefuturestack.com/blog/product-launch-platforms).",
     "",
     "## Full Directory Index",
     "",
