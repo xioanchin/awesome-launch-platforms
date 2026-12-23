@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const DATA_DIR = path.join(ROOT, "data", "platforms");
+const LISTS_DIR = path.join(ROOT, "lists");
 const README_PATH = path.join(ROOT, "README.md");
 
 const VALID_TIERS = new Set(["featured", "tier-1", "tier-2", "tier-3", "tier-4"]);
@@ -242,17 +243,34 @@ function renderTable(items, mode) {
   return [...header, ...rows].join("\n");
 }
 
+function buildCategoryFile(title, description, items, mode) {
+  const lastUpdated = new Date().toISOString().slice(0, 10);
+  return [
+    `# ${title}`,
+    "",
+    `> ${description}`,
+    "",
+    `← [Back to Main README](../README.md) · **${items.length} platforms** · *Updated ${lastUpdated}*`,
+    "",
+    renderTable(items, mode),
+    "",
+  ].join("\n");
+}
+
 function buildReadme(platforms) {
   const active = platforms.filter((p) => p.status !== "offline");
   const offline = platforms.filter((p) => p.status === "offline");
 
   const tier1 = sortPlatforms(active.filter((p) => p.tier === "tier-1"));
-  const tier2 = active.filter((p) => p.tier === "tier-2");
-  const tier3 = active.filter((p) => p.tier === "tier-3");
-  const tier4 = active.filter((p) => p.tier === "tier-4");
+  const tier2 = sortPlatforms(active.filter((p) => p.tier === "tier-2"));
+  const tier3 = sortPlatforms(active.filter((p) => p.tier === "tier-3"));
+  const tier4 = sortPlatforms(active.filter((p) => p.tier === "tier-4"));
 
   const verifiedCount = platforms.filter((p) => p.status === "active").length;
-  const mcpCount = platforms.filter((p) => p.submission_type === "mcp" || p.submission_type === "api" || p.submission_type === "hybrid").length;
+  const degradedCount = platforms.filter((p) => p.status === "degraded").length;
+  const mcpCount = platforms.filter(
+    (p) => p.submission_type === "mcp" || p.submission_type === "api" || p.submission_type === "hybrid",
+  ).length;
   const lastUpdated = new Date().toISOString().slice(0, 10);
 
   const parts = [
@@ -266,15 +284,26 @@ function buildReadme(platforms) {
     "",
     "Every entry is stored as structured JSON in [`data/platforms/`](data/platforms/) so pull requests never conflict, dead links get flagged automatically by GitHub Actions, and tools can consume this dataset directly.",
     "",
+    `> **Live Health Snapshot (${lastUpdated}):** **${platforms.length}** total platforms · **${verifiedCount}** live (200 OK) · **${degradedCount}** WAF/check · **${offline.length}** offline/paused`,
+    "",
     "> Maintained as an open dataset by Team FutureStack. For the full 2026 breakdown, DR comparisons, and 7-day rollout plan, see the [84 Best Product Launch Platforms in 2026 guide](https://www.usefuturestack.com/blog/product-launch-platforms).",
+    "",
+    "## Full Directory Index",
+    "",
+    "| Category | Count | Full List |",
+    "|---|---|---|",
+    `| Core Launch Platforms (Tier 1) | ${tier1.length} | [Jump below](#tier-1-core-launch-platforms) |`,
+    `| Startup Directories & Launch Platforms | ${tier2.length} | [Browse all ${tier2.length} in lists/startup-directories.md](lists/startup-directories.md) |`,
+    `| AI Tool Directories & Launch Platforms | ${tier3.length} | [Browse all ${tier3.length} in lists/ai-directories.md](lists/ai-directories.md) |`,
+    `| Niche & Specialized Platforms | ${tier4.length} | [Browse all ${tier4.length} in lists/niche-platforms.md](lists/niche-platforms.md) |`,
+    `| Offline / Paused Platforms | ${offline.length} | [View archived/offline in lists/offline.md](lists/offline.md) |`,
     "",
     "## Table of Contents",
     "",
     "- [Tier 1: Core Launch Platforms](#tier-1-core-launch-platforms)",
-    "- [Tier 2: Startup Directories & Launch Platforms](#tier-2-startup-directories--launch-platforms)",
-    "- [Tier 3: AI Tool Directories & Launch Platforms](#tier-3-ai-tool-directories--launch-platforms)",
-    "- [Tier 4: Niche & Specialized Platforms](#tier-4-niche--specialized-platforms)",
-    ...(offline.length > 0 ? ["- [Offline / Paused Platforms](#offline--paused-platforms)"] : []),
+    "- [Tier 2: Top 50 Startup Directories & Launch Platforms](#tier-2-top-50-startup-directories--launch-platforms)",
+    "- [Tier 3: Top 50 AI Tool Directories & Launch Platforms](#tier-3-top-50-ai-tool-directories--launch-platforms)",
+    "- [Tier 4: Top 25 Niche & Specialized Platforms](#tier-4-top-25-niche--specialized-platforms)",
     "- [Launch Strategy Guide](#launch-strategy-guide)",
     "- [For Directory Owners: MCP & API Ready](#for-directory-owners-mcp--api-ready)",
     "- [Automated Health Checks](#automated-health-checks)",
@@ -291,42 +320,29 @@ function buildReadme(platforms) {
     "",
     "---",
     "",
-    "## Tier 2: Startup Directories & Launch Platforms",
+    "## Tier 2: Top 50 Startup Directories & Launch Platforms",
     "",
-    "Tech startup directories, startup listing websites, and SaaS review platforms for steady referral traffic and authority.",
+    `Tech startup directories, startup listing websites, and SaaS review platforms sorted by live status and DA/DR. **[View all ${tier2.length} startup directories →](lists/startup-directories.md)**`,
     "",
-    renderTable(tier2, "tier-2"),
-    "",
-    "---",
-    "",
-    "## Tier 3: AI Tool Directories & Launch Platforms",
-    "",
-    "Specialized platforms to submit your AI tool, agent, or developer app directly to AI buyers.",
-    "",
-    renderTable(tier3, "tier-3"),
+    renderTable(tier2.slice(0, 50), "tier-2"),
     "",
     "---",
     "",
-    "## Tier 4: Niche & Specialized Platforms",
+    "## Tier 3: Top 50 AI Tool Directories & Launch Platforms",
     "",
-    "Platforms tailored to specific audiences, communities, and verticals.",
+    `Specialized platforms to submit your AI tool, agent, or developer app sorted by live status and DA/DR. **[View all ${tier3.length} AI directories →](lists/ai-directories.md)**`,
     "",
-    renderTable(tier4, "tier-4"),
+    renderTable(tier3.slice(0, 50), "tier-3"),
+    "",
+    "---",
+    "",
+    "## Tier 4: Top 25 Niche & Specialized Platforms",
+    "",
+    `Platforms tailored to specific audiences, communities, and verticals. **[View all ${tier4.length} niche platforms →](lists/niche-platforms.md)**`,
+    "",
+    renderTable(tier4.slice(0, 25), "tier-4"),
     "",
   ];
-
-  if (offline.length > 0) {
-    parts.push(
-      "---",
-      "",
-      "## Offline / Paused Platforms",
-      "",
-      "These platforms failed 3 consecutive automated health checks and are paused until they recover.",
-      "",
-      renderTable(offline, "tier-2"),
-      "",
-    );
-  }
 
   parts.push(
     "---",
@@ -383,7 +399,7 @@ function buildReadme(platforms) {
     "",
     "## Automated Health Checks",
     "",
-    "A weekly GitHub Action runs `npm run check-health` to verify:",
+    "A daily GitHub Action runs `npm run check-health` to verify:",
     "- **DNS resolution** (catches expired/dead domains)",
     "- **SSL certificate validity & expiry**",
     "- **HTTP uptime, latency & parked-page detection** (anti-flapping: only marks offline after 3 consecutive failures)",
@@ -425,9 +441,57 @@ async function main() {
   console.log(`Validated ${platforms.length} platform entries with 0 errors.`);
 
   if (!validateOnly) {
+    await fs.mkdir(LISTS_DIR, { recursive: true });
+    const active = platforms.filter((p) => p.status !== "offline");
+    const offline = platforms.filter((p) => p.status === "offline");
+    const tier2 = sortPlatforms(active.filter((p) => p.tier === "tier-2"));
+    const tier3 = sortPlatforms(active.filter((p) => p.tier === "tier-3"));
+    const tier4 = sortPlatforms(active.filter((p) => p.tier === "tier-4"));
+
+    await fs.writeFile(
+      path.join(LISTS_DIR, "startup-directories.md"),
+      buildCategoryFile(
+        "Startup Directories & Launch Platforms",
+        "Full list of tech startup directories, startup listing websites, and SaaS review platforms sorted by live status and DA/DR.",
+        tier2,
+        "tier-2",
+      ),
+      "utf8",
+    );
+    await fs.writeFile(
+      path.join(LISTS_DIR, "ai-directories.md"),
+      buildCategoryFile(
+        "AI Tool Directories & Launch Platforms",
+        "Full list of AI tool directories, agent hubs, and developer launch platforms sorted by live status and DA/DR.",
+        tier3,
+        "tier-3",
+      ),
+      "utf8",
+    );
+    await fs.writeFile(
+      path.join(LISTS_DIR, "niche-platforms.md"),
+      buildCategoryFile(
+        "Niche & Specialized Platforms",
+        "Full list of niche communities, vertical directories, and specialized launch platforms sorted by live status and DA/DR.",
+        tier4,
+        "tier-4",
+      ),
+      "utf8",
+    );
+    await fs.writeFile(
+      path.join(LISTS_DIR, "offline.md"),
+      buildCategoryFile(
+        "Offline / Paused Platforms",
+        "Platforms that failed 3 consecutive automated health checks and are paused until they recover.",
+        sortPlatforms(offline),
+        "tier-2",
+      ),
+      "utf8",
+    );
+
     const readme = buildReadme(platforms);
     await fs.writeFile(README_PATH, readme, "utf8");
-    console.log(`Generated ${README_PATH}`);
+    console.log(`Generated ${README_PATH} and category files in ${LISTS_DIR}`);
   }
 }
 
