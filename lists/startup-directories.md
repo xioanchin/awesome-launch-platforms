@@ -2,7 +2,7 @@
 
 > Full list of tech startup directories, startup listing websites, and SaaS review platforms sorted by live status and DA/DR.
 
-← [Back to Main README](../README.md) · **907 platforms** · *Updated 2026-12-23*
+← [Back to Main README](../README.md) · **909 platforms** · *Updated 2026-12-23*
 
 | # | Name | Tagline | Cost | DA/DR | Status | Verified | Type | Submit |
 |---|------|---------|------|-------|--------|----------|------|--------|
@@ -15,7 +15,7 @@
 | 7 | **Tools Launch Llama** | Tools Launch Llama startup and software launch directory | Free/Paid | 80 | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tools.launchllama.co/) |
 | 8 | **Siteefy** | Siteefy startup and software launch directory | Free/Paid | 78 | 🟢 Live | 2026-12-22 | Manual | [Submit](https://siteefy.com/) |
 | 9 | **Software Suggest** | Software Suggest startup and software launch directory | Free/Paid | 78 | 🟢 Live | 2026-12-22 | Manual | [Submit](https://softwaresuggest.com) |
-| 10 | **Findstack** | Findstack startup and software launch directory | Free/Paid | 77 | 🟢 Live | 2026-12-22 | Manual | [Submit](https://findstack.com) |
+| 10 | **Findstack** | Findstack startup and software launch directory | Free/Paid | 77 | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.findstack.com/products/add/new) |
 | 11 | **wired.business** | wired.business startup and software launch directory | Free/Paid | 77 | 🟢 Live | 2026-12-22 | Manual | [Submit](https://wired.business/submit-your-website) |
 | 12 | **Active Search Results** | Active Search Results startup and software launch directory | Free/Paid | 76 | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.activesearchresults.com/) |
 | 13 | **AppSumo** | Deals on software tools | Paid ($299-799) | 76 | 🟢 Live | 2026-12-22 | Manual | [Submit](https://appsumo.com) |
@@ -635,281 +635,283 @@
 | 627 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://brofindai.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 | 628 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://buildrship.xyz/?utm_source=launchdb.vercel.app&via=launchdb) |
 | 629 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://citedindex.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 630 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://codetrendy.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 631 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://ctrlalt.cc/?utm_source=launchdb.vercel.app&via=launchdb) |
-| 632 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://debutpin.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 633 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://devrove.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 634 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://dirrove.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 635 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://discoverlaunches.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 636 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.divvlaunches.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 637 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.facebook.com/groups/freeai?utm_source=launchdb.vercel.app&via=launchdb) |
-| 638 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://finderlaunch.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 639 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://findthatsoftware.com/vendors?utm_source=launchdb.vercel.app&via=launchdb) |
-| 640 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://followx.today/projects/new?utm_source=launchdb.vercel.app&via=launchdb) |
-| 641 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://funneldirectory.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 642 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://greenrocket.app/create?utm_source=launchdb.vercel.app&via=launchdb) |
-| 643 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://hokai.io/business/vendors?utm_source=launchdb.vercel.app&via=launchdb) |
-| 644 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://indielaunch.dev/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 645 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://larklaunch.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 646 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://launched.tools/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 647 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://launchef.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 648 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://launchfill.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 649 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://launchindieapps.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 650 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://launchmori.com/account/new?utm_source=launchdb.vercel.app&via=launchdb) |
-| 651 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://launchon.it/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 652 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.launchory.app/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 653 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.launchpact.io/launches/new?utm_source=launchdb.vercel.app&via=launchdb) |
-| 654 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://launchpadindia.co/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 655 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://launchrove.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 656 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://launchyourgem.com/new-launch?utm_source=launchdb.vercel.app&via=launchdb) |
-| 657 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://liftoapp.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 658 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.macappslibrary.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 659 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.makeitla.st/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 660 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.makermap.lol/products?utm_source=launchdb.vercel.app&via=launchdb) |
-| 661 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://mediapronet.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 662 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://meetnewai.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 663 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://mozolist.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 664 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://neuro.pizza/?utm_source=launchdb.vercel.app&via=launchdb) |
-| 665 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://noetio.com/ai-marketing-tools/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 666 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://nowfound.app/add?utm_source=launchdb.vercel.app&via=launchdb) |
-| 667 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://ogfolio.com/?utm_source=launchdb.vercel.app&via=launchdb) |
-| 668 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://opensourceprojects.cc/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 669 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.oribisoft.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 670 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.orynth.dev/projects/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 671 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://peakstartups.com/launch?utm_source=launchdb.vercel.app&via=launchdb) |
-| 672 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://penguinstartup.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 673 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://productsboost.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 674 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://prolaunch.net/projects/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 675 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.publicprompts.art/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 676 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://rankcert.com/home/products/new?utm_source=launchdb.vercel.app&via=launchdb) |
-| 677 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.rankmyai.com/tool-addition?utm_source=launchdb.vercel.app&via=launchdb) |
-| 678 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.revispy.com/launchpad?utm_source=launchdb.vercel.app&via=launchdb) |
-| 679 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://saasboard.app/?utm_source=launchdb.vercel.app&via=launchdb) |
-| 680 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://saasgraded.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 681 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.saashive.com/join-as-founder?utm_source=launchdb.vercel.app&via=launchdb) |
-| 682 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.saasquirrel.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 683 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://saasrove.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 684 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://seodirectory.io/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 685 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://shapelessai.com/ai-tools/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 686 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://showinpublic.com/launches?utm_source=launchdb.vercel.app&via=launchdb) |
-| 687 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://sitepatent.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 688 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://startfa.st/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 689 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://sell.appsumo.com/?utm_source=launchdb.vercel.app&via=launchdb) |
-| 690 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://thetoolsverse.com/submit-tool?utm_source=launchdb.vercel.app&via=launchdb) |
-| 691 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://toolfolio.com/?utm_source=launchdb.vercel.app&via=launchdb) |
-| 692 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://toolradar.com/company/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 693 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://trust-revenue.com/dashboard/startup?utm_source=launchdb.vercel.app&via=launchdb) |
-| 694 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://trustroas.com/add-store?utm_source=launchdb.vercel.app&via=launchdb) |
-| 695 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.trymacapps.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 696 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://unikt.fr/soumettre?utm_source=launchdb.vercel.app&via=launchdb) |
-| 697 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://vantaige.io/list-your-ai-tool?utm_source=launchdb.vercel.app&via=launchdb) |
-| 698 | **Submitlist catalog** | Submitlist catalog startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://submitlist.io/catalog) |
-| 699 | **submitmystartup.com** | submitmystartup.com startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://submitmystartup.com/) |
-| 700 | **SubmitYourStartup** | SubmitYourStartup startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://submityourstartup.now) |
-| 701 | **tally** | tally startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tally.so/r/31kxN1) |
-| 702 | **Tech.co** | Tech.co startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tech.co/contact) |
-| 703 | **TechCrunch** | TechCrunch startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://techcrunch.com/got-a-tip/) |
-| 704 | **Techjury** | Techjury startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://techjury.net) |
-| 705 | **TechRadar** | TechRadar startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.techradar.com/how-to/how-to-pitch-your-ideas-to-techradar) |
-| 706 | **Techstars** | Techstars startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://apply.techstars.com/) |
-| 707 | **TechTrendin** | TechTrendin startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://techtrendin.com) |
-| 708 | **Tekpon** | Tekpon startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tekpon.com/get-listed/) |
-| 709 | **THANK JOHN** | THANK JOHN startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.thankjohn.com/) |
-| 710 | **The Daily Upside** | The Daily Upside startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://thedailyupside.com) |
-| 711 | **The Generalist** | The Generalist startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://generalist.com) |
-| 712 | **The Information** | The Information startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://theinformation.com) |
-| 713 | **The Pragmatic Engineer** | The Pragmatic Engineer startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://pragmaticengineer.com) |
-| 714 | **The Profile** | The Profile startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.readtheprofile.com/) |
-| 715 | **The Rebooting** | The Rebooting startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://therebooting.com) |
-| 716 | **The Startup INC** | The Startup INC startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://thestartupinc.com/submit-startup/) |
-| 717 | **The Verge** | The Verge startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.theverge.com/write-for-the-verge) |
-| 718 | **TIME Best Inventions** | TIME Best Inventions startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://bestinventions.time.com/) |
-| 719 | **TinyShelf** | TinyShelf startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tinyshelf.co) |
-| 720 | **TLDR** | TLDR startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tldr.tech) |
-| 721 | **Tool Finder** | Tool Finder startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://toolfinder.com/advertise) |
-| 722 | **ToolDirs** | ToolDirs startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tooldirs.com) |
-| 723 | **ToolRain** | ToolRain startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://toolrain.com) |
-| 724 | **Tools Rodeo** | Tools Rodeo startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tools.rodeo) |
-| 725 | **ToolsFine** | ToolsFine startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://toolsfine.com) |
-| 726 | **Tooluck** | Tooluck startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tooluck.org) |
-| 727 | **TOOOLS.design** | TOOOLS.design startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.toools.design/suggest-a-tool) |
-| 728 | **TopSaaS** | TopSaaS startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://topsaas.space) |
-| 729 | **Tracxn** | Tracxn startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tracxn.com/signup) |
-| 730 | **Trendshift** | Trendshift startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://trendshift.io) |
-| 731 | **Trustpilot** | Trustpilot startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://business.trustpilot.com/) |
-| 732 | **TrustRadius** | TrustRadius startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://solutions.trustradius.com/) |
-| 733 | **Tumblr** | Tumblr startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.tumblr.com) |
-| 734 | **uneedbest** | uneedbest startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://uneedbest.com/) |
-| 735 | **Unita** | Unita startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://unita.co/add-community/) |
-| 736 | **Uptodown** | Uptodown startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.uptodown.dev/) |
-| 737 | **vendor** | vendor startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://vendor.softwareselect.com/) |
-| 738 | **Visual Studio Marketplace** | Visual Studio Marketplace startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://code.visualstudio.com/api/working-with-extensions/publishing-extension) |
-| 739 | **VLC media player** | VLC media player startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](http://www.videolan.org/vlc/index.html) |
-| 740 | **Web App Rater** | Web App Rater startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://webapprater.com/submit-your-web-application-for-review-html) |
-| 741 | **Web Review** | Web Review startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://web-review.com) |
-| 742 | **Webflow Apps Marketplace** | Webflow Apps Marketplace startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://developers.webflow.com/submit) |
-| 743 | **Webspot** | Webspot startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://webspot.app/) |
-| 744 | **What's the Big Data** | What's the Big Data startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://whatsthebigdata.com/submit-new-ai-tool/) |
-| 745 | **Wikipedia** | Wikipedia startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://en.wikipedia.org/wiki/Wikipedia:Conflict_of_interest) |
-| 746 | **WIP** | WIP startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://wip.co/projects) |
-| 747 | **WIRED** | WIRED startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.wired.com/about/how-to-pitch-stories-to-wired/) |
-| 748 | **Wix App Market** | Wix App Market startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://dev.wix.com/docs/build-apps/launch-your-app/app-distribution/submit-your-first-app-version) |
-| 749 | **WordPress Plugin Directory** | WordPress Plugin Directory startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://wordpress.org/plugins/developers/add/) |
-| 750 | **WordPress.com** | WordPress.com startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://wordpress.com) |
-| 751 | **Yellow Pages** | Yellow Pages startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.yellowpages.com/claim-your-listing) |
-| 752 | **Yelp** | Yelp startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://biz.yelp.com/claim) |
-| 753 | **YourStory** | YourStory startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://yourstory.com) |
-| 754 | **Zapier App Directory** | Zapier App Directory startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://developer.zapier.com/) |
-| 755 | **Zapier App Directory** | Zapier App Directory startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://zapier.com/apps) |
-| 756 | **Zoom App Marketplace** | Zoom App Marketplace startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://developers.zoom.us/docs/distribute/) |
-| 757 | **Substack** | Substack startup and software launch directory | Free/Paid | 94 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://substack.com) |
-| 758 | **TrustPilot** | TrustPilot startup and software launch directory | Free/Paid | 94 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://trustpilot.com) |
-| 759 | **Gartner** | Gartner startup and software launch directory | Free/Paid | 92 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://gartner.com) |
-| 760 | **Clutch** | Clutch startup and software launch directory | Free/Paid | 91 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://clutch.co) |
-| 761 | **Towards Data Science** | Towards Data Science startup and software launch directory | Free/Paid | 88 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://towardsdatascience.com) |
-| 762 | **G2** | The leading software marketplace | Paid ($500-5000/mo) | 87 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://g2.com) |
-| 763 | **GoodFirms** | GoodFirms startup and software launch directory | Free/Paid | 86 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://goodfirms.co) |
-| 764 | **Capterra** | Find the right software | Free/Paid | 85 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://capterra.com) |
-| 765 | **Startup Fame** | Startup Fame startup and software launch directory | Free/Paid | 83 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://startupfa.me) |
-| 766 | **GetApp** | Business software at the click of a button | Free | 81 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://getapp.com) |
-| 767 | **F6S** | The global startup platform | Free | 80 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://f6s.com) |
-| 768 | **Turbo0** | Turbo0 startup and software launch directory | Free/Paid | 80 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://turbo0.com) |
-| 769 | **Index** | Index startup and software launch directory | Free/Paid | 79 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://index.dodopayments.com/) |
-| 770 | **AlternativeTo** | Crowdsourced software alternatives | Free | 78 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://alternativeto.net) |
-| 771 | **TechBehemoths** | TechBehemoths startup and software launch directory | Free/Paid | 77 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://techbehemoths.com) |
-| 772 | **e27** | e27 startup and software launch directory | Free/Paid | 76 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://e27.co) |
-| 773 | **Cybo** | Cybo startup and software launch directory | Free/Paid | 75 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.cybo.com/) |
-| 774 | **Launch Igniter** | Launch Igniter startup and software launch directory | Free/Paid | 74 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://launchigniter.com) |
-| 775 | **Software World** | Software World startup and software launch directory | Free/Paid | 73 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://softwareworld.co) |
-| 776 | **Code** | Code startup and software launch directory | Free/Paid | 72 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://code.market/) |
-| 777 | **SaaS Adviser** | SaaS Adviser startup and software launch directory | Free/Paid | 70 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://saasadviser.co) |
-| 778 | **Serchen** | Serchen startup and software launch directory | Free/Paid | 67 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://serchen.com) |
-| 779 | **Spotsaas** | Spotsaas startup and software launch directory | Free/Paid | 67 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://spotsaas.com) |
-| 780 | **Crowd Reviews** | Crowd Reviews startup and software launch directory | Free/Paid | 66 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://crowdreviews.com) |
-| 781 | **Sitelike.org** | Sitelike.org startup and software launch directory | Free/Paid | 66 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.sitelike.org/) |
-| 782 | **Techdirectory** | Techdirectory startup and software launch directory | Free/Paid | 66 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://techdirectory.io) |
-| 783 | **Addon Biz** | Addon Biz startup and software launch directory | Free/Paid | 64 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.addonbiz.com/) |
-| 784 | **SaaSGrow** | SaaSGrow startup and software launch directory | Free/Paid | 63 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://saasgrow.app) |
-| 785 | **GMA Web Directory** | GMA Web Directory startup and software launch directory | Free/Paid | 56 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.gmawebdirectory.com/) |
-| 786 | **Peerlist** | Your professional identity | Free | 56 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://peerlist.io) |
-| 787 | **Aihuntlist** | Aihuntlist startup and software launch directory | Free/Paid | 54 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://aihuntlist.com/) |
-| 788 | **StartupsLab** | StartupsLab startup and software launch directory | Free/Paid | 54 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://startupslab.site) |
-| 789 | **App Rater** | App Rater startup and software launch directory | Free/Paid | 51 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://apprater.net/) |
-| 790 | **The Hive Index** | The Hive Index startup and software launch directory | Free/Paid | 51 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://thehiveindex.com) |
-| 791 | **Promote Project** | Promote Project startup and software launch directory | Free/Paid | 49 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://promoteproject.com) |
-| 792 | **aat.ee** | aat.ee startup and software launch directory | Free/Paid | 48 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.aat.ee/) |
-| 793 | **SaaSPo** | SaaSPo startup and software launch directory | Free/Paid | 48 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://saaspo.com) |
-| 794 | **Launching.io** | Product launches for everyone | Free | 47 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://launching.io) |
-| 795 | **Launching Next** | Your next big product discovery | Free | 46 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://launchingnext.com) |
-| 796 | **Ant Directory** | Ant Directory startup and software launch directory | Free/Paid | 45 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://antdirectory.com/) |
-| 797 | **Index.co** | The startup encyclopedia | Free | 44 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://index.co) |
-| 798 | **Dirs.cc** | Dirs.cc startup and software launch directory | Free/Paid | 42 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://dirs.cc/) |
-| 799 | **OnlinesTool** | OnlinesTool startup and software launch directory | Free/Paid | 42 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://onlinestool.com/) |
-| 800 | **HUNT0** | HUNT0 startup and software launch directory | Free/Paid | 40 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://hunt0.com/) |
-| 801 | **ProductBurst** | ProductBurst startup and software launch directory | Free/Paid | 40 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://productburst.com) |
-| 802 | **Featured Tool** | Featured Tool startup and software launch directory | Free/Paid | 39 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://featuredtool.com) |
-| 803 | **Website Hunt** | Website Hunt startup and software launch directory | Free/Paid | 39 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.websitehunt.co/) |
-| 804 | **AddYP** | AddYP startup and software launch directory | Free/Paid | 38 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://addyp.com) |
-| 805 | **600 Tools** | 600 Tools startup and software launch directory | Free/Paid | 36 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://600.tools) |
-| 806 | **10Words** | Your product in 10 words | Free | 35 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://10words.io) |
-| 807 | **Hunt Screens** | Hunt Screens startup and software launch directory | Free/Paid | 34 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://huntscreens.com) |
-| 808 | **Spotlight by desifounder** | Spotlight by desifounder startup and software launch directory | Free/Paid | 32 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://desifounder.com) |
-| 809 | **KI Suche** | KI Suche startup and software launch directory | Free/Paid | 31 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.ki-suche.io/) |
-| 810 | **Startup** | Startup startup and software launch directory | Free/Paid | 31 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.startup.sx/) |
-| 811 | **Strictseal** | Strictseal startup and software launch directory | Free/Paid | 27 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://strictseal.com/) |
-| 812 | **CoolPot** | CoolPot startup and software launch directory | Free/Paid | 25 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://coolpot.com/) |
-| 813 | **Esidehustles** | Esidehustles startup and software launch directory | Free/Paid | 25 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://esidehustles.com/) |
-| 814 | **SitesOnDisplay** | SitesOnDisplay startup and software launch directory | Free/Paid | 25 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.sitesondisplay.com/) |
-| 815 | **Digitool** | Digitool startup and software launch directory | Free/Paid | 20 | 🟡 Check | 2026-12-22 | Manual | [Submit](http://digitool.co/) |
-| 816 | **Human or Not** | Human or Not startup and software launch directory | Free/Paid | 20 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://humanornot.co/) |
-| 817 | **Rilna** | Rilna startup and software launch directory | Free/Paid | 20 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://rilna.net) |
-| 818 | **Aimatch** | Aimatch startup and software launch directory | Free/Paid | 14 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://aimatch.pro/) |
-| 819 | **OnMyMenubar** | OnMyMenubar startup and software launch directory | Free/Paid | 12 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://onmymenubar.app) |
-| 820 | **Rank Anything** | Rank Anything startup and software launch directory | Free/Paid | 12 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://rankanything.online) |
-| 821 | **Top Similar Sites** | Top Similar Sites startup and software launch directory | Free/Paid | 12 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://topsimilarsites.com) |
-| 822 | **GrowthBoosters** | GrowthBoosters startup and software launch directory | Free/Paid | 6 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://growthboosters.com) |
-| 823 | **Toplistly** | Toplistly startup and software launch directory | Free/Paid | 6 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://toplistly.com) |
-| 824 | **Warmindex** | Warmindex startup and software launch directory | Free/Paid | 6 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://warmindex.com/submit) |
-| 825 | **Madelaunch** | Madelaunch startup and software launch directory | Free/Paid | 0.3 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://madelaunch.com) |
-| 826 | **1440** | 1440 startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://join1440.com) |
-| 827 | **AIChief** | AIChief startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://aichief.com) |
-| 828 | **aihunter** | aihunter startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://aihunter.io/submitaitool/) |
-| 829 | **aisearch** | aisearch startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://aisearch.io/submit) |
-| 830 | **Android Headlines** | Android Headlines startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.androidheadlines.com/news-tips) |
-| 831 | **Appscriber** | Appscriber startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://appscribed.com/) |
-| 832 | **Arctic Startup** | Arctic Startup startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://arcticstartup.com) |
-| 833 | **B2B Stack** | B2B Stack startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.b2bstack.com.br/produto/novo-item) |
-| 834 | **Behance** | Behance startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.behance.net) |
-| 835 | **BetaBound** | BetaBound startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.betabound.com/announce/) |
-| 836 | **BigIdeasDB** | BigIdeasDB startup and software launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://bigideasdb.com) |
-| 837 | **BizMaker** | BizMaker startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.bizmaker.org/join) |
-| 838 | **BostInno** | BostInno startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.bizjournals.com/boston/nomination/89338/2026/2026-bostinno-the-fire-awards) |
-| 839 | **Canva Apps Marketplace** | Canva Apps Marketplace startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.canva.com/developers/apps) |
-| 840 | **Capterra** | Capterra startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://app.g2digitalmarkets.com/get-listed/start) |
-| 841 | **ClaudePro.directory** | ClaudePro.directory startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://claudepro.directory/) |
-| 842 | **Cybo** | Cybo startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://support.cybo.com/hc/en-us/articles/8725672371469-How-do-I-Add-a-Business) |
-| 843 | **Dense Discovery** | Dense Discovery startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://densediscovery.com) |
-| 844 | **Designspiration** | Designspiration startup and software launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.designspiration.com/) |
-| 845 | **DZone** | DZone startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://dzone.com) |
-| 846 | **eBool** | eBool startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.ebool.com/submit) |
-| 847 | **Etsy** | Etsy startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.etsy.com/sell) |
-| 848 | **Fark** | Fark startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.fark.com/submit/) |
-| 849 | **Fast Company Most Innovative Companies** | Fast Company Most Innovative Companies startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.fastcompany.com/apply/most-innovative-companies) |
-| 850 | **Forbes Cloud 100** | Forbes Cloud 100 startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://thecloud100.com) |
-| 851 | **GeekWire** | GeekWire startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.geekwire.com/submit-startup/) |
-| 852 | **Gust** | Gust startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://gust.com) |
-| 853 | **HeyAIworld** | HeyAIworld startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://heyaiworld.com/) |
-| 854 | **http://localhost:3000** | http://localhost:3000 startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](http://localhost:3000) |
-| 855 | **Intelligent Tools** | Intelligent Tools startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://intelligenttools.co/) |
-| 856 | **Land-book** | Land-book startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://land-book.com) |
-| 857 | **Lapa Ninja** | Lapa Ninja startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.lapa.ninja) |
-| 858 | **ListYourTool** | ListYourTool startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.listyourtool.com/) |
-| 859 | **MarketingProfs** | MarketingProfs startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.marketingprofs.com/write-for-us) |
-| 860 | **MaRS Discovery District** | MaRS Discovery District startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://app.marsdd.com/signup) |
-| 861 | **MaxiBestOf** | MaxiBestOf startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://maxibestof.one/submit) |
-| 862 | **Medium** | Medium startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://medium.com) |
-| 863 | **NewTool** | NewTool startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://newtool.site) |
-| 864 | **Nocode.tech** | Nocode.tech startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.nocode.tech/contact) |
-| 865 | **OlderGeeks** | OlderGeeks startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.oldergeeks.com/contact.html) |
-| 866 | **PitchBook** | PitchBook startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://pitchbook.com/request-your-pitchbook-profile) |
-| 867 | **Pointer** | Pointer startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://pointer.io) |
-| 868 | **portal** | portal startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://portal.10words.io/submissions/submit) |
-| 869 | **Quora** | Quora startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.quora.com/business/create) |
-| 870 | **SelectHub** | SelectHub startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://pmo.selecthub.com/claim-your-product/) |
-| 871 | **SelectHub** | SelectHub startup and software launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.selecthub.com) |
-| 872 | **SiteInspire** | SiteInspire startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.siteinspire.com/about) |
-| 873 | **SitePoint Forums** | SitePoint Forums startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.sitepoint.com/community/signup) |
-| 874 | **Slant** | Slant startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.slant.co) |
-| 875 | **SnapMunk** | SnapMunk startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.snapmunk.com/submit-your-startup/) |
-| 876 | **Soft Rankings** | Soft Rankings startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://softrankings.com/) |
-| 877 | **Softpedia** | Softpedia startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.softpedia.com/user/submit.shtml) |
-| 878 | **Stack Overflow** | Stack Overflow startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://stackoverflow.com/help/promotion) |
-| 879 | **Startup Heroes** | Startup Heroes startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://startupheroes.io/submit/startup/) |
-| 880 | **StartupBlink** | StartupBlink startup and software launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.startupblink.com) |
-| 881 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://betaneon.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 882 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.makerhunt.space/projects/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 883 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://outbid.lol/?utm_source=launchdb.vercel.app&via=launchdb) |
-| 884 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://phototoolfinder.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 885 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://zivvi.app/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 886 | **Submito** | Submito startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://submito.net) |
-| 887 | **Superhuman Docs Packs (Coda)** | Superhuman Docs Packs (Coda) startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://help.superhuman.com/hc/en-us/articles/46210111941389-Share-or-publish-a-Pack) |
-| 888 | **Switbai** | Switbai startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://switbai.com/) |
-| 889 | **Tech in Asia** | Tech in Asia startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.techinasia.com/companies/fundraising) |
-| 890 | **Tech.eu** | Tech.eu startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://tech.eu/advertise/) |
-| 891 | **Technology Advice** | Technology Advice startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://solutions.technologyadvice.com/list-your-product/) |
-| 892 | **tenereteam** | tenereteam startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.tenereteam.com/ai-tool) |
-| 893 | **The Diff** | The Diff startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://diff.substack.com) |
-| 894 | **The Fastlane Forum** | The Fastlane Forum startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.thefastlaneforum.com/community/threads/self-promotion-post-your-offer-products-or-services-2025-26.106896/) |
-| 895 | **The Wall Street Journal** | The Wall Street Journal startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.wsj.com/tips) |
-| 896 | **theaisurf** | theaisurf startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://theaisurf.com/) |
-| 897 | **Toolkitly** | Toolkitly startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.toolkitly.com/) |
-| 898 | **Toolwave.io** | Toolwave.io startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.toolwave.io) |
-| 899 | **Tripadvisor** | Tripadvisor startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.tripadvisor.com/CreateListing.html) |
-| 900 | **Vator** | Vator startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.vator.tv) |
-| 901 | **VCCircle** | VCCircle startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://thepitch.vccircle.com/) |
-| 902 | **VentureBeat** | VentureBeat startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://venturebeat.com/guest-posts/) |
-| 903 | **victrays** | victrays startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://victrays.com/) |
-| 904 | **We Work Remotely** | We Work Remotely startup and software launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://weworkremotely.com/employers) |
-| 905 | **Web Design Inspiration** | Web Design Inspiration startup and software launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.webdesign-inspiration.com/web-design-site/submit) |
-| 906 | **Web Designer News** | Web Designer News startup and software launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://webdesignernews.com/) |
-| 907 | **Workweek** | Workweek startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://workweek.com) |
+| 630 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://ctrlalt.cc/?utm_source=launchdb.vercel.app&via=launchdb) |
+| 631 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://debutpin.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 632 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://devrove.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 633 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://dirrove.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 634 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://discoverlaunches.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 635 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.divvlaunches.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 636 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.facebook.com/groups/freeai?utm_source=launchdb.vercel.app&via=launchdb) |
+| 637 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://finderlaunch.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 638 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://findthatsoftware.com/vendors?utm_source=launchdb.vercel.app&via=launchdb) |
+| 639 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://followx.today/projects/new?utm_source=launchdb.vercel.app&via=launchdb) |
+| 640 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://funneldirectory.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 641 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://greenrocket.app/create?utm_source=launchdb.vercel.app&via=launchdb) |
+| 642 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://hokai.io/business/vendors?utm_source=launchdb.vercel.app&via=launchdb) |
+| 643 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://indielaunch.dev/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 644 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://larklaunch.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 645 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://launched.tools/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 646 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://launchef.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 647 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://launchfill.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 648 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://launchindieapps.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 649 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://launchmori.com/account/new?utm_source=launchdb.vercel.app&via=launchdb) |
+| 650 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://launchon.it/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 651 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.launchory.app/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 652 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.launchpact.io/launches/new?utm_source=launchdb.vercel.app&via=launchdb) |
+| 653 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://launchpadindia.co/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 654 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://launchrove.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 655 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://launchyourgem.com/new-launch?utm_source=launchdb.vercel.app&via=launchdb) |
+| 656 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://liftoapp.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 657 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.macappslibrary.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 658 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.makeitla.st/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 659 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.makermap.lol/products?utm_source=launchdb.vercel.app&via=launchdb) |
+| 660 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://mediapronet.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 661 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://meetnewai.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 662 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://mozolist.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 663 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://neuro.pizza/?utm_source=launchdb.vercel.app&via=launchdb) |
+| 664 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://noetio.com/ai-marketing-tools/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 665 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://nowfound.app/add?utm_source=launchdb.vercel.app&via=launchdb) |
+| 666 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://ogfolio.com/?utm_source=launchdb.vercel.app&via=launchdb) |
+| 667 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://opensourceprojects.cc/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 668 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.oribisoft.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 669 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.orynth.dev/projects/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 670 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://peakstartups.com/launch?utm_source=launchdb.vercel.app&via=launchdb) |
+| 671 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://penguinstartup.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 672 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://productsboost.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 673 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://prolaunch.net/projects/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 674 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.publicprompts.art/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 675 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://rankcert.com/home/products/new?utm_source=launchdb.vercel.app&via=launchdb) |
+| 676 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.rankmyai.com/tool-addition?utm_source=launchdb.vercel.app&via=launchdb) |
+| 677 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.revispy.com/launchpad?utm_source=launchdb.vercel.app&via=launchdb) |
+| 678 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://saasboard.app/?utm_source=launchdb.vercel.app&via=launchdb) |
+| 679 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://saasgraded.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 680 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.saashive.com/join-as-founder?utm_source=launchdb.vercel.app&via=launchdb) |
+| 681 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.saasquirrel.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 682 | **Submit Here** | Submit Here startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://saasrove.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 683 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://seodirectory.io/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 684 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://shapelessai.com/ai-tools/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 685 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://showinpublic.com/launches?utm_source=launchdb.vercel.app&via=launchdb) |
+| 686 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://sitepatent.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 687 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://startfa.st/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 688 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://sell.appsumo.com/?utm_source=launchdb.vercel.app&via=launchdb) |
+| 689 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://thetoolsverse.com/submit-tool?utm_source=launchdb.vercel.app&via=launchdb) |
+| 690 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://toolfolio.com/?utm_source=launchdb.vercel.app&via=launchdb) |
+| 691 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://toolradar.com/company/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 692 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://trust-revenue.com/dashboard/startup?utm_source=launchdb.vercel.app&via=launchdb) |
+| 693 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://trustroas.com/add-store?utm_source=launchdb.vercel.app&via=launchdb) |
+| 694 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.trymacapps.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 695 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://unikt.fr/soumettre?utm_source=launchdb.vercel.app&via=launchdb) |
+| 696 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://vantaige.io/list-your-ai-tool?utm_source=launchdb.vercel.app&via=launchdb) |
+| 697 | **Submitlist catalog** | Submitlist catalog startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://submitlist.io/catalog) |
+| 698 | **submitmystartup.com** | submitmystartup.com startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://submitmystartup.com/) |
+| 699 | **SubmitYourStartup** | SubmitYourStartup startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://submityourstartup.now) |
+| 700 | **tally** | tally startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tally.so/r/31kxN1) |
+| 701 | **Tech.co** | Tech.co startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tech.co/contact) |
+| 702 | **TechCrunch** | TechCrunch startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://techcrunch.com/got-a-tip/) |
+| 703 | **Techjury** | Techjury startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://techjury.net) |
+| 704 | **TechRadar** | TechRadar startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.techradar.com/how-to/how-to-pitch-your-ideas-to-techradar) |
+| 705 | **Techstars** | Techstars startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://apply.techstars.com/) |
+| 706 | **TechTrendin** | TechTrendin startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://techtrendin.com) |
+| 707 | **Tekpon** | Tekpon startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tekpon.com/get-listed/) |
+| 708 | **THANK JOHN** | THANK JOHN startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.thankjohn.com/) |
+| 709 | **The Daily Upside** | The Daily Upside startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://thedailyupside.com) |
+| 710 | **The Generalist** | The Generalist startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://generalist.com) |
+| 711 | **The Information** | The Information startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://theinformation.com) |
+| 712 | **The Pragmatic Engineer** | The Pragmatic Engineer startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://pragmaticengineer.com) |
+| 713 | **The Profile** | The Profile startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.readtheprofile.com/) |
+| 714 | **The Rebooting** | The Rebooting startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://therebooting.com) |
+| 715 | **The Startup INC** | The Startup INC startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://thestartupinc.com/submit-startup/) |
+| 716 | **The Verge** | The Verge startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.theverge.com/write-for-the-verge) |
+| 717 | **TIME Best Inventions** | TIME Best Inventions startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://bestinventions.time.com/) |
+| 718 | **TinyShelf** | TinyShelf startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tinyshelf.co) |
+| 719 | **TLDR** | TLDR startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tldr.tech) |
+| 720 | **Tool Finder** | Tool Finder startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://toolfinder.com/advertise) |
+| 721 | **ToolDirs** | ToolDirs startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tooldirs.com) |
+| 722 | **ToolRain** | ToolRain startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://toolrain.com) |
+| 723 | **Tools Rodeo** | Tools Rodeo startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tools.rodeo) |
+| 724 | **ToolsFine** | ToolsFine startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://toolsfine.com) |
+| 725 | **Tooluck** | Tooluck startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tooluck.org) |
+| 726 | **TOOOLS.design** | TOOOLS.design startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.toools.design/suggest-a-tool) |
+| 727 | **TopSaaS** | TopSaaS startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://topsaas.space) |
+| 728 | **Tracxn** | Tracxn startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tracxn.com/signup) |
+| 729 | **Trendshift** | Trendshift startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://trendshift.io) |
+| 730 | **Trustpilot** | Trustpilot startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://business.trustpilot.com/) |
+| 731 | **TrustRadius** | TrustRadius startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://solutions.trustradius.com/) |
+| 732 | **Tumblr** | Tumblr startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.tumblr.com) |
+| 733 | **uneedbest** | uneedbest startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://uneedbest.com/) |
+| 734 | **Unita** | Unita startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://unita.co/add-community/) |
+| 735 | **Uptodown** | Uptodown startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.uptodown.dev/) |
+| 736 | **vendor** | vendor startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://vendor.softwareselect.com/) |
+| 737 | **Visual Studio Marketplace** | Visual Studio Marketplace startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://code.visualstudio.com/api/working-with-extensions/publishing-extension) |
+| 738 | **VLC media player** | VLC media player startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](http://www.videolan.org/vlc/index.html) |
+| 739 | **Web App Rater** | Web App Rater startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://webapprater.com/submit-your-web-application-for-review-html) |
+| 740 | **Web Review** | Web Review startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://web-review.com) |
+| 741 | **Webflow Apps Marketplace** | Webflow Apps Marketplace startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://developers.webflow.com/submit) |
+| 742 | **Webspot** | Webspot startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://webspot.app/) |
+| 743 | **What's the Big Data** | What's the Big Data startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://whatsthebigdata.com/submit-new-ai-tool/) |
+| 744 | **Wikipedia** | Wikipedia startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://en.wikipedia.org/wiki/Wikipedia:Conflict_of_interest) |
+| 745 | **WIP** | WIP startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://wip.co/projects) |
+| 746 | **WIRED** | WIRED startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.wired.com/about/how-to-pitch-stories-to-wired/) |
+| 747 | **Wix App Market** | Wix App Market startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://dev.wix.com/docs/build-apps/launch-your-app/app-distribution/submit-your-first-app-version) |
+| 748 | **WordPress Plugin Directory** | WordPress Plugin Directory startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://wordpress.org/plugins/developers/add/) |
+| 749 | **WordPress.com** | WordPress.com startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://wordpress.com) |
+| 750 | **Yellow Pages** | Yellow Pages startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.yellowpages.com/claim-your-listing) |
+| 751 | **Yelp** | Yelp startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://biz.yelp.com/claim) |
+| 752 | **YourStory** | YourStory startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://yourstory.com) |
+| 753 | **Zapier App Directory** | Zapier App Directory startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://developer.zapier.com/) |
+| 754 | **Zapier App Directory** | Zapier App Directory startup and product launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://zapier.com/apps) |
+| 755 | **Zoom App Marketplace** | Zoom App Marketplace startup and software launch directory | Free/Paid | — | 🟢 Live | 2026-12-22 | Manual | [Submit](https://developers.zoom.us/docs/distribute/) |
+| 756 | **Substack** | Substack startup and software launch directory | Free/Paid | 94 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://substack.com) |
+| 757 | **TrustPilot** | TrustPilot startup and software launch directory | Free/Paid | 94 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://trustpilot.com) |
+| 758 | **Gartner** | Gartner startup and software launch directory | Free/Paid | 92 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://gartner.com) |
+| 759 | **Clutch** | Clutch startup and software launch directory | Free/Paid | 91 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://clutch.co) |
+| 760 | **Towards Data Science** | Towards Data Science startup and software launch directory | Free/Paid | 88 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://towardsdatascience.com) |
+| 761 | **G2** | The leading software marketplace | Paid ($500-5000/mo) | 87 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://g2.com) |
+| 762 | **GoodFirms** | GoodFirms startup and software launch directory | Free/Paid | 86 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://goodfirms.co) |
+| 763 | **Capterra** | Find the right software | Free/Paid | 85 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://capterra.com) |
+| 764 | **Startup Fame** | Startup Fame startup and software launch directory | Free/Paid | 83 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://startupfa.me) |
+| 765 | **GetApp** | Business software at the click of a button | Free | 81 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://getapp.com) |
+| 766 | **F6S** | The global startup platform | Free | 80 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://f6s.com) |
+| 767 | **Turbo0** | Turbo0 startup and software launch directory | Free/Paid | 80 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://turbo0.com) |
+| 768 | **Index** | Index startup and software launch directory | Free/Paid | 79 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://index.dodopayments.com/) |
+| 769 | **AlternativeTo** | Crowdsourced software alternatives | Free | 78 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://alternativeto.net) |
+| 770 | **TechBehemoths** | TechBehemoths startup and software launch directory | Free/Paid | 77 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://techbehemoths.com) |
+| 771 | **e27** | e27 startup and software launch directory | Free/Paid | 76 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://e27.co) |
+| 772 | **Cybo** | Cybo startup and software launch directory | Free/Paid | 75 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.cybo.com/) |
+| 773 | **Launch Igniter** | Launch Igniter startup and software launch directory | Free/Paid | 74 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://launchigniter.com) |
+| 774 | **Software World** | Software World startup and software launch directory | Free/Paid | 73 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://softwareworld.co) |
+| 775 | **Code** | Code startup and software launch directory | Free/Paid | 72 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://code.market/) |
+| 776 | **SaaS Adviser** | SaaS Adviser startup and software launch directory | Free/Paid | 70 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://saasadviser.co) |
+| 777 | **Serchen** | Serchen startup and software launch directory | Free/Paid | 67 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://serchen.com) |
+| 778 | **Spotsaas** | Spotsaas startup and software launch directory | Free/Paid | 67 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://spotsaas.com) |
+| 779 | **Crowd Reviews** | Crowd Reviews startup and software launch directory | Free/Paid | 66 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://crowdreviews.com) |
+| 780 | **Sitelike.org** | Sitelike.org startup and software launch directory | Free/Paid | 66 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.sitelike.org/) |
+| 781 | **Techdirectory** | Techdirectory startup and software launch directory | Free/Paid | 66 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://techdirectory.io) |
+| 782 | **Addon Biz** | Addon Biz startup and software launch directory | Free/Paid | 64 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.addonbiz.com/) |
+| 783 | **SaaSGrow** | SaaSGrow startup and software launch directory | Free/Paid | 63 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://saasgrow.app) |
+| 784 | **GMA Web Directory** | GMA Web Directory startup and software launch directory | Free/Paid | 56 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.gmawebdirectory.com/) |
+| 785 | **Peerlist** | Your professional identity | Free | 56 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://peerlist.io) |
+| 786 | **Aihuntlist** | Aihuntlist startup and software launch directory | Free/Paid | 54 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://aihuntlist.com/) |
+| 787 | **StartupsLab** | StartupsLab startup and software launch directory | Free/Paid | 54 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://startupslab.site) |
+| 788 | **App Rater** | App Rater startup and software launch directory | Free/Paid | 51 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://apprater.net/) |
+| 789 | **The Hive Index** | The Hive Index startup and software launch directory | Free/Paid | 51 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://thehiveindex.com) |
+| 790 | **Promote Project** | Promote Project startup and software launch directory | Free/Paid | 49 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://promoteproject.com) |
+| 791 | **aat.ee** | aat.ee startup and software launch directory | Free/Paid | 48 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.aat.ee/) |
+| 792 | **SaaSPo** | SaaSPo startup and software launch directory | Free/Paid | 48 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://saaspo.com) |
+| 793 | **Launching.io** | Product launches for everyone | Free | 47 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://launching.io) |
+| 794 | **Launching Next** | Your next big product discovery | Free | 46 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://launchingnext.com) |
+| 795 | **Ant Directory** | Ant Directory startup and software launch directory | Free/Paid | 45 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://antdirectory.com/) |
+| 796 | **Index.co** | The startup encyclopedia | Free | 44 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://index.co) |
+| 797 | **Dirs.cc** | Dirs.cc startup and software launch directory | Free/Paid | 42 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://dirs.cc/) |
+| 798 | **OnlinesTool** | OnlinesTool startup and software launch directory | Free/Paid | 42 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://onlinestool.com/) |
+| 799 | **HUNT0** | HUNT0 startup and software launch directory | Free/Paid | 40 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://hunt0.com/) |
+| 800 | **ProductBurst** | ProductBurst startup and software launch directory | Free/Paid | 40 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://productburst.com) |
+| 801 | **Featured Tool** | Featured Tool startup and software launch directory | Free/Paid | 39 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://featuredtool.com) |
+| 802 | **Website Hunt** | Website Hunt startup and software launch directory | Free/Paid | 39 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.websitehunt.co/) |
+| 803 | **AddYP** | AddYP startup and software launch directory | Free/Paid | 38 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://addyp.com) |
+| 804 | **600 Tools** | 600 Tools startup and software launch directory | Free/Paid | 36 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://600.tools) |
+| 805 | **10Words** | Your product in 10 words | Free | 35 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://10words.io) |
+| 806 | **Hunt Screens** | Hunt Screens startup and software launch directory | Free/Paid | 34 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://huntscreens.com) |
+| 807 | **Spotlight by desifounder** | Spotlight by desifounder startup and software launch directory | Free/Paid | 32 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://desifounder.com) |
+| 808 | **KI Suche** | KI Suche startup and software launch directory | Free/Paid | 31 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.ki-suche.io/) |
+| 809 | **Startup** | Startup startup and software launch directory | Free/Paid | 31 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.startup.sx/) |
+| 810 | **Strictseal** | Strictseal startup and software launch directory | Free/Paid | 27 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://strictseal.com/) |
+| 811 | **CoolPot** | CoolPot startup and software launch directory | Free/Paid | 25 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://coolpot.com/) |
+| 812 | **Esidehustles** | Esidehustles startup and software launch directory | Free/Paid | 25 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://esidehustles.com/) |
+| 813 | **SitesOnDisplay** | SitesOnDisplay startup and software launch directory | Free/Paid | 25 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.sitesondisplay.com/) |
+| 814 | **Digitool** | Digitool startup and software launch directory | Free/Paid | 20 | 🟡 Check | 2026-12-22 | Manual | [Submit](http://digitool.co/) |
+| 815 | **Human or Not** | Human or Not startup and software launch directory | Free/Paid | 20 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://humanornot.co/) |
+| 816 | **Rilna** | Rilna startup and software launch directory | Free/Paid | 20 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://rilna.net) |
+| 817 | **Aimatch** | Aimatch startup and software launch directory | Free/Paid | 14 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://aimatch.pro/) |
+| 818 | **OnMyMenubar** | OnMyMenubar startup and software launch directory | Free/Paid | 12 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://onmymenubar.app) |
+| 819 | **Rank Anything** | Rank Anything startup and software launch directory | Free/Paid | 12 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://rankanything.online) |
+| 820 | **Top Similar Sites** | Top Similar Sites startup and software launch directory | Free/Paid | 12 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://topsimilarsites.com) |
+| 821 | **GrowthBoosters** | GrowthBoosters startup and software launch directory | Free/Paid | 6 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://growthboosters.com) |
+| 822 | **Toplistly** | Toplistly startup and software launch directory | Free/Paid | 6 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://toplistly.com) |
+| 823 | **Warmindex** | Warmindex startup and software launch directory | Free/Paid | 6 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://warmindex.com/submit) |
+| 824 | **Madelaunch** | Madelaunch startup and software launch directory | Free/Paid | 0.3 | 🟡 Check | 2026-12-22 | Manual | [Submit](https://madelaunch.com) |
+| 825 | **1440** | 1440 startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://join1440.com) |
+| 826 | **AIChief** | AIChief startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://aichief.com) |
+| 827 | **aihunter** | aihunter startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://aihunter.io/submitaitool/) |
+| 828 | **aisearch** | aisearch startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://aisearch.io/submit) |
+| 829 | **Android Headlines** | Android Headlines startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.androidheadlines.com/news-tips) |
+| 830 | **Appscriber** | Appscriber startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://appscribed.com/) |
+| 831 | **Arctic Startup** | Arctic Startup startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://arcticstartup.com) |
+| 832 | **B2B Stack** | B2B Stack startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.b2bstack.com.br/produto/novo-item) |
+| 833 | **Behance** | Behance startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.behance.net) |
+| 834 | **BetaBound** | BetaBound startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.betabound.com/announce/) |
+| 835 | **BigIdeasDB** | BigIdeasDB startup and software launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://bigideasdb.com) |
+| 836 | **BizMaker** | BizMaker startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.bizmaker.org/join) |
+| 837 | **BostInno** | BostInno startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.bizjournals.com/boston/nomination/89338/2026/2026-bostinno-the-fire-awards) |
+| 838 | **Canva Apps Marketplace** | Canva Apps Marketplace startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.canva.com/developers/apps) |
+| 839 | **Capterra** | Capterra startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://app.g2digitalmarkets.com/get-listed/start) |
+| 840 | **ClaudePro.directory** | ClaudePro.directory startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://claudepro.directory/) |
+| 841 | **Cybo** | Cybo startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://support.cybo.com/hc/en-us/articles/8725672371469-How-do-I-Add-a-Business) |
+| 842 | **Dense Discovery** | Dense Discovery startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://densediscovery.com) |
+| 843 | **Designspiration** | Designspiration startup and software launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.designspiration.com/) |
+| 844 | **DZone** | DZone startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://dzone.com) |
+| 845 | **eBool** | eBool startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.ebool.com/submit) |
+| 846 | **Etsy** | Etsy startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.etsy.com/sell) |
+| 847 | **Fark** | Fark startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.fark.com/submit/) |
+| 848 | **Fast Company Most Innovative Companies** | Fast Company Most Innovative Companies startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.fastcompany.com/apply/most-innovative-companies) |
+| 849 | **Forbes Cloud 100** | Forbes Cloud 100 startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://thecloud100.com) |
+| 850 | **GeekWire** | GeekWire startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.geekwire.com/submit-startup/) |
+| 851 | **Gust** | Gust startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://gust.com) |
+| 852 | **HeyAIworld** | HeyAIworld startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://heyaiworld.com/) |
+| 853 | **http://localhost:3000** | http://localhost:3000 startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](http://localhost:3000) |
+| 854 | **Intelligent Tools** | Intelligent Tools startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://intelligenttools.co/) |
+| 855 | **Land-book** | Land-book startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://land-book.com) |
+| 856 | **Lapa Ninja** | Lapa Ninja startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.lapa.ninja) |
+| 857 | **ListYourTool** | ListYourTool startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.listyourtool.com/) |
+| 858 | **MarketingProfs** | MarketingProfs startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.marketingprofs.com/write-for-us) |
+| 859 | **MaRS Discovery District** | MaRS Discovery District startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://app.marsdd.com/signup) |
+| 860 | **MaxiBestOf** | MaxiBestOf startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://maxibestof.one/submit) |
+| 861 | **Medium** | Medium startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://medium.com) |
+| 862 | **NewTool** | NewTool startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://newtool.site) |
+| 863 | **Nocode.tech** | Nocode.tech startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.nocode.tech/contact) |
+| 864 | **OlderGeeks** | OlderGeeks startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.oldergeeks.com/contact.html) |
+| 865 | **PitchBook** | PitchBook startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://pitchbook.com/request-your-pitchbook-profile) |
+| 866 | **Pointer** | Pointer startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://pointer.io) |
+| 867 | **portal** | portal startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://portal.10words.io/submissions/submit) |
+| 868 | **Quora** | Quora startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.quora.com/business/create) |
+| 869 | **SelectHub** | SelectHub startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://pmo.selecthub.com/claim-your-product/) |
+| 870 | **SelectHub** | SelectHub startup and software launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.selecthub.com) |
+| 871 | **SiteInspire** | SiteInspire startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.siteinspire.com/about) |
+| 872 | **SitePoint Forums** | SitePoint Forums startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.sitepoint.com/community/signup) |
+| 873 | **Slant** | Slant startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.slant.co) |
+| 874 | **SnapMunk** | SnapMunk startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.snapmunk.com/submit-your-startup/) |
+| 875 | **Soft Rankings** | Soft Rankings startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://softrankings.com/) |
+| 876 | **Softpedia** | Softpedia startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.softpedia.com/user/submit.shtml) |
+| 877 | **Stack Overflow** | Stack Overflow startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://stackoverflow.com/help/promotion) |
+| 878 | **Startup Heroes** | Startup Heroes startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://startupheroes.io/submit/startup/) |
+| 879 | **StartupBlink** | StartupBlink startup and software launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.startupblink.com) |
+| 880 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://betaneon.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 881 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.makerhunt.space/projects/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 882 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://outbid.lol/?utm_source=launchdb.vercel.app&via=launchdb) |
+| 883 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://phototoolfinder.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 884 | **Submit Here** | Submit Here startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://zivvi.app/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 885 | **Submito** | Submito startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://submito.net) |
+| 886 | **Superhuman Docs Packs (Coda)** | Superhuman Docs Packs (Coda) startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://help.superhuman.com/hc/en-us/articles/46210111941389-Share-or-publish-a-Pack) |
+| 887 | **Switbai** | Switbai startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://switbai.com/) |
+| 888 | **Tech in Asia** | Tech in Asia startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.techinasia.com/companies/fundraising) |
+| 889 | **Tech.eu** | Tech.eu startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://tech.eu/advertise/) |
+| 890 | **Technology Advice** | Technology Advice startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://solutions.technologyadvice.com/list-your-product/) |
+| 891 | **tenereteam** | tenereteam startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.tenereteam.com/ai-tool) |
+| 892 | **The Diff** | The Diff startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://diff.substack.com) |
+| 893 | **The Fastlane Forum** | The Fastlane Forum startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.thefastlaneforum.com/community/threads/self-promotion-post-your-offer-products-or-services-2025-26.106896/) |
+| 894 | **The Wall Street Journal** | The Wall Street Journal startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.wsj.com/tips) |
+| 895 | **theaisurf** | theaisurf startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://theaisurf.com/) |
+| 896 | **Toolkitly** | Toolkitly startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.toolkitly.com/) |
+| 897 | **Toolwave.io** | Toolwave.io startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.toolwave.io) |
+| 898 | **Tripadvisor** | Tripadvisor startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.tripadvisor.com/CreateListing.html) |
+| 899 | **Vator** | Vator startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.vator.tv) |
+| 900 | **VCCircle** | VCCircle startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://thepitch.vccircle.com/) |
+| 901 | **VentureBeat** | VentureBeat startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://venturebeat.com/guest-posts/) |
+| 902 | **victrays** | victrays startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://victrays.com/) |
+| 903 | **We Work Remotely** | We Work Remotely startup and software launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://weworkremotely.com/employers) |
+| 904 | **Web Design Inspiration** | Web Design Inspiration startup and software launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://www.webdesign-inspiration.com/web-design-site/submit) |
+| 905 | **Web Designer News** | Web Designer News startup and software launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://webdesignernews.com/) |
+| 906 | **Workweek** | Workweek startup and product launch directory | Free/Paid | — | 🟡 Check | 2026-12-22 | Manual | [Submit](https://workweek.com) |
+| 907 | **ProgrammerNeeds** | Discover products built by independent developers | Free | 13 | ⚪ Unverified | Pending | Manual | [Submit](https://programmerneeds.com/submit) |
+| 908 | **CodeTrendy** | Directory where builders list and discover new startups, dev tools and online products | Free/Paid | — | ⚪ Unverified | Pending | Manual | [Submit](https://codetrendy.com/submit) |
+| 909 | **submitby.ai** | A software directory your agent submits to | Free with a badge; $4.99 once without | — | ⚪ Unverified | Pending | ⚡ API | [Submit](https://submitby.ai/for-agents) |

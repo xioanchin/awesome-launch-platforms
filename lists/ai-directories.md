@@ -2,7 +2,7 @@
 
 > Full list of AI tool directories, agent hubs, and developer launch platforms sorted by live status and DA/DR.
 
-← [Back to Main README](../README.md) · **206 platforms** · *Updated 2026-12-23*
+← [Back to Main README](../README.md) · **208 platforms** · *Updated 2026-12-23*
 
 | # | Name | Tagline | Best For | Cost | DA/DR | Status | Verified | Submit |
 |---|------|---------|----------|------|-------|--------|----------|--------|
@@ -212,3 +212,5 @@
 | 204 | **Toolify.ai** | Toolify.ai AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-22 | [Submit](https://www.toolify.ai) |
 | 205 | **Tools Hub AI** | Tools Hub AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-22 | [Submit](https://toolshubai.com/) |
 | 206 | **Top AI Tools** | Ranking the best AI tools | Top-rated tools | Free | — | 🟡 Check | 2026-12-22 | [Submit](https://topai.tools) |
+| 207 | **Tool Index** | Curated directory of AI tools, SaaS and developer software | AI tools, SaaS, developer software | Freemium | 71 | ⚪ Unverified | Pending | [Submit](https://toolindex.net/submit) |
+| 208 | **TOOLPORT** | Independent AI tool catalog published in 13 languages across 13 categories | AI tools expanding beyond English into 13 language markets | Free ($0) / Fast Track $29 one-time | — | ⚪ Unverified | Pending | [Submit](https://toolportmarket.com/en/submit/) |

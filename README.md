@@ -2,13 +2,13 @@
 
 > A curated, health-checked list of 1,000+ launch platforms, startup directories, and Product Hunt alternatives to launch your SaaS, promote a startup, or submit your AI and developer tool.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Platforms](https://img.shields.io/badge/Platforms-1222-blue) ![Verified Live](https://img.shields.io/badge/Verified%20Live-996-brightgreen) ![MCP%20%2F%20API%20Ready](https://img.shields.io/badge/MCP%20%2F%20API%20Ready-0-purple) [![Follow Founder on X](https://img.shields.io/badge/X-@azy7o6-black?logo=x)](https://x.com/azy7o6)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Platforms](https://img.shields.io/badge/Platforms-1227-blue) ![Verified Live](https://img.shields.io/badge/Verified%20Live-995-brightgreen) ![MCP%20%2F%20API%20Ready](https://img.shields.io/badge/MCP%20%2F%20API%20Ready-2-purple) [![Follow Founder on X](https://img.shields.io/badge/X-@azy7o6-black?logo=x)](https://x.com/azy7o6)
 
 > **Found this list useful?** Star this repo and follow the founder on X ([@azy7o6](https://x.com/azy7o6)) as a way of giving back.
 
 Every entry is stored as structured JSON in [`data/platforms/`](data/platforms/) so pull requests never conflict, dead links get flagged automatically by GitHub Actions, and tools can consume this dataset directly.
 
-> **Live Health Snapshot (2026-12-23):** **1222** total platforms · **996** live (200 OK) · **203** WAF/check · **23** offline/paused
+> **Live Health Snapshot (2026-12-23):** **1227** total platforms · **995** live (200 OK) · **203** WAF/check · **23** offline/paused
 
 > Maintained as an open dataset by Team FutureStack. For the full 2026 breakdown, DR comparisons, and 7-day rollout plan, see the [84 Best Product Launch Platforms in 2026 guide](https://www.usefuturestack.com/blog/product-launch-platforms).
 
@@ -17,9 +17,9 @@ Every entry is stored as structured JSON in [`data/platforms/`](data/platforms/)
 | Category | Count | Full List |
 |---|---|---|
 | Core Launch Platforms (Tier 1) | 5 | [Jump below](#tier-1-core-launch-platforms) |
-| Startup Directories & Launch Platforms | 907 | [Browse all 907 in lists/startup-directories.md](lists/startup-directories.md) |
-| AI Tool Directories & Launch Platforms | 206 | [Browse all 206 in lists/ai-directories.md](lists/ai-directories.md) |
-| Niche & Specialized Platforms | 81 | [Browse all 81 in lists/niche-platforms.md](lists/niche-platforms.md) |
+| Startup Directories & Launch Platforms | 909 | [Browse all 909 in lists/startup-directories.md](lists/startup-directories.md) |
+| AI Tool Directories & Launch Platforms | 208 | [Browse all 208 in lists/ai-directories.md](lists/ai-directories.md) |
+| Niche & Specialized Platforms | 82 | [Browse all 82 in lists/niche-platforms.md](lists/niche-platforms.md) |
 | Offline / Paused Platforms | 23 | [View archived/offline in lists/offline.md](lists/offline.md) |
 
 ## Table of Contents
@@ -104,7 +104,7 @@ Essential launch platforms and Product Hunt alternatives covering daily leaderbo
 
 ## Tier 2: Top 50 Startup Directories & Launch Platforms
 
-Tech startup directories, startup listing websites, and SaaS review platforms sorted by live status and DA/DR. **[View all 907 startup directories →](lists/startup-directories.md)**
+Tech startup directories, startup listing websites, and SaaS review platforms sorted by live status and DA/DR. **[View all 909 startup directories →](lists/startup-directories.md)**
 
 | # | Name | Tagline | Cost | DA/DR | Status | Verified | Type | Submit |
 |---|------|---------|------|-------|--------|----------|------|--------|
@@ -117,7 +117,7 @@ Tech startup directories, startup listing websites, and SaaS review platforms so
 | 7 | **Tools Launch Llama** | Tools Launch Llama startup and software launch directory | Free/Paid | 80 | 🟢 Live | 2026-12-22 | Manual | [Submit](https://tools.launchllama.co/) |
 | 8 | **Siteefy** | Siteefy startup and software launch directory | Free/Paid | 78 | 🟢 Live | 2026-12-22 | Manual | [Submit](https://siteefy.com/) |
 | 9 | **Software Suggest** | Software Suggest startup and software launch directory | Free/Paid | 78 | 🟢 Live | 2026-12-22 | Manual | [Submit](https://softwaresuggest.com) |
-| 10 | **Findstack** | Findstack startup and software launch directory | Free/Paid | 77 | 🟢 Live | 2026-12-22 | Manual | [Submit](https://findstack.com) |
+| 10 | **Findstack** | Findstack startup and software launch directory | Free/Paid | 77 | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.findstack.com/products/add/new) |
 | 11 | **wired.business** | wired.business startup and software launch directory | Free/Paid | 77 | 🟢 Live | 2026-12-22 | Manual | [Submit](https://wired.business/submit-your-website) |
 | 12 | **Active Search Results** | Active Search Results startup and software launch directory | Free/Paid | 76 | 🟢 Live | 2026-12-22 | Manual | [Submit](https://www.activesearchresults.com/) |
 | 13 | **AppSumo** | Deals on software tools | Paid ($299-799) | 76 | 🟢 Live | 2026-12-22 | Manual | [Submit](https://appsumo.com) |
@@ -163,7 +163,7 @@ Tech startup directories, startup listing websites, and SaaS review platforms so
 
 ## Tier 3: Top 50 AI Tool Directories & Launch Platforms
 
-Specialized platforms to submit your AI tool, agent, or developer app sorted by live status and DA/DR. **[View all 206 AI directories →](lists/ai-directories.md)**
+Specialized platforms to submit your AI tool, agent, or developer app sorted by live status and DA/DR. **[View all 208 AI directories →](lists/ai-directories.md)**
 
 | # | Name | Tagline | Best For | Cost | DA/DR | Status | Verified | Submit |
 |---|------|---------|----------|------|-------|--------|----------|--------|
@@ -222,7 +222,7 @@ Specialized platforms to submit your AI tool, agent, or developer app sorted by 
 
 ## Tier 4: Top 25 Niche & Specialized Platforms
 
-Platforms tailored to specific audiences, communities, and verticals. **[View all 81 niche platforms →](lists/niche-platforms.md)**
+Platforms tailored to specific audiences, communities, and verticals. **[View all 82 niche platforms →](lists/niche-platforms.md)**
 
 | # | Name | Category | Primary Audience | Cost | DA/DR | Status | Verified | Submit |
 |---|------|----------|------------------|------|-------|--------|----------|--------|
