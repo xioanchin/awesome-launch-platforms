@@ -10,7 +10,7 @@ Every entry is stored as structured JSON in [`data/platforms/`](data/platforms/)
 
 > **Live Health Snapshot (2026-12-23):** **1227** total platforms · **1003** live (200 OK) · **201** WAF/check · **23** offline/paused
 
-> Maintained as an open dataset by Team FutureStack. For the full 2026 breakdown, DR comparisons, and 7-day rollout plan, see the [1,000+ Best Product Launch Platforms in 2026 guide](https://www.usefuturestack.com/blog/product-launch-platforms).
+> Maintained as an open dataset by Team FutureStack. For the full 2026 breakdown, DR comparisons, and 7-day rollout plan, see the [17 Best Launch Directories & Platforms for AI & SaaS (2026)](https://www.usefuturestack.com/blog/product-launch-platforms).
 
 ## Full Directory Index
 
