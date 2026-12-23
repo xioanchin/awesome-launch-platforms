@@ -18,11 +18,11 @@
   "mcp_url": null,
   "api_docs_url": null,
   "tips": "Submit with the official URL and contact email via the web form on /en/submit/, or by email. One submission publishes a catalog card with detail view in 13 languages. Free review has no penalty for skipping Fast Track. Paid Fast Track ($29) listings are marked Sponsored with rel=sponsored.",
-  "status": "unverified",
-  "http_status": null,
-  "dns_ok": null,
-  "ssl_expires_at": null,
+  "status": "active",
+  "http_status": 200,
+  "dns_ok": true,
+  "ssl_expires_at": "2027-02-03",
   "open_pagerank": null,
   "consecutive_failures": 0,
-  "last_verified": null
+  "last_verified": "2026-12-23"
 }
