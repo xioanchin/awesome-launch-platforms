@@ -8,7 +8,7 @@
 
 Every entry is stored as structured JSON in [`data/platforms/`](data/platforms/) so pull requests never conflict, dead links get flagged automatically by GitHub Actions, and tools can consume this dataset directly.
 
-> **Live Health Snapshot (2026-12-23):** **1227** total platforms · **1003** live (200 OK) · **201** WAF/check · **23** offline/paused
+> **Live Health Snapshot (2026-12-24):** **1227** total platforms · **1003** live (200 OK) · **201** WAF/check · **23** offline/paused
 
 > Maintained as an open dataset by Team FutureStack. For the full 2026 breakdown, DR comparisons, and 7-day rollout plan, see the [17 Best Launch Directories & Platforms for AI & SaaS (2026)](https://www.usefuturestack.com/blog/product-launch-platforms).
 
@@ -267,7 +267,7 @@ Platforms tailored to specific audiences, communities, and verticals. **[View al
 
 **Day 1–2: Platform Blitz**
 - Submit to 20–40 relevant Tier 2 / Tier 3 platforms for SEO and backlink foundation
-- Tailor your tagline and description to each audience — avoid copy-paste
+- Tailor your tagline and description to each audience, and avoid copy-paste
 
 **Day 3: Product Hunt Prep**
 - Prepare your tagline, gallery images/GIF, and first maker comment
@@ -300,7 +300,7 @@ Want higher-quality, structured submissions directly from founders' AI tools wit
 
 Add your platform with `submission_type: "mcp"` (or `"api"`) and include your `mcp_url` / `api_docs_url` in your JSON file under `data/platforms/`. Those platforms automatically receive a **🔌 MCP** or **⚡ API** badge here.
 
-> **Coming next — Launch Platforms:** This open dataset will power the upcoming **Launch Platforms** unified MCP Hub and tracking dashboard, letting founders submit once, monitor live links/backlinks, and keep listings fresh across every connected directory.
+> **Coming next (Launch Platforms):** This open dataset will power the upcoming **Launch Platforms** unified MCP Hub and tracking dashboard, letting founders submit once, monitor live links/backlinks, and keep listings fresh across every connected directory.
 
 ---
 
@@ -336,4 +336,4 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 
 **Happy Launching! 🎉**
 
-*Last Generated: 2026-12-23 · Do not edit README.md directly — edit JSON files in `data/platforms/` and run `npm run build`.*
+*Last Generated: 2026-12-24 · Do not edit README.md directly; edit JSON files in `data/platforms/` and run `npm run build`.*

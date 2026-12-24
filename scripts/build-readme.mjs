@@ -15,7 +15,7 @@ const VALID_STATUSES = new Set(["active", "degraded", "offline", "unverified"]);
 const validateOnly = process.argv.includes("--validate-only");
 
 function escapeCell(value) {
-  return String(value ?? "—").replace(/\|/g, "\\|").replace(/\r?\n/g, " ").trim();
+  return String(value ?? "-").replace(/\|/g, "\\|").replace(/\r?\n/g, " ").trim();
 }
 
 function normalizeHost(rawUrl) {
@@ -55,7 +55,7 @@ function typeBadge(type) {
 function formatAuthority(p) {
   if (typeof p.authority === "number") return String(p.authority);
   if (typeof p.open_pagerank === "number") return `OPR ${p.open_pagerank.toFixed(1)}`;
-  return "—";
+  return "-";
 }
 
 function validatePlatform(p, filename) {
@@ -360,7 +360,7 @@ function buildReadme(platforms) {
     "",
     "**Day 1–2: Platform Blitz**",
     "- Submit to 20–40 relevant Tier 2 / Tier 3 platforms for SEO and backlink foundation",
-    "- Tailor your tagline and description to each audience — avoid copy-paste",
+    "- Tailor your tagline and description to each audience, and avoid copy-paste",
     "",
     "**Day 3: Product Hunt Prep**",
     "- Prepare your tagline, gallery images/GIF, and first maker comment",
@@ -393,7 +393,7 @@ function buildReadme(platforms) {
     "",
     "Add your platform with `submission_type: \"mcp\"` (or `\"api\"`) and include your `mcp_url` / `api_docs_url` in your JSON file under `data/platforms/`. Those platforms automatically receive a **🔌 MCP** or **⚡ API** badge here.",
     "",
-    "> **Coming next — Launch Platforms:** This open dataset will power the upcoming **Launch Platforms** unified MCP Hub and tracking dashboard, letting founders submit once, monitor live links/backlinks, and keep listings fresh across every connected directory.",
+    "> **Coming next (Launch Platforms):** This open dataset will power the upcoming **Launch Platforms** unified MCP Hub and tracking dashboard, letting founders submit once, monitor live links/backlinks, and keep listings fresh across every connected directory.",
     "",
     "---",
     "",
@@ -429,7 +429,7 @@ function buildReadme(platforms) {
     "",
     "**Happy Launching! 🎉**",
     "",
-    `*Last Generated: ${lastUpdated} · Do not edit README.md directly — edit JSON files in \`data/platforms/\` and run \`npm run build\`.*`,
+    `*Last Generated: ${lastUpdated} · Do not edit README.md directly; edit JSON files in \`data/platforms/\` and run \`npm run build\`.*`,
     "",
   );
 

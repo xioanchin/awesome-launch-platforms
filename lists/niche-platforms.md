@@ -2,7 +2,7 @@
 
 > Full list of niche communities, vertical directories, and specialized launch platforms sorted by live status and DA/DR.
 
-← [Back to Main README](../README.md) · **82 platforms** · *Updated 2026-12-23*
+← [Back to Main README](../README.md) · **82 platforms** · *Updated 2026-12-24*
 
 | # | Name | Category | Primary Audience | Cost | DA/DR | Status | Verified | Submit |
 |---|------|----------|------------------|------|-------|--------|----------|--------|
@@ -60,31 +60,31 @@
 | 52 | **Indie Hacker Projects** | Niche | Niche builders, indie makers, specialists | Free/Paid | 4.3 | 🟢 Live | 2026-12-23 | [Submit](https://indiehackerprojects.com) |
 | 53 | **Indie Builds** | Niche | Niche builders, indie makers, specialists | Free/Paid | 2.3 | 🟢 Live | 2026-12-23 | [Submit](https://indie-builds.com/) |
 | 54 | **indielyst** | Niche | Niche builders, indie makers, specialists | Free/Paid | 1.3 | 🟢 Live | 2026-12-23 | [Submit](https://www.indielyst.com/) |
-| 55 | **RoboDebut** | Niche | Founders and indie makers who use coding agents | Free | — | 🟢 Live | 2026-12-23 | [Submit](https://robodebut.com) |
-| 56 | **SaaSFrame** | Niche | Founders, SaaS buyers, early adopters | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.saasframe.io) |
-| 57 | **SideProject.xyz** | Niche | Founders, SaaS buyers, early adopters | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://sideproject.xyz) |
-| 58 | **Starter Story** | Niche | Founders, SaaS buyers, early adopters | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.starterstory.com) |
-| 59 | **Startup 88** | Niche | Tech enthusiasts, investors | Free | — | 🟢 Live | 2026-12-23 | [Submit](https://startup88.com) |
-| 60 | **Startup Base** | Niche | Founders, investors, researchers | Free | — | 🟢 Live | 2026-12-23 | [Submit](https://startupbase.io) |
-| 61 | **Startup Beat** | Niche | Startup news followers | Free | — | 🟢 Live | 2026-12-23 | [Submit](https://startupbeat.com) |
-| 62 | **Startup Button** | Niche | Early adopters, investors | Free | — | 🟢 Live | 2026-12-23 | [Submit](https://startupbutton.com) |
-| 63 | **Startup Stash** | Niche | Founders, entrepreneurs | Free | — | 🟢 Live | 2026-12-23 | [Submit](https://startupstash.com) |
-| 64 | **Startup Tracker** | Niche | Investors, researchers | Free | — | 🟢 Live | 2026-12-23 | [Submit](https://startuptracker.io) |
-| 65 | **Super Launch** | Niche | Ambitious builders | Free | — | 🟢 Live | 2026-12-23 | [Submit](https://superlaunch.com) |
-| 66 | **TrustMRR** | Niche | Founders, SaaS buyers, early adopters | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://trustmrr.com) |
-| 67 | **Uneed** | Niche | Tech enthusiasts, buyers | Free | — | 🟢 Live | 2026-12-23 | [Submit](https://uneed.best) |
+| 55 | **RoboDebut** | Niche | Founders and indie makers who use coding agents | Free | - | 🟢 Live | 2026-12-23 | [Submit](https://robodebut.com) |
+| 56 | **SaaSFrame** | Niche | Founders, SaaS buyers, early adopters | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.saasframe.io) |
+| 57 | **SideProject.xyz** | Niche | Founders, SaaS buyers, early adopters | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://sideproject.xyz) |
+| 58 | **Starter Story** | Niche | Founders, SaaS buyers, early adopters | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.starterstory.com) |
+| 59 | **Startup 88** | Niche | Tech enthusiasts, investors | Free | - | 🟢 Live | 2026-12-23 | [Submit](https://startup88.com) |
+| 60 | **Startup Base** | Niche | Founders, investors, researchers | Free | - | 🟢 Live | 2026-12-23 | [Submit](https://startupbase.io) |
+| 61 | **Startup Beat** | Niche | Startup news followers | Free | - | 🟢 Live | 2026-12-23 | [Submit](https://startupbeat.com) |
+| 62 | **Startup Button** | Niche | Early adopters, investors | Free | - | 🟢 Live | 2026-12-23 | [Submit](https://startupbutton.com) |
+| 63 | **Startup Stash** | Niche | Founders, entrepreneurs | Free | - | 🟢 Live | 2026-12-23 | [Submit](https://startupstash.com) |
+| 64 | **Startup Tracker** | Niche | Investors, researchers | Free | - | 🟢 Live | 2026-12-23 | [Submit](https://startuptracker.io) |
+| 65 | **Super Launch** | Niche | Ambitious builders | Free | - | 🟢 Live | 2026-12-23 | [Submit](https://superlaunch.com) |
+| 66 | **TrustMRR** | Niche | Founders, SaaS buyers, early adopters | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://trustmrr.com) |
+| 67 | **Uneed** | Niche | Tech enthusiasts, buyers | Free | - | 🟢 Live | 2026-12-23 | [Submit](https://uneed.best) |
 | 68 | **DevPost** | Niche | Niche builders, indie makers, specialists | Free/Paid | 88 | 🟡 Check | 2026-12-23 | [Submit](https://devpost.com) |
 | 69 | **Brownbook** | Niche | Niche builders, indie makers, specialists | Free/Paid | 79 | 🟡 Check | 2026-12-23 | [Submit](https://brownbook.net) |
 | 70 | **EU-Startups Database** | Niche | Niche builders, indie makers, specialists | Free/Paid | 78 | 🟡 Check | 2026-12-23 | [Submit](https://eu-startups.com) |
 | 71 | **WhitePages** | Niche | Niche builders, indie makers, specialists | Free/Paid | 78 | 🟡 Check | 2026-12-23 | [Submit](https://whitepages.com) |
 | 72 | **ShipYardHQ** | Niche | Niche builders, indie makers, specialists | Free/Paid | 35 | 🟡 Check | 2026-12-23 | [Submit](https://shipyardhq.dev/) |
 | 73 | **MicroSaaSUp** | Niche | Niche builders, indie makers, specialists | Free/Paid | 3.1 | 🟡 Check | 2026-12-23 | [Submit](https://microsaasup.com) |
-| 74 | **SaaS Worthy** | Niche | Business leaders, decision makers | Free | — | 🟡 Check | 2026-12-23 | [Submit](https://saasworthy.com) |
-| 75 | **SideProjectors** | Niche | Entrepreneurs, investors | Free | — | 🟡 Check | 2026-12-23 | [Submit](https://sideprojectors.com) |
-| 76 | **Software Advice** | Niche | Enterprise buyers | Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://softwareadvice.com) |
-| 77 | **StackShare** | Niche | Developers, CTOs, architects | Free | — | 🟡 Check | 2026-12-23 | [Submit](https://stackshare.io) |
-| 78 | **StackSocial** | Niche | Tech deal seekers | Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://stacksocial.com) |
-| 79 | **Startup Buffer** | Niche | Early-stage founders | Free | — | 🟡 Check | 2026-12-23 | [Submit](https://startupbuffer.com) |
-| 80 | **Startup Inspire** | Niche | Entrepreneurs, investors | Free | — | 🟡 Check | 2026-12-23 | [Submit](https://startupinspire.com) |
-| 81 | **Startup Ranking** | Niche | Investors, researchers, founders | Free/Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://startupranking.com) |
-| 82 | **TrustRadius** | Niche | Enterprise software buyers | Free | — | 🟡 Check | 2026-12-23 | [Submit](https://trustradius.com) |
+| 74 | **SaaS Worthy** | Niche | Business leaders, decision makers | Free | - | 🟡 Check | 2026-12-23 | [Submit](https://saasworthy.com) |
+| 75 | **SideProjectors** | Niche | Entrepreneurs, investors | Free | - | 🟡 Check | 2026-12-23 | [Submit](https://sideprojectors.com) |
+| 76 | **Software Advice** | Niche | Enterprise buyers | Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://softwareadvice.com) |
+| 77 | **StackShare** | Niche | Developers, CTOs, architects | Free | - | 🟡 Check | 2026-12-23 | [Submit](https://stackshare.io) |
+| 78 | **StackSocial** | Niche | Tech deal seekers | Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://stacksocial.com) |
+| 79 | **Startup Buffer** | Niche | Early-stage founders | Free | - | 🟡 Check | 2026-12-23 | [Submit](https://startupbuffer.com) |
+| 80 | **Startup Inspire** | Niche | Entrepreneurs, investors | Free | - | 🟡 Check | 2026-12-23 | [Submit](https://startupinspire.com) |
+| 81 | **Startup Ranking** | Niche | Investors, researchers, founders | Free/Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://startupranking.com) |
+| 82 | **TrustRadius** | Niche | Enterprise software buyers | Free | - | 🟡 Check | 2026-12-23 | [Submit](https://trustradius.com) |

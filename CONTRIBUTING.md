@@ -62,7 +62,7 @@ npm run validate
 npm run build
 ```
 
-*(Don't worry if you can't run it locally — GitHub Actions will also validate and keep the README synced after merge.)*
+*(Don't worry if you can't run it locally; GitHub Actions will also validate and keep the README synced after merge.)*
 
 5. **Open a Pull Request** describing the platform.
 
@@ -70,4 +70,4 @@ npm run build
 
 - Must be a legitimate, live launch platform or directory (not a paid submission agency, UI kit, or spam farm).
 - Must have a working homepage and a clear way to submit products.
-- No duplicate entries — check `data/platforms/` before adding.
+- No duplicate entries: check `data/platforms/` before adding.

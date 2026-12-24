@@ -2,7 +2,7 @@
 
 > Platforms that failed 3 consecutive automated health checks and are paused until they recover.
 
-← [Back to Main README](../README.md) · **23 platforms** · *Updated 2026-12-23*
+← [Back to Main README](../README.md) · **23 platforms** · *Updated 2026-12-24*
 
 | # | Name | Tagline | Cost | DA/DR | Status | Verified | Type | Submit |
 |---|------|---------|------|-------|--------|----------|------|--------|
@@ -20,12 +20,12 @@
 | 12 | **Aitoolscorner** | Aitoolscorner AI tools and product directory | Free/Paid | 2.2 | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://aitoolscorner.com/) |
 | 13 | **FollowLike** | FollowLike startup and software launch directory | Free/Paid | 1.5 | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://followlike.info) |
 | 14 | **Launchrank** | Launchrank startup and software launch directory | Free/Paid | 0.3 | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://launchrank.app/) |
-| 15 | **AI Hubs** | Connect with AI startups | Free | — | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://aihubs.io) |
-| 16 | **AI Scout** | Discover cutting-edge AI tools | Free | — | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://aiscout.net) |
-| 17 | **AI Tool Guru** | Your AI tools guide | Free | — | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://aitoolguru.com) |
-| 18 | **AI Tool Kit** | AI tools for everyone | Free | — | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://aitoolkit.org) |
-| 19 | **AI Tools Directory** | Comprehensive AI tools catalog | Free | — | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://aitools.directory) |
-| 20 | **AI Top** | Top-rated AI tools | Free | — | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://aitop.io) |
-| 21 | **SaaS Scout** | SaaS research made easy | Free | — | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://saasscout.com) |
-| 22 | **Startup Pitch** | Pitch your startup idea | Free | — | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://thestartuppitch.com) |
-| 23 | **TinyLaunch** | Tiny product marketplace | Free | — | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://tinylaunch.co) |
+| 15 | **AI Hubs** | Connect with AI startups | Free | - | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://aihubs.io) |
+| 16 | **AI Scout** | Discover cutting-edge AI tools | Free | - | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://aiscout.net) |
+| 17 | **AI Tool Guru** | Your AI tools guide | Free | - | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://aitoolguru.com) |
+| 18 | **AI Tool Kit** | AI tools for everyone | Free | - | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://aitoolkit.org) |
+| 19 | **AI Tools Directory** | Comprehensive AI tools catalog | Free | - | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://aitools.directory) |
+| 20 | **AI Top** | Top-rated AI tools | Free | - | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://aitop.io) |
+| 21 | **SaaS Scout** | SaaS research made easy | Free | - | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://saasscout.com) |
+| 22 | **Startup Pitch** | Pitch your startup idea | Free | - | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://thestartuppitch.com) |
+| 23 | **TinyLaunch** | Tiny product marketplace | Free | - | 🔴 Offline | 2026-12-23 | Manual | [Submit](https://tinylaunch.co) |

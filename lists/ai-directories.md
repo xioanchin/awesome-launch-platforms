@@ -2,7 +2,7 @@
 
 > Full list of AI tool directories, agent hubs, and developer launch platforms sorted by live status and DA/DR.
 
-← [Back to Main README](../README.md) · **208 platforms** · *Updated 2026-12-23*
+← [Back to Main README](../README.md) · **208 platforms** · *Updated 2026-12-24*
 
 | # | Name | Tagline | Best For | Cost | DA/DR | Status | Verified | Submit |
 |---|------|---------|----------|------|-------|--------|----------|--------|
@@ -82,107 +82,107 @@
 | 74 | **Ai App Review** | Ai App Review AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 0.5 | 🟢 Live | 2026-12-23 | [Submit](https://www.ai-appreview.com/) |
 | 75 | **Find Tools AI** | Find Tools AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 0.3 | 🟢 Live | 2026-12-23 | [Submit](https://findtools.ai) |
 | 76 | **Allaitoolslist** | Allaitoolslist AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 0 | 🟢 Live | 2026-12-23 | [Submit](https://allaitoolslist.online/) |
-| 77 | **1000 AI** | 1000 AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://1000ai.best) |
-| 78 | **Add AI Directory** | Add AI Directory AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://addaidirectory.com/) |
-| 79 | **AgentHunter** | AgentHunter AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.agenthunter.io/) |
-| 80 | **AgentsIndex** | AgentsIndex AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://agentsindex.ai) |
-| 81 | **agentskill.sh** | agentskill.sh AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://agentskill.sh) |
-| 82 | **AI Agents List** | AI Agents List AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aiagentslist.com/) |
-| 83 | **AI Agents Listing** | AI Agents Listing AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aiagentslisting.com/) |
-| 84 | **AI Blog Tools** | AI Blog Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aiblog.tools) |
-| 85 | **AI Center** | Explore AI Tools | AI tools, assistants | Free | — | 🟢 Live | 2026-12-23 | [Submit](https://aicenter.ai) |
-| 86 | **AI Depot** | Your AI arsenal | All AI products | Free | — | 🟢 Live | 2026-12-23 | [Submit](https://aidepot.co) |
-| 87 | **AI Directory** | The largest AI tools database | All AI tools | Free | — | 🟢 Live | 2026-12-23 | [Submit](https://aidirectory.com) |
-| 88 | **AI Directory** | AI Directory AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.aidirectory.org) |
-| 89 | **AI Directory** | AI Directory AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aidirectory.website) |
-| 90 | **AI Extension** | AI Extension AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aiextension.ai) |
-| 91 | **AI Finder** | Find your perfect AI tool | Enterprise AI tools | Free | — | 🟢 Live | 2026-12-23 | [Submit](https://aifinder.io) |
-| 92 | **AI Finder Plus** | AI Finder Plus AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aifinderplus.com) |
-| 93 | **AI Hustle** | AI Hustle AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aihustle.tools) |
-| 94 | **AI Infinity** | AI Infinity AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aiinfinity-meetpatel.notion.site/AI-Infinity-AI-Tools-Directory-0da673c487124ea2b6f8ebe59b75a231) |
-| 95 | **AI Marketing** | AI Marketing AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aimarketing.directory/) |
-| 96 | **AI Parabellum** | AI Parabellum AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aiparabellum.com) |
-| 97 | **AI Resource Pro** | AI Resource Pro AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://airesource.pro) |
-| 98 | **AI SofTo** | AI SofTo AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aisofto.com) |
-| 99 | **AI To Grow** | AI To Grow AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aitogrow.com) |
-| 100 | **AI Tool Fame** | AI Tool Fame AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aitoolfame.com) |
-| 101 | **AI Tool Hunt** | Find the perfect AI tool | All AI categories | Free | — | 🟢 Live | 2026-12-23 | [Submit](https://aitoolhunt.com) |
-| 102 | **AI Tool List** | AI Tool List AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.aitoollist.org) |
-| 103 | **AI Tools Arena** | AI Tools Arena AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aitoolsarena.com/) |
-| 104 | **AI Tools Explore** | AI Tools Explore AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aiex.me/) |
-| 105 | **AI Tools For Me** | AI Tools For Me AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aitoolsforme.com/) |
-| 106 | **AI Tools FYI** | AI Tools FYI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aitools.fyi) |
-| 107 | **AI Tools Magazine** | AI Tools Magazine AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aitoolsmagazine.com/) |
-| 108 | **AI Tools Pin** | AI Tools Pin AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aitoolspin.com/) |
-| 109 | **AI Tools Saver** | AI Tools Saver AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.aitoolsaver.com/) |
-| 110 | **AI Tools Wiki** | AI Tools Wiki AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aitoolswiki.com/) |
-| 111 | **AI Toolz Dir** | AI Toolz Dir AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.aitoolzdir.com) |
-| 112 | **AI Top 10** | AI Top 10 AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aitop10.tools) |
-| 113 | **AI Top Picks** | AI Top Picks AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.aitoppicks.com/) |
-| 114 | **AI Valley** | Silicon Valley's AI marketplace | AI startups | Free | — | 🟢 Live | 2026-12-23 | [Submit](https://aivalley.ai) |
-| 115 | **AI Wizard** | AI tools for every task | Consumer AI | Free | — | 🟢 Live | 2026-12-23 | [Submit](https://aiwizard.ai) |
-| 116 | **AIMiracle MAG** | AIMiracle MAG AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aimiracle.ai) |
-| 117 | **aimytool** | aimytool AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.aimytool.com) |
-| 118 | **AiToolex** | AiToolex AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aitoolex.com/) |
-| 119 | **AItoolmall** | AItoolmall AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aitoolmall.com/) |
-| 120 | **AIToolsHunt** | AIToolsHunt AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://aitoolshunt.com) |
-| 121 | **All my faves** | All my faves AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://allmyfaves.com/faq) |
-| 122 | **Ask AI For It** | Ask AI For It AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://askaiforit.com) |
-| 123 | **Based Tools** | Based Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.basedtools.ai/) |
-| 124 | **Best AI Tools** | Best AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.startupaitools.com/) |
-| 125 | **Best of AI** | Best of AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://bestofai.io) |
-| 126 | **Beyond AI Tools** | Beyond AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.beyondaitools.com/) |
-| 127 | **Byblos AI** | Byblos AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://byblosai.com/) |
-| 128 | **ChatGPT Demo** | ChatGPT Demo AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://chatgptdemo.com/) |
-| 129 | **ChatGPT Plugin Directory** | ChatGPT Plugin Directory AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://platform.openai.com/plugins) |
-| 130 | **CodeHype** | CodeHype AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://codehype.ai/) |
-| 131 | **Daily Tech AI** | Daily Tech AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.dailytech.ai/) |
-| 132 | **Find An AI Tools** | Find An AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://findanaitools.com) |
-| 133 | **Find my AI Tool** | Find my AI Tool AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://findmyaitool.com/) |
-| 134 | **Findyouragent.ai** | Findyouragent.ai AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://findyouragent.ai/) |
-| 135 | **Free AI Tool** | Free AI Tool AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://freeaitool.ai/) |
-| 136 | **Future Tools** | The largest directory of AI tools | All AI tools | Free | — | 🟢 Live | 2026-12-23 | [Submit](https://futuretools.io) |
-| 137 | **Glama** | Glama AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://glama.ai/mcp/servers) |
-| 138 | **God of Prompt** | God of Prompt AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://godofprompt.ai/best-ai-tools/) |
-| 139 | **Good AI Tools** | Good AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://goodaitools.com) |
-| 140 | **GPT Academy** | GPT Academy AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.gptacademy.co) |
-| 141 | **gptdemo** | gptdemo AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.gptdemo.net/) |
-| 142 | **gptshunter** | gptshunter AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.gptshunter.com/submit-gpt) |
-| 143 | **Grabon AI Directory** | Grabon AI Directory AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.grabon.in/indulge/ai-tools/) |
-| 144 | **HyperTools** | HyperTools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://hypertools.so) |
-| 145 | **Igniter** | Igniter AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.igniter.ai/) |
-| 146 | **Insidr AI** | Inside the AI revolution | Advanced AI | Free | — | 🟢 Live | 2026-12-23 | [Submit](https://insidr.ai) |
-| 147 | **LineZine AI Tool Directory** | LineZine AI Tool Directory AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://linezine.com/ai-tool-directory) |
-| 148 | **LLM Relevance** | LLM Relevance AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.llmrelevance.com/submit) |
-| 149 | **NavTools AI** | NavTools AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://navtools.ai/) |
-| 150 | **Not Human Search** | Not Human Search AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://nothumansearch.ai) |
-| 151 | **OECD.AI** | OECD.AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://oecd.ai/en/catalogue/tools/submit) |
-| 152 | **One Hub AI** | One Hub AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.onehubai.com/) |
-| 153 | **OpenTools** | OpenTools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://opentools.ai/) |
-| 154 | **Orbic AI** | Orbic AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://orbic.ai) |
-| 155 | **Powerusers AI** | Powerusers AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://powerusers.ai/submit-ai-tool/) |
-| 156 | **Rank Your AI** | Rank Your AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://rankyourai.com) |
-| 157 | **See AI First** | See AI First AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://seeaifirst.com) |
-| 158 | **Selljam.ai** | Selljam.ai AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://selljam.ai/) |
-| 159 | **Smithery** | Smithery AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://smithery.ai/) |
-| 160 | **Startup AI Tools** | Startup AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.startups.fyi/) |
-| 161 | **Stork.AI** | Stork.AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.stork.ai/submit) |
-| 162 | **Submit Here** | Submit Here AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://agentmrr.com/dashboard/agents?utm_source=launchdb.vercel.app&via=launchdb) |
-| 163 | **Submit Here** | Submit Here AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.aitoolssme.com/submit-your-tool?utm_source=launchdb.vercel.app&via=launchdb) |
-| 164 | **Submit Here** | Submit Here AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://theagentsindex.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 165 | **Submit Here** | Submit Here AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.toolworthy.ai/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 166 | **Submit Here** | Submit Here AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://www.topaitools4u.site/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 167 | **SubmitAITools** | SubmitAITools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://submitaitools.org) |
-| 168 | **Supertools** | AI tools by The Rundown | Premium AI tools | Free | — | 🟢 Live | 2026-12-23 | [Submit](https://supertools.therundown.ai) |
-| 169 | **ThatsMyAI** | ThatsMyAI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://thatsmy.ai/) |
-| 170 | **The Next AI Tool** | The Next AI Tool AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://thenextaitool.com) |
-| 171 | **Tool AI** | Tool AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://toolai.io) |
-| 172 | **Toolio AI** | Toolio AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://toolio.ai) |
-| 173 | **TOOLPORT** | Independent AI tool catalog published in 13 languages across 13 categories | AI tools expanding beyond English into 13 language markets | Free ($0) / Fast Track $29 one-time | — | 🟢 Live | 2026-12-23 | [Submit](https://toolportmarket.com/en/submit/) |
-| 174 | **Tools Hub AI** | Tools Hub AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://toolshubai.com/) |
-| 175 | **Top AI Directories** | Top AI Directories AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://topaidirectories.com) |
-| 176 | **Woi AI** | Woi AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://woy.ai/) |
-| 177 | **ZPlatform.ai** | ZPlatform.ai AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟢 Live | 2026-12-23 | [Submit](https://zplatform.ai) |
+| 77 | **1000 AI** | 1000 AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://1000ai.best) |
+| 78 | **Add AI Directory** | Add AI Directory AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://addaidirectory.com/) |
+| 79 | **AgentHunter** | AgentHunter AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.agenthunter.io/) |
+| 80 | **AgentsIndex** | AgentsIndex AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://agentsindex.ai) |
+| 81 | **agentskill.sh** | agentskill.sh AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://agentskill.sh) |
+| 82 | **AI Agents List** | AI Agents List AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aiagentslist.com/) |
+| 83 | **AI Agents Listing** | AI Agents Listing AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aiagentslisting.com/) |
+| 84 | **AI Blog Tools** | AI Blog Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aiblog.tools) |
+| 85 | **AI Center** | Explore AI Tools | AI tools, assistants | Free | - | 🟢 Live | 2026-12-23 | [Submit](https://aicenter.ai) |
+| 86 | **AI Depot** | Your AI arsenal | All AI products | Free | - | 🟢 Live | 2026-12-23 | [Submit](https://aidepot.co) |
+| 87 | **AI Directory** | The largest AI tools database | All AI tools | Free | - | 🟢 Live | 2026-12-23 | [Submit](https://aidirectory.com) |
+| 88 | **AI Directory** | AI Directory AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.aidirectory.org) |
+| 89 | **AI Directory** | AI Directory AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aidirectory.website) |
+| 90 | **AI Extension** | AI Extension AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aiextension.ai) |
+| 91 | **AI Finder** | Find your perfect AI tool | Enterprise AI tools | Free | - | 🟢 Live | 2026-12-23 | [Submit](https://aifinder.io) |
+| 92 | **AI Finder Plus** | AI Finder Plus AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aifinderplus.com) |
+| 93 | **AI Hustle** | AI Hustle AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aihustle.tools) |
+| 94 | **AI Infinity** | AI Infinity AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aiinfinity-meetpatel.notion.site/AI-Infinity-AI-Tools-Directory-0da673c487124ea2b6f8ebe59b75a231) |
+| 95 | **AI Marketing** | AI Marketing AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aimarketing.directory/) |
+| 96 | **AI Parabellum** | AI Parabellum AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aiparabellum.com) |
+| 97 | **AI Resource Pro** | AI Resource Pro AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://airesource.pro) |
+| 98 | **AI SofTo** | AI SofTo AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aisofto.com) |
+| 99 | **AI To Grow** | AI To Grow AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aitogrow.com) |
+| 100 | **AI Tool Fame** | AI Tool Fame AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aitoolfame.com) |
+| 101 | **AI Tool Hunt** | Find the perfect AI tool | All AI categories | Free | - | 🟢 Live | 2026-12-23 | [Submit](https://aitoolhunt.com) |
+| 102 | **AI Tool List** | AI Tool List AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.aitoollist.org) |
+| 103 | **AI Tools Arena** | AI Tools Arena AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aitoolsarena.com/) |
+| 104 | **AI Tools Explore** | AI Tools Explore AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aiex.me/) |
+| 105 | **AI Tools For Me** | AI Tools For Me AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aitoolsforme.com/) |
+| 106 | **AI Tools FYI** | AI Tools FYI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aitools.fyi) |
+| 107 | **AI Tools Magazine** | AI Tools Magazine AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aitoolsmagazine.com/) |
+| 108 | **AI Tools Pin** | AI Tools Pin AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aitoolspin.com/) |
+| 109 | **AI Tools Saver** | AI Tools Saver AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.aitoolsaver.com/) |
+| 110 | **AI Tools Wiki** | AI Tools Wiki AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aitoolswiki.com/) |
+| 111 | **AI Toolz Dir** | AI Toolz Dir AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.aitoolzdir.com) |
+| 112 | **AI Top 10** | AI Top 10 AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aitop10.tools) |
+| 113 | **AI Top Picks** | AI Top Picks AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.aitoppicks.com/) |
+| 114 | **AI Valley** | Silicon Valley's AI marketplace | AI startups | Free | - | 🟢 Live | 2026-12-23 | [Submit](https://aivalley.ai) |
+| 115 | **AI Wizard** | AI tools for every task | Consumer AI | Free | - | 🟢 Live | 2026-12-23 | [Submit](https://aiwizard.ai) |
+| 116 | **AIMiracle MAG** | AIMiracle MAG AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aimiracle.ai) |
+| 117 | **aimytool** | aimytool AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.aimytool.com) |
+| 118 | **AiToolex** | AiToolex AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aitoolex.com/) |
+| 119 | **AItoolmall** | AItoolmall AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aitoolmall.com/) |
+| 120 | **AIToolsHunt** | AIToolsHunt AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://aitoolshunt.com) |
+| 121 | **All my faves** | All my faves AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://allmyfaves.com/faq) |
+| 122 | **Ask AI For It** | Ask AI For It AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://askaiforit.com) |
+| 123 | **Based Tools** | Based Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.basedtools.ai/) |
+| 124 | **Best AI Tools** | Best AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.startupaitools.com/) |
+| 125 | **Best of AI** | Best of AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://bestofai.io) |
+| 126 | **Beyond AI Tools** | Beyond AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.beyondaitools.com/) |
+| 127 | **Byblos AI** | Byblos AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://byblosai.com/) |
+| 128 | **ChatGPT Demo** | ChatGPT Demo AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://chatgptdemo.com/) |
+| 129 | **ChatGPT Plugin Directory** | ChatGPT Plugin Directory AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://platform.openai.com/plugins) |
+| 130 | **CodeHype** | CodeHype AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://codehype.ai/) |
+| 131 | **Daily Tech AI** | Daily Tech AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.dailytech.ai/) |
+| 132 | **Find An AI Tools** | Find An AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://findanaitools.com) |
+| 133 | **Find my AI Tool** | Find my AI Tool AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://findmyaitool.com/) |
+| 134 | **Findyouragent.ai** | Findyouragent.ai AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://findyouragent.ai/) |
+| 135 | **Free AI Tool** | Free AI Tool AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://freeaitool.ai/) |
+| 136 | **Future Tools** | The largest directory of AI tools | All AI tools | Free | - | 🟢 Live | 2026-12-23 | [Submit](https://futuretools.io) |
+| 137 | **Glama** | Glama AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://glama.ai/mcp/servers) |
+| 138 | **God of Prompt** | God of Prompt AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://godofprompt.ai/best-ai-tools/) |
+| 139 | **Good AI Tools** | Good AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://goodaitools.com) |
+| 140 | **GPT Academy** | GPT Academy AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.gptacademy.co) |
+| 141 | **gptdemo** | gptdemo AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.gptdemo.net/) |
+| 142 | **gptshunter** | gptshunter AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.gptshunter.com/submit-gpt) |
+| 143 | **Grabon AI Directory** | Grabon AI Directory AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.grabon.in/indulge/ai-tools/) |
+| 144 | **HyperTools** | HyperTools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://hypertools.so) |
+| 145 | **Igniter** | Igniter AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.igniter.ai/) |
+| 146 | **Insidr AI** | Inside the AI revolution | Advanced AI | Free | - | 🟢 Live | 2026-12-23 | [Submit](https://insidr.ai) |
+| 147 | **LineZine AI Tool Directory** | LineZine AI Tool Directory AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://linezine.com/ai-tool-directory) |
+| 148 | **LLM Relevance** | LLM Relevance AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.llmrelevance.com/submit) |
+| 149 | **NavTools AI** | NavTools AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://navtools.ai/) |
+| 150 | **Not Human Search** | Not Human Search AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://nothumansearch.ai) |
+| 151 | **OECD.AI** | OECD.AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://oecd.ai/en/catalogue/tools/submit) |
+| 152 | **One Hub AI** | One Hub AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.onehubai.com/) |
+| 153 | **OpenTools** | OpenTools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://opentools.ai/) |
+| 154 | **Orbic AI** | Orbic AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://orbic.ai) |
+| 155 | **Powerusers AI** | Powerusers AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://powerusers.ai/submit-ai-tool/) |
+| 156 | **Rank Your AI** | Rank Your AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://rankyourai.com) |
+| 157 | **See AI First** | See AI First AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://seeaifirst.com) |
+| 158 | **Selljam.ai** | Selljam.ai AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://selljam.ai/) |
+| 159 | **Smithery** | Smithery AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://smithery.ai/) |
+| 160 | **Startup AI Tools** | Startup AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.startups.fyi/) |
+| 161 | **Stork.AI** | Stork.AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.stork.ai/submit) |
+| 162 | **Submit Here** | Submit Here AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://agentmrr.com/dashboard/agents?utm_source=launchdb.vercel.app&via=launchdb) |
+| 163 | **Submit Here** | Submit Here AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.aitoolssme.com/submit-your-tool?utm_source=launchdb.vercel.app&via=launchdb) |
+| 164 | **Submit Here** | Submit Here AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://theagentsindex.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 165 | **Submit Here** | Submit Here AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.toolworthy.ai/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 166 | **Submit Here** | Submit Here AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://www.topaitools4u.site/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 167 | **SubmitAITools** | SubmitAITools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://submitaitools.org) |
+| 168 | **Supertools** | AI tools by The Rundown | Premium AI tools | Free | - | 🟢 Live | 2026-12-23 | [Submit](https://supertools.therundown.ai) |
+| 169 | **ThatsMyAI** | ThatsMyAI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://thatsmy.ai/) |
+| 170 | **The Next AI Tool** | The Next AI Tool AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://thenextaitool.com) |
+| 171 | **Tool AI** | Tool AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://toolai.io) |
+| 172 | **Toolio AI** | Toolio AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://toolio.ai) |
+| 173 | **TOOLPORT** | Independent AI tool catalog published in 13 languages across 13 categories | AI tools expanding beyond English into 13 language markets | Free ($0) / Fast Track $29 one-time | - | 🟢 Live | 2026-12-23 | [Submit](https://toolportmarket.com/en/submit/) |
+| 174 | **Tools Hub AI** | Tools Hub AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://toolshubai.com/) |
+| 175 | **Top AI Directories** | Top AI Directories AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://topaidirectories.com) |
+| 176 | **Woi AI** | Woi AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://woy.ai/) |
+| 177 | **ZPlatform.ai** | ZPlatform.ai AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟢 Live | 2026-12-23 | [Submit](https://zplatform.ai) |
 | 178 | **AIStage** | AIStage AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 71 | 🟡 Check | 2026-12-23 | [Submit](https://aistage.net) |
 | 179 | **AI Tool** | AI Tool AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 51 | 🟡 Check | 2026-12-23 | [Submit](https://ai-tool.ai/) |
 | 180 | **Foundr AI** | Foundr AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 43 | 🟡 Check | 2026-12-23 | [Submit](https://foundr.ai/) |
@@ -192,25 +192,25 @@
 | 184 | **StackViv** | StackViv AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 24 | 🟡 Check | 2026-12-23 | [Submit](https://stackviv.ai) |
 | 185 | **LaunchVibe** | LaunchVibe AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 12 | 🟡 Check | 2026-12-23 | [Submit](https://launchvibe.app) |
 | 186 | **AI Tach** | AI Tach AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 8 | 🟡 Check | 2026-12-23 | [Submit](https://aitach.com) |
-| 187 | **AI Agents Marketplace** | AI Agents Marketplace AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://trillionagent.com/) |
-| 188 | **AI Dirs** | AI Dirs AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://aidirs.org) |
-| 189 | **AI Just Better** | AI Just Better AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://aijustbetter.com) |
-| 190 | **AI Search** | AI Search AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://ai-search.io) |
-| 191 | **AI Search Visibility & Optimization Tools** | AI Search Visibility & Optimization Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://www.aeotools.space) |
-| 192 | **AI Tool NET** | AI Tool NET AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://www.aitoolnet.com/) |
-| 193 | **AI Tool Trek** | AI Tool Trek AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://aitooltrek.com/) |
-| 194 | **AI Tools Explorer** | AI Tools Explorer AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://aitoolsexplorer.com/submit-ai-tool/) |
-| 195 | **AI-Finder** | AI-Finder AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://ai-finder.net/) |
-| 196 | **AiToolz** | AiToolz AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://aitoolz.net) |
-| 197 | **ALL AI TOOLS .TECH DIRECTORY** | ALL AI TOOLS .TECH DIRECTORY AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://allaitools.tech/) |
-| 198 | **Cloudbooklet AI** | Cloudbooklet AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://www.cloudbooklet.net/) |
-| 199 | **DoMore** | DoMore AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://domore.ai/) |
-| 200 | **Easy With AI** | AI tools made easy | Beginner-friendly AI | Free | — | 🟡 Check | 2026-12-23 | [Submit](https://easywithai.com) |
-| 201 | **EveryDev.ai** | EveryDev.ai AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://www.everydev.ai) |
-| 202 | **Futurepedia** | The most comprehensive AI tools directory | Research, enterprise | Closed (public submit removed Oct 2026; last $497) | — | 🟡 Check | 2026-12-23 | [Submit](https://futurepedia.io) |
-| 203 | **MCP.so** | MCP.so AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://mcp.so) |
-| 204 | **Most Popular AI Tools** | Most Popular AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://mostpopularaitools.com) |
-| 205 | **OpenFuture AI** | OpenFuture AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://openfuture.ai/) |
-| 206 | **There is an AI for That** | Directory of AI tools | All AI tools | Paid ($49-$437) | — | 🟡 Check | 2026-12-23 | [Submit](https://theresanaiforthat.com) |
-| 207 | **Toolify.ai** | Toolify.ai AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | — | 🟡 Check | 2026-12-23 | [Submit](https://www.toolify.ai) |
-| 208 | **Top AI Tools** | Ranking the best AI tools | Top-rated tools | Free | — | 🟡 Check | 2026-12-23 | [Submit](https://topai.tools) |
+| 187 | **AI Agents Marketplace** | AI Agents Marketplace AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://trillionagent.com/) |
+| 188 | **AI Dirs** | AI Dirs AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://aidirs.org) |
+| 189 | **AI Just Better** | AI Just Better AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://aijustbetter.com) |
+| 190 | **AI Search** | AI Search AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://ai-search.io) |
+| 191 | **AI Search Visibility & Optimization Tools** | AI Search Visibility & Optimization Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://www.aeotools.space) |
+| 192 | **AI Tool NET** | AI Tool NET AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://www.aitoolnet.com/) |
+| 193 | **AI Tool Trek** | AI Tool Trek AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://aitooltrek.com/) |
+| 194 | **AI Tools Explorer** | AI Tools Explorer AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://aitoolsexplorer.com/submit-ai-tool/) |
+| 195 | **AI-Finder** | AI-Finder AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://ai-finder.net/) |
+| 196 | **AiToolz** | AiToolz AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://aitoolz.net) |
+| 197 | **ALL AI TOOLS .TECH DIRECTORY** | ALL AI TOOLS .TECH DIRECTORY AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://allaitools.tech/) |
+| 198 | **Cloudbooklet AI** | Cloudbooklet AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://www.cloudbooklet.net/) |
+| 199 | **DoMore** | DoMore AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://domore.ai/) |
+| 200 | **Easy With AI** | AI tools made easy | Beginner-friendly AI | Free | - | 🟡 Check | 2026-12-23 | [Submit](https://easywithai.com) |
+| 201 | **EveryDev.ai** | EveryDev.ai AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://www.everydev.ai) |
+| 202 | **Futurepedia** | The most comprehensive AI tools directory | Research, enterprise | Closed (public submit removed Oct 2026; last $497) | - | 🟡 Check | 2026-12-23 | [Submit](https://futurepedia.io) |
+| 203 | **MCP.so** | MCP.so AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://mcp.so) |
+| 204 | **Most Popular AI Tools** | Most Popular AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://mostpopularaitools.com) |
+| 205 | **OpenFuture AI** | OpenFuture AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://openfuture.ai/) |
+| 206 | **There is an AI for That** | Directory of AI tools | All AI tools | Paid ($49-$437) | - | 🟡 Check | 2026-12-23 | [Submit](https://theresanaiforthat.com) |
+| 207 | **Toolify.ai** | Toolify.ai AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2026-12-23 | [Submit](https://www.toolify.ai) |
+| 208 | **Top AI Tools** | Ranking the best AI tools | Top-rated tools | Free | - | 🟡 Check | 2026-12-23 | [Submit](https://topai.tools) |
