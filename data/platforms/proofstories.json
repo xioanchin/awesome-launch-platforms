@@ -23,6 +23,6 @@
   "dns_ok": true,
   "ssl_expires_at": "2027-02-15",
   "open_pagerank": null,
-  "consecutive_failures": 4,
-  "last_verified": "2026-12-23"
+  "consecutive_failures": 5,
+  "last_verified": "2026-12-24"
 }

@@ -21,8 +21,8 @@
   "status": "active",
   "http_status": 200,
   "dns_ok": true,
-  "ssl_expires_at": "2027-01-23",
+  "ssl_expires_at": "2027-02-21",
   "open_pagerank": null,
   "consecutive_failures": 0,
-  "last_verified": "2026-12-23"
+  "last_verified": "2026-12-24"
 }
