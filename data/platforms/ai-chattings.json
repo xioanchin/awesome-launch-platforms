@@ -19,7 +19,7 @@
   "api_docs_url": null,
   "tips": "",
   "status": "active",
-  "http_status": 200,
+  "http_status": 202,
   "dns_ok": true,
   "ssl_expires_at": "2027-01-26",
   "open_pagerank": null,
