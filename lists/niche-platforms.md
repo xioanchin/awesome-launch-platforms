@@ -2,7 +2,7 @@
 
 > Full list of niche communities, vertical directories, and specialized launch platforms sorted by live status and DA/DR.
 
-← [Back to Main README](../README.md) · **82 platforms** · *Updated 2026-12-26*
+← [Back to Main README](../README.md) · **83 platforms** · *Updated 2026-12-26*
 
 | # | Name | Category | Primary Audience | Cost | DA/DR | Status | Verified | Submit |
 |---|------|----------|------------------|------|-------|--------|----------|--------|
@@ -88,3 +88,4 @@
 | 80 | **Startup Inspire** | Niche | Entrepreneurs, investors | Free | - | 🟡 Check | 2026-12-26 | [Submit](https://startupinspire.com) |
 | 81 | **Startup Ranking** | Niche | Investors, researchers, founders | Free/Paid | - | 🟡 Check | 2026-12-26 | [Submit](https://startupranking.com) |
 | 82 | **TrustRadius** | Niche | Enterprise software buyers | Free | - | 🟡 Check | 2026-12-26 | [Submit](https://trustradius.com) |
+| 83 | **HardGamma** | Niche | Founders of European tech startups | Free/Paid | - | ⚪ Unverified | Pending | [Submit](https://hardgamma.com/launch/) |

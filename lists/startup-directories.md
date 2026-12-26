@@ -2,7 +2,7 @@
 
 > Full list of tech startup directories, startup listing websites, and SaaS review platforms sorted by live status and DA/DR.
 
-← [Back to Main README](../README.md) · **902 platforms** · *Updated 2026-12-26*
+← [Back to Main README](../README.md) · **907 platforms** · *Updated 2026-12-26*
 
 | # | Name | Tagline | Cost | DA/DR | Status | Verified | Type | Submit |
 |---|------|---------|------|-------|--------|----------|------|--------|
@@ -908,3 +908,8 @@
 | 900 | **Web Design Inspiration** | Web Design Inspiration startup and software launch directory | Free/Paid | - | 🟡 Check | 2026-12-26 | Manual | [Submit](https://www.webdesign-inspiration.com/web-design-site/submit) |
 | 901 | **Web Designer News** | Web Designer News startup and software launch directory | Free/Paid | - | 🟡 Check | 2026-12-26 | Manual | [Submit](https://webdesignernews.com/) |
 | 902 | **Workweek** | Workweek startup and product launch directory | Free/Paid | - | 🟡 Check | 2026-12-26 | Manual | [Submit](https://workweek.com) |
+| 903 | **The Launch Directory** | Every launch, every week, permanently on the record: weekly launches, community votes and leaderboards | Free/Paid | 72 | ⚪ Unverified | Pending | 🔌 Hybrid | [Submit](https://thelaunchdirectory.com/submit) |
+| 904 | **LaunchingPro** | B2B SaaS and pro tool launches, with the numbers | Free/Paid | 66 | ⚪ Unverified | Pending | 🔌 Hybrid | [Submit](https://launchingpro.com/submit) |
+| 905 | **Push my project** | Free directory for SaaS, apps and side projects in English and German | Free | 20 | ⚪ Unverified | Pending | Manual | [Submit](https://pushmyproject.com/submit) |
+| 906 | **Goldmarked** | Software directory with alternatives and comparison pages | Free | - | ⚪ Unverified | Pending | Manual | [Submit](https://goldmarked.com/submit) |
+| 907 | **LaunchYay** | Launch platform where founders launch together every Tuesday | Freemium | - | ⚪ Unverified | Pending | Manual | [Submit](https://launchyay.com/launch) |

@@ -2,7 +2,7 @@
 
 > Full list of AI tool directories, agent hubs, and developer launch platforms sorted by live status and DA/DR.
 
-← [Back to Main README](../README.md) · **207 platforms** · *Updated 2026-12-26*
+← [Back to Main README](../README.md) · **212 platforms** · *Updated 2026-12-26*
 
 | # | Name | Tagline | Best For | Cost | DA/DR | Status | Verified | Submit |
 |---|------|---------|----------|------|-------|--------|----------|--------|
@@ -213,3 +213,8 @@
 | 205 | **There is an AI for That** | Directory of AI tools | All AI tools | Paid ($49-$437) | - | 🟡 Check | 2026-12-26 | [Submit](https://theresanaiforthat.com) |
 | 206 | **Toolify.ai** | Toolify.ai AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2026-12-26 | [Submit](https://www.toolify.ai) |
 | 207 | **Top AI Tools** | Ranking the best AI tools | Top-rated tools | Free | - | 🟡 Check | 2026-12-26 | [Submit](https://topai.tools) |
+| 208 | **Best Digital Launch** | The community chart for new apps, AI tools and digital products, upvoted by people | Apps, AI tools and digital products | Free/Paid | 71 | ⚪ Unverified | Pending | [Submit](https://bestdigitallaunch.com/submit) |
+| 209 | **AI Webcatalog** | Russian-language AI tools directory with verified pricing, payment methods, platform filters, and alternatives | AI tools, SaaS products, and services targeting Russian-speaking users | Free | 4 | ⚪ Unverified | Pending | [Submit](https://ai-webcatalog.space/ru/submit) |
+| 210 | **ScratchDB** | Directory of developer and AI tools with pricing checks and comparisons | Developer tools, AI tools, agent skills | Free / Fast-track $19 one-time | - | ⚪ Unverified | Pending | [Submit](https://scratchdb.com/submit/) |
+| 211 | **TechWorld AI Tools** | Free directory of more than 1,900 AI tools with free, free plan or paid labels | AI tools with a free plan | Free | - | ⚪ Unverified | Pending | [Submit](https://techworldaitools.com/contact.html) |
+| 212 | **TiorAI** | AI tools directory with comparisons, a prompt library and a glossary | AI tools | Free | - | ⚪ Unverified | Pending | [Submit](https://tiorai.com/submit/) |
