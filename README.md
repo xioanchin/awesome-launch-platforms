@@ -2,13 +2,13 @@
 
 > A curated, health-checked list of 1,000+ launch platforms, startup directories, and Product Hunt alternatives to launch your SaaS, promote a startup, or submit your AI and developer tool.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Platforms](https://img.shields.io/badge/Platforms-1245-blue) ![Verified Live](https://img.shields.io/badge/Verified%20Live-1004-brightgreen) ![MCP%20%2F%20API%20Ready](https://img.shields.io/badge/MCP%20%2F%20API%20Ready-7-purple) [![Follow Founder on X](https://img.shields.io/badge/X-@azy7o6-black?logo=x)](https://x.com/azy7o6)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Platforms](https://img.shields.io/badge/Platforms-1245-blue) ![Verified Live](https://img.shields.io/badge/Verified%20Live-1019-brightgreen) ![MCP%20%2F%20API%20Ready](https://img.shields.io/badge/MCP%20%2F%20API%20Ready-7-purple) [![Follow Founder on X](https://img.shields.io/badge/X-@azy7o6-black?logo=x)](https://x.com/azy7o6)
 
 > **Found this list useful?** Star this repo and follow the founder on X ([@azy7o6](https://x.com/azy7o6)) as a way of giving back.
 
 Every entry is stored as structured JSON in [`data/platforms/`](data/platforms/) so pull requests never conflict, dead links get flagged automatically by GitHub Actions, and tools can consume this dataset directly.
 
-> **Live Health Snapshot (2026-12-28):** **1245** total platforms · **1004** live (200 OK) · **202** WAF/check · **32** offline/paused
+> **Live Health Snapshot (2026-12-28):** **1245** total platforms · **1019** live (200 OK) · **195** WAF/check · **31** offline/paused
 
 > Maintained as an open dataset by Team FutureStack. For the full 2026 breakdown, DR comparisons, and 7-day rollout plan, see the [17 Best Launch Directories & Platforms for AI & SaaS (2026)](https://www.usefuturestack.com/blog/product-launch-platforms).
 
@@ -18,9 +18,9 @@ Every entry is stored as structured JSON in [`data/platforms/`](data/platforms/)
 |---|---|---|
 | Core Launch Platforms (Tier 1) | 5 | [Jump below](#tier-1-core-launch-platforms) |
 | Startup Directories & Launch Platforms | 908 | [Browse all 908 in lists/startup-directories.md](lists/startup-directories.md) |
-| AI Tool Directories & Launch Platforms | 211 | [Browse all 211 in lists/ai-directories.md](lists/ai-directories.md) |
+| AI Tool Directories & Launch Platforms | 212 | [Browse all 212 in lists/ai-directories.md](lists/ai-directories.md) |
 | Niche & Specialized Platforms | 89 | [Browse all 89 in lists/niche-platforms.md](lists/niche-platforms.md) |
-| Offline / Paused Platforms | 32 | [View archived/offline in lists/offline.md](lists/offline.md) |
+| Offline / Paused Platforms | 31 | [View archived/offline in lists/offline.md](lists/offline.md) |
 
 ## Table of Contents
 
@@ -163,7 +163,7 @@ Tech startup directories, startup listing websites, and SaaS review platforms so
 
 ## Tier 3: Top 50 AI Tool Directories & Launch Platforms
 
-Specialized platforms to submit your AI tool, agent, or developer app sorted by live status and DA/DR. **[View all 211 AI directories →](lists/ai-directories.md)**
+Specialized platforms to submit your AI tool, agent, or developer app sorted by live status and DA/DR. **[View all 212 AI directories →](lists/ai-directories.md)**
 
 | # | Name | Tagline | Best For | Cost | DA/DR | Status | Verified | Submit |
 |---|------|---------|----------|------|-------|--------|----------|--------|

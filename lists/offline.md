@@ -2,7 +2,7 @@
 
 > Platforms that failed 3 consecutive automated health checks and are paused until they recover.
 
-← [Back to Main README](../README.md) · **32 platforms** · *Updated 2026-12-28*
+← [Back to Main README](../README.md) · **31 platforms** · *Updated 2026-12-28*
 
 | # | Name | Tagline | Cost | DA/DR | Status | Verified | Type | Submit |
 |---|------|---------|------|-------|--------|----------|------|--------|
@@ -36,5 +36,4 @@
 | 28 | **Startup Pitch** | Pitch your startup idea | Free | - | 🔴 Offline | 2026-12-28 | Manual | [Submit](https://thestartuppitch.com) |
 | 29 | **The Wall Street Journal** | The Wall Street Journal startup and product launch directory | Free/Paid | - | 🔴 Offline | 2026-12-28 | Manual | [Submit](https://www.wsj.com/tips) |
 | 30 | **TinyLaunch** | Tiny product marketplace | Free | - | 🔴 Offline | 2026-12-28 | Manual | [Submit](https://tinylaunch.co) |
-| 31 | **Tools Hub AI** | Tools Hub AI AI tools and product directory | Free/Paid | - | 🔴 Offline | 2026-12-28 | Manual | [Submit](https://toolshubai.com/) |
-| 32 | **Toolwave.io** | Toolwave.io startup and product launch directory | Free/Paid | - | 🔴 Offline | 2026-12-28 | Manual | [Submit](https://www.toolwave.io) |
+| 31 | **Toolwave.io** | Toolwave.io startup and product launch directory | Free/Paid | - | 🔴 Offline | 2026-12-28 | Manual | [Submit](https://www.toolwave.io) |

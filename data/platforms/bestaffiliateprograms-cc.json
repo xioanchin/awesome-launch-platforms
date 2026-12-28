@@ -18,11 +18,11 @@
   "mcp_url": null,
   "api_docs_url": "https://bestaffiliateprograms.cc/api/listing-update",
   "tips": "Send the public page that states your commission. By script or agent: a GET on the API address describes every field, and dryRun: true checks a submission without sending it. No account, badge or link back.",
-  "status": "unverified",
-  "http_status": null,
-  "dns_ok": null,
-  "ssl_expires_at": null,
+  "status": "active",
+  "http_status": 200,
+  "dns_ok": true,
+  "ssl_expires_at": "2027-03-19",
   "open_pagerank": null,
   "consecutive_failures": 0,
-  "last_verified": null
+  "last_verified": "2026-12-28"
 }
