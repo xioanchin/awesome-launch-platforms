@@ -66,6 +66,8 @@ npm run build
 
 5. **Open a Pull Request** describing the platform.
 
+If this directory helps you or your platform get discovered, please consider giving the repository a **Star** so more founders can find it!
+
 ## Submission Requirements
 
 - Must be a legitimate, live launch platform or directory (not a paid submission agency, UI kit, or spam farm).

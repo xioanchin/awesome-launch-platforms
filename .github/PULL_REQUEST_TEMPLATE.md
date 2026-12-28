@@ -14,3 +14,6 @@
 - [ ] Not a duplicate of an existing platform
 - [ ] Legitimate, active launch platform or directory (not a submission service/agency)
 - [ ] `npm run validate` passes (optional if editing in GitHub UI)
+
+---
+If this directory helps your product or platform reach more founders, consider giving the repo a **Star** so more builders can discover it!

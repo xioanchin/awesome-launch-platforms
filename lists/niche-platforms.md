@@ -2,7 +2,7 @@
 
 > Full list of niche communities, vertical directories, and specialized launch platforms sorted by live status and DA/DR.
 
-← [Back to Main README](../README.md) · **84 platforms** · *Updated 2026-12-28*
+← [Back to Main README](../README.md) · **89 platforms** · *Updated 2026-12-28*
 
 | # | Name | Category | Primary Audience | Cost | DA/DR | Status | Verified | Submit |
 |---|------|----------|------------------|------|-------|--------|----------|--------|
@@ -90,3 +90,8 @@
 | 82 | **Startup Inspire** | Niche | Entrepreneurs, investors | Free | - | 🟡 Check | 2026-12-28 | [Submit](https://startupinspire.com) |
 | 83 | **Startup Ranking** | Niche | Investors, researchers, founders | Free/Paid | - | 🟡 Check | 2026-12-28 | [Submit](https://startupranking.com) |
 | 84 | **TrustRadius** | Niche | Enterprise software buyers | Free | - | 🟡 Check | 2026-12-28 | [Submit](https://trustradius.com) |
+| 85 | **BestAffiliatePrograms.cc** | Affiliate programs | Affiliates, bloggers and creators choosing what to promote | Free | 8 | ⚪ Unverified | Pending | [Submit](https://bestaffiliateprograms.cc/list-your-program) |
+| 86 | **HerFound** | Niche | Women looking for apps, and founders who build for them | Free/Paid | - | ⚪ Unverified | Pending | [Submit](https://herfound.com/launch) |
+| 87 | **ListYour.app** | Niche | Indie app makers and people looking for indie apps | Freemium | - | ⚪ Unverified | Pending | [Submit](https://listyour.app/connect) |
+| 88 | **SecTools.dev** | Security | Security engineers, pentesters, DevSecOps teams | Free | - | ⚪ Unverified | Pending | [Submit](https://sectools.dev/submit) |
+| 89 | **StartupPerks** | Deals | Startup founders | Free (paid placements optional) | - | ⚪ Unverified | Pending | [Submit](https://startupperks.co/list-your-program) |

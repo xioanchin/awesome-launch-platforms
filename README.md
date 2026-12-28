@@ -2,13 +2,13 @@
 
 > A curated, health-checked list of 1,000+ launch platforms, startup directories, and Product Hunt alternatives to launch your SaaS, promote a startup, or submit your AI and developer tool.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Platforms](https://img.shields.io/badge/Platforms-1238-blue) ![Verified Live](https://img.shields.io/badge/Verified%20Live-1004-brightgreen) ![MCP%20%2F%20API%20Ready](https://img.shields.io/badge/MCP%20%2F%20API%20Ready-5-purple) [![Follow Founder on X](https://img.shields.io/badge/X-@azy7o6-black?logo=x)](https://x.com/azy7o6)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Platforms](https://img.shields.io/badge/Platforms-1245-blue) ![Verified Live](https://img.shields.io/badge/Verified%20Live-1004-brightgreen) ![MCP%20%2F%20API%20Ready](https://img.shields.io/badge/MCP%20%2F%20API%20Ready-7-purple) [![Follow Founder on X](https://img.shields.io/badge/X-@azy7o6-black?logo=x)](https://x.com/azy7o6)
 
 > **Found this list useful?** Star this repo and follow the founder on X ([@azy7o6](https://x.com/azy7o6)) as a way of giving back.
 
 Every entry is stored as structured JSON in [`data/platforms/`](data/platforms/) so pull requests never conflict, dead links get flagged automatically by GitHub Actions, and tools can consume this dataset directly.
 
-> **Live Health Snapshot (2026-12-28):** **1238** total platforms · **1004** live (200 OK) · **202** WAF/check · **32** offline/paused
+> **Live Health Snapshot (2026-12-28):** **1245** total platforms · **1004** live (200 OK) · **202** WAF/check · **32** offline/paused
 
 > Maintained as an open dataset by Team FutureStack. For the full 2026 breakdown, DR comparisons, and 7-day rollout plan, see the [17 Best Launch Directories & Platforms for AI & SaaS (2026)](https://www.usefuturestack.com/blog/product-launch-platforms).
 
@@ -17,9 +17,9 @@ Every entry is stored as structured JSON in [`data/platforms/`](data/platforms/)
 | Category | Count | Full List |
 |---|---|---|
 | Core Launch Platforms (Tier 1) | 5 | [Jump below](#tier-1-core-launch-platforms) |
-| Startup Directories & Launch Platforms | 906 | [Browse all 906 in lists/startup-directories.md](lists/startup-directories.md) |
+| Startup Directories & Launch Platforms | 908 | [Browse all 908 in lists/startup-directories.md](lists/startup-directories.md) |
 | AI Tool Directories & Launch Platforms | 211 | [Browse all 211 in lists/ai-directories.md](lists/ai-directories.md) |
-| Niche & Specialized Platforms | 84 | [Browse all 84 in lists/niche-platforms.md](lists/niche-platforms.md) |
+| Niche & Specialized Platforms | 89 | [Browse all 89 in lists/niche-platforms.md](lists/niche-platforms.md) |
 | Offline / Paused Platforms | 32 | [View archived/offline in lists/offline.md](lists/offline.md) |
 
 ## Table of Contents
@@ -104,7 +104,7 @@ Essential launch platforms and Product Hunt alternatives covering daily leaderbo
 
 ## Tier 2: Top 50 Startup Directories & Launch Platforms
 
-Tech startup directories, startup listing websites, and SaaS review platforms sorted by live status and DA/DR. **[View all 906 startup directories →](lists/startup-directories.md)**
+Tech startup directories, startup listing websites, and SaaS review platforms sorted by live status and DA/DR. **[View all 908 startup directories →](lists/startup-directories.md)**
 
 | # | Name | Tagline | Cost | DA/DR | Status | Verified | Type | Submit |
 |---|------|---------|------|-------|--------|----------|------|--------|
@@ -222,7 +222,7 @@ Specialized platforms to submit your AI tool, agent, or developer app sorted by 
 
 ## Tier 4: Top 25 Niche & Specialized Platforms
 
-Platforms tailored to specific audiences, communities, and verticals. **[View all 84 niche platforms →](lists/niche-platforms.md)**
+Platforms tailored to specific audiences, communities, and verticals. **[View all 89 niche platforms →](lists/niche-platforms.md)**
 
 | # | Name | Category | Primary Audience | Cost | DA/DR | Status | Verified | Submit |
 |---|------|----------|------------------|------|-------|--------|----------|--------|
