@@ -2,7 +2,7 @@
 
 > Full list of AI tool directories, agent hubs, and developer launch platforms sorted by live status and DA/DR.
 
-← [Back to Main README](../README.md) · **212 platforms** · *Updated 2027-01-01*
+← [Back to Main README](../README.md) · **214 platforms** · *Updated 2027-01-01*
 
 | # | Name | Tagline | Best For | Cost | DA/DR | Status | Verified | Submit |
 |---|------|---------|----------|------|-------|--------|----------|--------|
@@ -218,3 +218,5 @@
 | 210 | **TiorAI** | AI tools directory with comparisons, a prompt library and a glossary | AI tools | Free | - | 🟡 Check | 2027-01-01 | [Submit](https://tiorai.com/submit/) |
 | 211 | **Toolify.ai** | Toolify.ai AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://www.toolify.ai) |
 | 212 | **Top AI Tools** | Ranking the best AI tools | Top-rated tools | Free | - | 🟡 Check | 2027-01-01 | [Submit](https://topai.tools) |
+| 213 | **Agent Index** | Directory of AI agents, agent tools, MCP servers and AI agencies | AI agents, agent tools, MCP servers, APIs, AI agencies | Free to submit, paid options | - | ⚪ Unverified | Pending | [Submit](https://aiagentindex.com/get-listed/) |
+| 214 | **AI Tools Radar** | Multilingual AI tools and models directory with editor-reviewed vendor submissions | AI tools and agent products | Paid vendor submission | - | ⚪ Unverified | Pending | [Submit](https://aitoolsradar.com/en/submit) |

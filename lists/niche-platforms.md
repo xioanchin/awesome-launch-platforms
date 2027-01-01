@@ -2,7 +2,7 @@
 
 > Full list of niche communities, vertical directories, and specialized launch platforms sorted by live status and DA/DR.
 
-← [Back to Main README](../README.md) · **89 platforms** · *Updated 2027-01-01*
+← [Back to Main README](../README.md) · **91 platforms** · *Updated 2027-01-01*
 
 | # | Name | Category | Primary Audience | Cost | DA/DR | Status | Verified | Submit |
 |---|------|----------|------------------|------|-------|--------|----------|--------|
@@ -95,3 +95,5 @@
 | 87 | **Startup Inspire** | Niche | Entrepreneurs, investors | Free | - | 🟡 Check | 2027-01-01 | [Submit](https://startupinspire.com) |
 | 88 | **Startup Ranking** | Niche | Investors, researchers, founders | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://startupranking.com) |
 | 89 | **TrustRadius** | Niche | Enterprise software buyers | Free | - | 🟡 Check | 2027-01-01 | [Submit](https://trustradius.com) |
+| 90 | **Banana.dog** | Niche | Makers of web tools that have a free version, any topic | Free | - | ⚪ Unverified | Pending | [Submit](https://banana.dog/submit.html) |
+| 91 | **Rocket Sloth Launch** | Vibe-coded apps and games | Makers of web apps, games and tools built with AI coding tools | Free | - | ⚪ Unverified | Pending | [Submit](https://rocketsloth.ai/launch/submit) |
