@@ -11,5 +11,10 @@
   "submit_url": "https://rocketsloth.ai/launch/submit",
   "submission_type": "manual",
   "tips": "Submit a working public HTTPS link for automated review. A screenshot is optional.",
-  "status": "unverified"
+  "status": "active",
+  "dns_ok": true,
+  "ssl_expires_at": "2027-02-23",
+  "http_status": 200,
+  "consecutive_failures": 0,
+  "last_verified": "2027-01-01"
 }

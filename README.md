@@ -2,13 +2,13 @@
 
 > A curated, health-checked list of 1,000+ launch platforms, startup directories, and Product Hunt alternatives to launch your SaaS, promote a startup, or submit your AI and developer tool.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Platforms](https://img.shields.io/badge/Platforms-1254-blue) ![Verified Live](https://img.shields.io/badge/Verified%20Live-1013-brightgreen) ![MCP%20%2F%20API%20Ready](https://img.shields.io/badge/MCP%20%2F%20API%20Ready-12-purple) [![Follow Founder on X](https://img.shields.io/badge/X-@azy7o6-black?logo=x)](https://x.com/azy7o6)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Platforms](https://img.shields.io/badge/Platforms-1254-blue) ![Verified Live](https://img.shields.io/badge/Verified%20Live-1019-brightgreen) ![MCP%20%2F%20API%20Ready](https://img.shields.io/badge/MCP%20%2F%20API%20Ready-12-purple) [![Follow Founder on X](https://img.shields.io/badge/X-@azy7o6-black?logo=x)](https://x.com/azy7o6)
 
 > **Found this list useful?** Star this repo and follow the founder on X ([@azy7o6](https://x.com/azy7o6)) as a way of giving back.
 
 Every entry is stored as structured JSON in [`data/platforms/`](data/platforms/) so pull requests never conflict, dead links get flagged automatically by GitHub Actions, and tools can consume this dataset directly.
 
-> **Live Health Snapshot (2027-01-01):** **1254** total platforms · **1013** live (200 OK) · **201** WAF/check · **31** offline/paused
+> **Live Health Snapshot (2027-01-01):** **1254** total platforms · **1019** live (200 OK) · **203** WAF/check · **32** offline/paused
 
 > Maintained as an open dataset by Team FutureStack. For the full 2026 breakdown, DR comparisons, and 7-day rollout plan, see the [17 Best Launch Directories & Platforms for AI & SaaS (2026)](https://www.usefuturestack.com/blog/product-launch-platforms).
 
@@ -19,8 +19,8 @@ Every entry is stored as structured JSON in [`data/platforms/`](data/platforms/)
 | Core Launch Platforms (Tier 1) | 5 | [Jump below](#tier-1-core-launch-platforms) |
 | Startup Directories & Launch Platforms | 913 | [Browse all 913 in lists/startup-directories.md](lists/startup-directories.md) |
 | AI Tool Directories & Launch Platforms | 214 | [Browse all 214 in lists/ai-directories.md](lists/ai-directories.md) |
-| Niche & Specialized Platforms | 91 | [Browse all 91 in lists/niche-platforms.md](lists/niche-platforms.md) |
-| Offline / Paused Platforms | 31 | [View archived/offline in lists/offline.md](lists/offline.md) |
+| Niche & Specialized Platforms | 90 | [Browse all 90 in lists/niche-platforms.md](lists/niche-platforms.md) |
+| Offline / Paused Platforms | 32 | [View archived/offline in lists/offline.md](lists/offline.md) |
 
 ## Table of Contents
 
@@ -178,51 +178,51 @@ Specialized platforms to submit your AI tool, agent, or developer app sorted by 
 | 9 | **Tool Index** | Curated directory of AI tools, SaaS and developer software | AI tools, SaaS, developer software | Freemium | 71 | 🟢 Live | 2027-01-01 | [Submit](https://toolindex.net/submit) |
 | 10 | **Altern** | Altern AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 69 | 🟢 Live | 2027-01-01 | [Submit](https://altern.ai/) |
 | 11 | **See What New AI** | See What New AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 61 | 🟢 Live | 2027-01-01 | [Submit](https://seewhatnewai.com) |
-| 12 | **TheAIToolsDir** | TheAIToolsDir AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 60 | 🟢 Live | 2027-01-01 | [Submit](https://theaitoolsdir.com/) |
-| 13 | **Welcome.AI** | Welcome.AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 57 | 🟢 Live | 2027-01-01 | [Submit](https://www.welcome.ai/) |
-| 14 | **Dokey AI** | Dokey AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 56 | 🟢 Live | 2027-01-01 | [Submit](https://dokeyai.com) |
-| 15 | **Trylaunch** | Trylaunch AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 56 | 🟢 Live | 2027-01-01 | [Submit](https://trylaunch.ai/) |
-| 16 | **AI Top Tools** | AI Top Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 55 | 🟢 Live | 2027-01-01 | [Submit](https://aitoptools.com) |
-| 17 | **Ainav** | Ainav AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 55 | 🟢 Live | 2027-01-01 | [Submit](https://www.ainav.cn/) |
-| 18 | **SaaS AI Tools** | SaaS AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 54 | 🟢 Live | 2027-01-01 | [Submit](https://saasaitools.com/) |
-| 19 | **Top Free AI Tools** | Top Free AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 54 | 🟢 Live | 2027-01-01 | [Submit](https://topfreeaitools.com) |
-| 20 | **Vibecodinglist** | Vibecodinglist AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 54 | 🟢 Live | 2027-01-01 | [Submit](https://vibecodinglist.com/) |
-| 21 | **VibeRank** | VibeRank AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 54 | 🟢 Live | 2027-01-01 | [Submit](https://viberank.dev/) |
-| 22 | **AI Tech Viral** | AI Tech Viral AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 53 | 🟢 Live | 2027-01-01 | [Submit](https://aitechviral.com) |
-| 23 | **AI Tools Directory** | AI Tools Directory AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 53 | 🟢 Live | 2027-01-01 | [Submit](https://aitoolsdirectory.com/) |
-| 24 | **Aiagentstore** | Aiagentstore AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 52 | 🟢 Live | 2027-01-01 | [Submit](https://aiagentstore.ai/) |
-| 25 | **AI Toolzs** | AI Toolzs AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 47 | 🟢 Live | 2027-01-01 | [Submit](https://aitoolzs.com) |
-| 26 | **Best-AI.org** | Best-AI.org AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 47 | 🟢 Live | 2027-01-01 | [Submit](https://best-ai.org/) |
-| 27 | **Phygital+ AI Library** | Phygital+ AI Library AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 47 | 🟢 Live | 2027-01-01 | [Submit](https://library.phygital.plus/) |
-| 28 | **AIGC 160** | AIGC 160 AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 46 | 🟢 Live | 2027-01-01 | [Submit](https://aigc160.com) |
-| 29 | **Toolbit AI** | Toolbit AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 46 | 🟢 Live | 2027-01-01 | [Submit](https://www.toolbit.ai/) |
-| 30 | **AI Tool Hunter** | AI Tool Hunter AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 45 | 🟢 Live | 2027-01-01 | [Submit](https://www.toolhunter.ai/) |
-| 31 | **Best of AI** | Best of AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 42 | 🟢 Live | 2027-01-01 | [Submit](https://bestofai.com) |
-| 32 | **Hot 100 AI** | Hot 100 AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://hot100.ai/) |
-| 33 | **Infrabase** | Infrabase AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://infrabase.ai/) |
-| 34 | **AI Chattings** | AI Chattings AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 40 | 🟢 Live | 2027-01-01 | [Submit](https://aichattings.com) |
-| 35 | **AI Tools Capital** | AI Tools Capital AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 40 | 🟢 Live | 2027-01-01 | [Submit](https://aitoolscapital.com/) |
-| 36 | **AI Tools Marketer** | AI Tools Marketer AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 40 | 🟢 Live | 2027-01-01 | [Submit](https://aitoolsmarketer.com) |
-| 37 | **Latest AI Updates** | Latest AI Updates AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 38 | 🟢 Live | 2027-01-01 | [Submit](https://latestaiupdates.com/) |
-| 38 | **Super AI Boom** | Super AI Boom AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 38 | 🟢 Live | 2027-01-01 | [Submit](https://superaiboom.com) |
-| 39 | **WhatTheAI** | WhatTheAI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 38 | 🟢 Live | 2027-01-01 | [Submit](https://whattheai.tech/) |
-| 40 | **MOGE** | MOGE AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 37 | 🟢 Live | 2027-01-01 | [Submit](https://moge.ai/) |
-| 41 | **Startup AI Deas** | Startup AI Deas AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 37 | 🟢 Live | 2027-01-01 | [Submit](https://startupaideas.com) |
-| 42 | **AI Nave** | AI Nave AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 36 | 🟢 Live | 2027-01-01 | [Submit](https://ainave.com) |
-| 43 | **The AI Navigator** | The AI Navigator AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 35 | 🟢 Live | 2027-01-01 | [Submit](https://theainavigator.com) |
-| 44 | **Famous AI Tools** | Famous AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 33 | 🟢 Live | 2027-01-01 | [Submit](https://famousaitools.ai) |
-| 45 | **Best AI Tools** | Best AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 32 | 🟢 Live | 2027-01-01 | [Submit](https://www.bestaitools.com/) |
-| 46 | **AI Agent Tools** | AI Agent Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 31 | 🟢 Live | 2027-01-01 | [Submit](https://agenttool.sh/) |
-| 47 | **AI Trends** | AI Trends AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 31 | 🟢 Live | 2027-01-01 | [Submit](https://aitrendz.xyz) |
-| 48 | **aiforme.wiki** | aiforme.wiki AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 31 | 🟢 Live | 2027-01-01 | [Submit](https://aiforme.wiki/) |
-| 49 | **Dynamite AI** | Dynamite AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 31 | 🟢 Live | 2027-01-01 | [Submit](https://dynamite-ai.com) |
-| 50 | **Tool Scout** | Tool Scout AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 31 | 🟢 Live | 2027-01-01 | [Submit](https://toolscout.ai) |
+| 12 | **Welcome.AI** | Welcome.AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 57 | 🟢 Live | 2027-01-01 | [Submit](https://www.welcome.ai/) |
+| 13 | **Dokey AI** | Dokey AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 56 | 🟢 Live | 2027-01-01 | [Submit](https://dokeyai.com) |
+| 14 | **Trylaunch** | Trylaunch AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 56 | 🟢 Live | 2027-01-01 | [Submit](https://trylaunch.ai/) |
+| 15 | **AI Top Tools** | AI Top Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 55 | 🟢 Live | 2027-01-01 | [Submit](https://aitoptools.com) |
+| 16 | **Ainav** | Ainav AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 55 | 🟢 Live | 2027-01-01 | [Submit](https://www.ainav.cn/) |
+| 17 | **SaaS AI Tools** | SaaS AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 54 | 🟢 Live | 2027-01-01 | [Submit](https://saasaitools.com/) |
+| 18 | **Top Free AI Tools** | Top Free AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 54 | 🟢 Live | 2027-01-01 | [Submit](https://topfreeaitools.com) |
+| 19 | **Vibecodinglist** | Vibecodinglist AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 54 | 🟢 Live | 2027-01-01 | [Submit](https://vibecodinglist.com/) |
+| 20 | **VibeRank** | VibeRank AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 54 | 🟢 Live | 2027-01-01 | [Submit](https://viberank.dev/) |
+| 21 | **AI Tech Viral** | AI Tech Viral AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 53 | 🟢 Live | 2027-01-01 | [Submit](https://aitechviral.com) |
+| 22 | **AI Tools Directory** | AI Tools Directory AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 53 | 🟢 Live | 2027-01-01 | [Submit](https://aitoolsdirectory.com/) |
+| 23 | **Aiagentstore** | Aiagentstore AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 52 | 🟢 Live | 2027-01-01 | [Submit](https://aiagentstore.ai/) |
+| 24 | **AI Toolzs** | AI Toolzs AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 47 | 🟢 Live | 2027-01-01 | [Submit](https://aitoolzs.com) |
+| 25 | **Best-AI.org** | Best-AI.org AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 47 | 🟢 Live | 2027-01-01 | [Submit](https://best-ai.org/) |
+| 26 | **Phygital+ AI Library** | Phygital+ AI Library AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 47 | 🟢 Live | 2027-01-01 | [Submit](https://library.phygital.plus/) |
+| 27 | **AIGC 160** | AIGC 160 AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 46 | 🟢 Live | 2027-01-01 | [Submit](https://aigc160.com) |
+| 28 | **Toolbit AI** | Toolbit AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 46 | 🟢 Live | 2027-01-01 | [Submit](https://www.toolbit.ai/) |
+| 29 | **AI Tool Hunter** | AI Tool Hunter AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 45 | 🟢 Live | 2027-01-01 | [Submit](https://www.toolhunter.ai/) |
+| 30 | **Best of AI** | Best of AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 42 | 🟢 Live | 2027-01-01 | [Submit](https://bestofai.com) |
+| 31 | **Hot 100 AI** | Hot 100 AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://hot100.ai/) |
+| 32 | **Infrabase** | Infrabase AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://infrabase.ai/) |
+| 33 | **AI Chattings** | AI Chattings AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 40 | 🟢 Live | 2027-01-01 | [Submit](https://aichattings.com) |
+| 34 | **AI Tools Capital** | AI Tools Capital AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 40 | 🟢 Live | 2027-01-01 | [Submit](https://aitoolscapital.com/) |
+| 35 | **AI Tools Marketer** | AI Tools Marketer AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 40 | 🟢 Live | 2027-01-01 | [Submit](https://aitoolsmarketer.com) |
+| 36 | **Latest AI Updates** | Latest AI Updates AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 38 | 🟢 Live | 2027-01-01 | [Submit](https://latestaiupdates.com/) |
+| 37 | **Super AI Boom** | Super AI Boom AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 38 | 🟢 Live | 2027-01-01 | [Submit](https://superaiboom.com) |
+| 38 | **WhatTheAI** | WhatTheAI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 38 | 🟢 Live | 2027-01-01 | [Submit](https://whattheai.tech/) |
+| 39 | **MOGE** | MOGE AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 37 | 🟢 Live | 2027-01-01 | [Submit](https://moge.ai/) |
+| 40 | **Startup AI Deas** | Startup AI Deas AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 37 | 🟢 Live | 2027-01-01 | [Submit](https://startupaideas.com) |
+| 41 | **AI Nave** | AI Nave AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 36 | 🟢 Live | 2027-01-01 | [Submit](https://ainave.com) |
+| 42 | **The AI Navigator** | The AI Navigator AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 35 | 🟢 Live | 2027-01-01 | [Submit](https://theainavigator.com) |
+| 43 | **Famous AI Tools** | Famous AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 33 | 🟢 Live | 2027-01-01 | [Submit](https://famousaitools.ai) |
+| 44 | **Best AI Tools** | Best AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 32 | 🟢 Live | 2027-01-01 | [Submit](https://www.bestaitools.com/) |
+| 45 | **AI Agent Tools** | AI Agent Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 31 | 🟢 Live | 2027-01-01 | [Submit](https://agenttool.sh/) |
+| 46 | **AI Trends** | AI Trends AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 31 | 🟢 Live | 2027-01-01 | [Submit](https://aitrendz.xyz) |
+| 47 | **aiforme.wiki** | aiforme.wiki AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 31 | 🟢 Live | 2027-01-01 | [Submit](https://aiforme.wiki/) |
+| 48 | **Dynamite AI** | Dynamite AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 31 | 🟢 Live | 2027-01-01 | [Submit](https://dynamite-ai.com) |
+| 49 | **Tool Scout** | Tool Scout AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 31 | 🟢 Live | 2027-01-01 | [Submit](https://toolscout.ai) |
+| 50 | **Top Tools** | Top Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | 31 | 🟢 Live | 2027-01-01 | [Submit](https://toptools.ai) |
 
 ---
 
 ## Tier 4: Top 25 Niche & Specialized Platforms
 
-Platforms tailored to specific audiences, communities, and verticals. **[View all 91 niche platforms →](lists/niche-platforms.md)**
+Platforms tailored to specific audiences, communities, and verticals. **[View all 90 niche platforms →](lists/niche-platforms.md)**
 
 | # | Name | Category | Primary Audience | Cost | DA/DR | Status | Verified | Submit |
 |---|------|----------|------------------|------|-------|--------|----------|--------|
@@ -240,17 +240,17 @@ Platforms tailored to specific audiences, communities, and verticals. **[View al
 | 12 | **TinyHunt** | Niche | Niche builders, indie makers, specialists | Free/Paid | 58 | 🟢 Live | 2027-01-01 | [Submit](https://tinyhunt.dev/) |
 | 13 | **Launch Vault** | Niche | Niche builders, indie makers, specialists | Free/Paid | 54 | 🟢 Live | 2027-01-01 | [Submit](https://www.launchvault.dev/) |
 | 14 | **ShipGrowth** | Niche | Niche builders, indie makers, specialists | Free/Paid | 54 | 🟢 Live | 2027-01-01 | [Submit](https://shipgrowth.dev/) |
-| 15 | **TheMicroSaaSDir** | Niche | Niche builders, indie makers, specialists | Free/Paid | 51 | 🟢 Live | 2027-01-01 | [Submit](https://themicrosaasdir.com/) |
-| 16 | **TheDevToolsDir** | Niche | Niche builders, indie makers, specialists | Free/Paid | 50 | 🟢 Live | 2027-01-01 | [Submit](https://thedevtoolsdir.com/) |
-| 17 | **LaunchBoard** | Niche | Niche builders, indie makers, specialists | Free/Paid | 49 | 🟢 Live | 2027-01-01 | [Submit](https://launchboard.dev) |
-| 18 | **MarsX** | Niche | Niche builders, indie makers, specialists | Free/Paid | 48 | 🟢 Live | 2027-01-01 | [Submit](https://marsx.dev/) |
-| 19 | **Micro SaaS Examples** | Niche | Niche builders, indie makers, specialists | Free/Paid | 48 | 🟢 Live | 2027-01-01 | [Submit](https://microsaasexamples.com) |
-| 20 | **DevTool** | Niche | Niche builders, indie makers, specialists | Free/Paid | 42 | 🟢 Live | 2027-01-01 | [Submit](https://devtool.io) |
-| 21 | **Made With ReactJS** | Niche | Niche builders, indie makers, specialists | Free/Paid | 42 | 🟢 Live | 2027-01-01 | [Submit](https://madewithreactjs.com/) |
-| 22 | **AwesomeIndie** | Niche | Niche builders, indie makers, specialists | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://awesomeindie.com) |
-| 23 | **CurateClick** | Niche | Niche builders, indie makers, specialists | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://curateclick.com/) |
-| 24 | **Dev Resources** | Niche | Niche builders, indie makers, specialists | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://devresourc.es/) |
-| 25 | **TheDevToolsList** | Niche | Niche builders, indie makers, specialists | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://thedevtoolslist.com/) |
+| 15 | **LaunchBoard** | Niche | Niche builders, indie makers, specialists | Free/Paid | 49 | 🟢 Live | 2027-01-01 | [Submit](https://launchboard.dev) |
+| 16 | **MarsX** | Niche | Niche builders, indie makers, specialists | Free/Paid | 48 | 🟢 Live | 2027-01-01 | [Submit](https://marsx.dev/) |
+| 17 | **Micro SaaS Examples** | Niche | Niche builders, indie makers, specialists | Free/Paid | 48 | 🟢 Live | 2027-01-01 | [Submit](https://microsaasexamples.com) |
+| 18 | **DevTool** | Niche | Niche builders, indie makers, specialists | Free/Paid | 42 | 🟢 Live | 2027-01-01 | [Submit](https://devtool.io) |
+| 19 | **Made With ReactJS** | Niche | Niche builders, indie makers, specialists | Free/Paid | 42 | 🟢 Live | 2027-01-01 | [Submit](https://madewithreactjs.com/) |
+| 20 | **AwesomeIndie** | Niche | Niche builders, indie makers, specialists | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://awesomeindie.com) |
+| 21 | **CurateClick** | Niche | Niche builders, indie makers, specialists | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://curateclick.com/) |
+| 22 | **Dev Resources** | Niche | Niche builders, indie makers, specialists | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://devresourc.es/) |
+| 23 | **UK Internet Directory** | Niche | Niche builders, indie makers, specialists | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://www.ukinternetdirectory.net/) |
+| 24 | **Fast Launch** | Niche | Niche builders, indie makers, specialists | Free/Paid | 40 | 🟢 Live | 2027-01-01 | [Submit](https://fastlaunch.dev/) |
+| 25 | **Made with Laravel** | Niche | Niche builders, indie makers, specialists | Free/Paid | 40 | 🟢 Live | 2027-01-01 | [Submit](https://madewithlaravel.com/) |
 
 ---
 

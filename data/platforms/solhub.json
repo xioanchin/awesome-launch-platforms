@@ -18,11 +18,11 @@
   "mcp_url": "https://mcp.solhub.work/mcp",
   "api_docs_url": null,
   "tips": "First 3 products listed free. Five-language interface, WeChat mini program live. Human-verified listings; organic ranking is not for sale.",
-  "status": "unverified",
-  "http_status": null,
-  "dns_ok": null,
-  "ssl_expires_at": null,
+  "status": "active",
+  "http_status": 200,
+  "dns_ok": true,
+  "ssl_expires_at": "2027-02-15",
   "open_pagerank": null,
   "consecutive_failures": 0,
-  "last_verified": null
+  "last_verified": "2027-01-01"
 }

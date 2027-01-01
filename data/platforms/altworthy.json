@@ -18,11 +18,11 @@
   "mcp_url": "https://altworthy.com/mcp",
   "api_docs_url": "https://altworthy.com/agents",
   "tips": "Submit a working product on its own domain. Sign in by email on the website or use OAuth for submit_product over MCP. Product checks apply. Paid placement is optional.",
-  "status": "unverified",
-  "http_status": null,
-  "dns_ok": null,
-  "ssl_expires_at": null,
+  "status": "active",
+  "http_status": 200,
+  "dns_ok": true,
+  "ssl_expires_at": "2027-02-26",
   "open_pagerank": null,
   "consecutive_failures": 0,
-  "last_verified": null
+  "last_verified": "2027-01-01"
 }
