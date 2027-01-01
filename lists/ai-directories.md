@@ -2,7 +2,7 @@
 
 > Full list of AI tool directories, agent hubs, and developer launch platforms sorted by live status and DA/DR.
 
-← [Back to Main README](../README.md) · **214 platforms** · *Updated 2027-01-01*
+← [Back to Main README](../README.md) · **215 platforms** · *Updated 2027-01-01*
 
 | # | Name | Tagline | Best For | Cost | DA/DR | Status | Verified | Submit |
 |---|------|---------|----------|------|-------|--------|----------|--------|
@@ -205,18 +205,19 @@
 | 197 | **AI Search** | AI Search AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://ai-search.io) |
 | 198 | **AI Tool NET** | AI Tool NET AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://www.aitoolnet.com/) |
 | 199 | **AI Tool Trek** | AI Tool Trek AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://aitooltrek.com/) |
-| 200 | **AI-Finder** | AI-Finder AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://ai-finder.net/) |
-| 201 | **ALL AI TOOLS .TECH DIRECTORY** | ALL AI TOOLS .TECH DIRECTORY AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://allaitools.tech/) |
-| 202 | **Cloudbooklet AI** | Cloudbooklet AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://www.cloudbooklet.net/) |
-| 203 | **DoMore** | DoMore AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://domore.ai/) |
-| 204 | **Easy With AI** | AI tools made easy | Beginner-friendly AI | Free | - | 🟡 Check | 2027-01-01 | [Submit](https://easywithai.com) |
-| 205 | **EveryDev.ai** | EveryDev.ai AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://www.everydev.ai) |
-| 206 | **Futurepedia** | The most comprehensive AI tools directory | Research, enterprise | Closed (public submit removed Oct 2026; last $497) | - | 🟡 Check | 2027-01-01 | [Submit](https://futurepedia.io) |
-| 207 | **MCP.so** | MCP.so AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://mcp.so) |
-| 208 | **Most Popular AI Tools** | Most Popular AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://mostpopularaitools.com) |
-| 209 | **OpenFuture AI** | OpenFuture AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://openfuture.ai/) |
-| 210 | **ScratchDB** | Directory of developer and AI tools with pricing checks and comparisons | Developer tools, AI tools, agent skills | Free / Fast-track $19 one-time | - | 🟡 Check | 2027-01-01 | [Submit](https://scratchdb.com/submit/) |
-| 211 | **There is an AI for That** | Directory of AI tools | All AI tools | Paid ($49-$437) | - | 🟡 Check | 2027-01-01 | [Submit](https://theresanaiforthat.com) |
-| 212 | **TiorAI** | AI tools directory with comparisons, a prompt library and a glossary | AI tools | Free | - | 🟡 Check | 2027-01-01 | [Submit](https://tiorai.com/submit/) |
-| 213 | **Toolify.ai** | Toolify.ai AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://www.toolify.ai) |
-| 214 | **Top AI Tools** | Ranking the best AI tools | Top-rated tools | Free | - | 🟡 Check | 2027-01-01 | [Submit](https://topai.tools) |
+| 200 | **AI Top** | Top-rated AI tools | Best AI tools | Free | - | 🟡 Check | 2027-01-01 | [Submit](https://aitop.io) |
+| 201 | **AI-Finder** | AI-Finder AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://ai-finder.net/) |
+| 202 | **ALL AI TOOLS .TECH DIRECTORY** | ALL AI TOOLS .TECH DIRECTORY AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://allaitools.tech/) |
+| 203 | **Cloudbooklet AI** | Cloudbooklet AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://www.cloudbooklet.net/) |
+| 204 | **DoMore** | DoMore AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://domore.ai/) |
+| 205 | **Easy With AI** | AI tools made easy | Beginner-friendly AI | Free | - | 🟡 Check | 2027-01-01 | [Submit](https://easywithai.com) |
+| 206 | **EveryDev.ai** | EveryDev.ai AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://www.everydev.ai) |
+| 207 | **Futurepedia** | The most comprehensive AI tools directory | Research, enterprise | Closed (public submit removed Oct 2026; last $497) | - | 🟡 Check | 2027-01-01 | [Submit](https://futurepedia.io) |
+| 208 | **MCP.so** | MCP.so AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://mcp.so) |
+| 209 | **Most Popular AI Tools** | Most Popular AI Tools AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://mostpopularaitools.com) |
+| 210 | **OpenFuture AI** | OpenFuture AI AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://openfuture.ai/) |
+| 211 | **ScratchDB** | Directory of developer and AI tools with pricing checks and comparisons | Developer tools, AI tools, agent skills | Free / Fast-track $19 one-time | - | 🟡 Check | 2027-01-01 | [Submit](https://scratchdb.com/submit/) |
+| 212 | **There is an AI for That** | Directory of AI tools | All AI tools | Paid ($49-$437) | - | 🟡 Check | 2027-01-01 | [Submit](https://theresanaiforthat.com) |
+| 213 | **TiorAI** | AI tools directory with comparisons, a prompt library and a glossary | AI tools | Free | - | 🟡 Check | 2027-01-01 | [Submit](https://tiorai.com/submit/) |
+| 214 | **Toolify.ai** | Toolify.ai AI tools and product directory | AI tools, agents, and developer apps | Free/Paid | - | 🟡 Check | 2027-01-01 | [Submit](https://www.toolify.ai) |
+| 215 | **Top AI Tools** | Ranking the best AI tools | Top-rated tools | Free | - | 🟡 Check | 2027-01-01 | [Submit](https://topai.tools) |

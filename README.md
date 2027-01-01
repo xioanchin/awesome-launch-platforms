@@ -2,13 +2,13 @@
 
 > A curated, health-checked list of 1,000+ launch platforms, startup directories, and Product Hunt alternatives to launch your SaaS, promote a startup, or submit your AI and developer tool.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Platforms](https://img.shields.io/badge/Platforms-1253-blue) ![Verified Live](https://img.shields.io/badge/Verified%20Live-1018-brightgreen) ![MCP%20%2F%20API%20Ready](https://img.shields.io/badge/MCP%20%2F%20API%20Ready-12-purple) [![Follow Founder on X](https://img.shields.io/badge/X-@azy7o6-black?logo=x)](https://x.com/azy7o6)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Platforms](https://img.shields.io/badge/Platforms-1253-blue) ![Verified Live](https://img.shields.io/badge/Verified%20Live-1017-brightgreen) ![MCP%20%2F%20API%20Ready](https://img.shields.io/badge/MCP%20%2F%20API%20Ready-12-purple) [![Follow Founder on X](https://img.shields.io/badge/X-@azy7o6-black?logo=x)](https://x.com/azy7o6)
 
 > **Found this list useful?** Star this repo and follow the founder on X ([@azy7o6](https://x.com/azy7o6)) as a way of giving back.
 
 Every entry is stored as structured JSON in [`data/platforms/`](data/platforms/) so pull requests never conflict, dead links get flagged automatically by GitHub Actions, and tools can consume this dataset directly.
 
-> **Live Health Snapshot (2027-01-01):** **1253** total platforms · **1018** live (200 OK) · **203** WAF/check · **32** offline/paused
+> **Live Health Snapshot (2027-01-01):** **1253** total platforms · **1017** live (200 OK) · **203** WAF/check · **33** offline/paused
 
 > Maintained as an open dataset by Team FutureStack. For the full 2026 breakdown, DR comparisons, and 7-day rollout plan, see the [17 Best Launch Directories & Platforms for AI & SaaS (2026)](https://www.usefuturestack.com/blog/product-launch-platforms).
 
@@ -17,10 +17,10 @@ Every entry is stored as structured JSON in [`data/platforms/`](data/platforms/)
 | Category | Count | Full List |
 |---|---|---|
 | Core Launch Platforms (Tier 1) | 5 | [Jump below](#tier-1-core-launch-platforms) |
-| Startup Directories & Launch Platforms | 912 | [Browse all 912 in lists/startup-directories.md](lists/startup-directories.md) |
-| AI Tool Directories & Launch Platforms | 214 | [Browse all 214 in lists/ai-directories.md](lists/ai-directories.md) |
+| Startup Directories & Launch Platforms | 910 | [Browse all 910 in lists/startup-directories.md](lists/startup-directories.md) |
+| AI Tool Directories & Launch Platforms | 215 | [Browse all 215 in lists/ai-directories.md](lists/ai-directories.md) |
 | Niche & Specialized Platforms | 90 | [Browse all 90 in lists/niche-platforms.md](lists/niche-platforms.md) |
-| Offline / Paused Platforms | 32 | [View archived/offline in lists/offline.md](lists/offline.md) |
+| Offline / Paused Platforms | 33 | [View archived/offline in lists/offline.md](lists/offline.md) |
 
 ## Table of Contents
 
@@ -104,7 +104,7 @@ Essential launch platforms and Product Hunt alternatives covering daily leaderbo
 
 ## Tier 2: Top 50 Startup Directories & Launch Platforms
 
-Tech startup directories, startup listing websites, and SaaS review platforms sorted by live status and DA/DR. **[View all 912 startup directories →](lists/startup-directories.md)**
+Tech startup directories, startup listing websites, and SaaS review platforms sorted by live status and DA/DR. **[View all 910 startup directories →](lists/startup-directories.md)**
 
 | # | Name | Tagline | Cost | DA/DR | Status | Verified | Type | Submit |
 |---|------|---------|------|-------|--------|----------|------|--------|
@@ -163,7 +163,7 @@ Tech startup directories, startup listing websites, and SaaS review platforms so
 
 ## Tier 3: Top 50 AI Tool Directories & Launch Platforms
 
-Specialized platforms to submit your AI tool, agent, or developer app sorted by live status and DA/DR. **[View all 214 AI directories →](lists/ai-directories.md)**
+Specialized platforms to submit your AI tool, agent, or developer app sorted by live status and DA/DR. **[View all 215 AI directories →](lists/ai-directories.md)**
 
 | # | Name | Tagline | Best For | Cost | DA/DR | Status | Verified | Submit |
 |---|------|---------|----------|------|-------|--------|----------|--------|
@@ -236,21 +236,21 @@ Platforms tailored to specific audiences, communities, and verticals. **[View al
 | 8 | **Unmatched Style** | Niche | Niche builders, indie makers, specialists | Free/Paid | 62 | 🟢 Live | 2027-01-01 | [Submit](https://unmatchedstyle.com/) |
 | 9 | **Launch Streak** | Niche | Niche builders, indie makers, specialists | Free/Paid | 60 | 🟢 Live | 2027-01-01 | [Submit](https://launchstreak.dev/) |
 | 10 | **LemonLaunch** | Niche | Niche builders, indie makers, specialists | Free/Paid | 60 | 🟢 Live | 2027-01-01 | [Submit](https://lemonlaunch.dev/) |
-| 11 | **IndieLineup** | Niche | Niche builders, indie makers, specialists | Free/Paid | 59 | 🟢 Live | 2027-01-01 | [Submit](https://indielineup.com/) |
-| 12 | **TinyHunt** | Niche | Niche builders, indie makers, specialists | Free/Paid | 58 | 🟢 Live | 2027-01-01 | [Submit](https://tinyhunt.dev/) |
-| 13 | **Launch Vault** | Niche | Niche builders, indie makers, specialists | Free/Paid | 54 | 🟢 Live | 2027-01-01 | [Submit](https://www.launchvault.dev/) |
-| 14 | **ShipGrowth** | Niche | Niche builders, indie makers, specialists | Free/Paid | 54 | 🟢 Live | 2027-01-01 | [Submit](https://shipgrowth.dev/) |
-| 15 | **LaunchBoard** | Niche | Niche builders, indie makers, specialists | Free/Paid | 49 | 🟢 Live | 2027-01-01 | [Submit](https://launchboard.dev) |
-| 16 | **MarsX** | Niche | Niche builders, indie makers, specialists | Free/Paid | 48 | 🟢 Live | 2027-01-01 | [Submit](https://marsx.dev/) |
-| 17 | **Micro SaaS Examples** | Niche | Niche builders, indie makers, specialists | Free/Paid | 48 | 🟢 Live | 2027-01-01 | [Submit](https://microsaasexamples.com) |
-| 18 | **DevTool** | Niche | Niche builders, indie makers, specialists | Free/Paid | 42 | 🟢 Live | 2027-01-01 | [Submit](https://devtool.io) |
-| 19 | **Made With ReactJS** | Niche | Niche builders, indie makers, specialists | Free/Paid | 42 | 🟢 Live | 2027-01-01 | [Submit](https://madewithreactjs.com/) |
-| 20 | **AwesomeIndie** | Niche | Niche builders, indie makers, specialists | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://awesomeindie.com) |
-| 21 | **CurateClick** | Niche | Niche builders, indie makers, specialists | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://curateclick.com/) |
-| 22 | **Dev Resources** | Niche | Niche builders, indie makers, specialists | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://devresourc.es/) |
-| 23 | **UK Internet Directory** | Niche | Niche builders, indie makers, specialists | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://www.ukinternetdirectory.net/) |
-| 24 | **Fast Launch** | Niche | Niche builders, indie makers, specialists | Free/Paid | 40 | 🟢 Live | 2027-01-01 | [Submit](https://fastlaunch.dev/) |
-| 25 | **Made with Laravel** | Niche | Niche builders, indie makers, specialists | Free/Paid | 40 | 🟢 Live | 2027-01-01 | [Submit](https://madewithlaravel.com/) |
+| 11 | **TinyHunt** | Niche | Niche builders, indie makers, specialists | Free/Paid | 58 | 🟢 Live | 2027-01-01 | [Submit](https://tinyhunt.dev/) |
+| 12 | **Launch Vault** | Niche | Niche builders, indie makers, specialists | Free/Paid | 54 | 🟢 Live | 2027-01-01 | [Submit](https://www.launchvault.dev/) |
+| 13 | **ShipGrowth** | Niche | Niche builders, indie makers, specialists | Free/Paid | 54 | 🟢 Live | 2027-01-01 | [Submit](https://shipgrowth.dev/) |
+| 14 | **LaunchBoard** | Niche | Niche builders, indie makers, specialists | Free/Paid | 49 | 🟢 Live | 2027-01-01 | [Submit](https://launchboard.dev) |
+| 15 | **MarsX** | Niche | Niche builders, indie makers, specialists | Free/Paid | 48 | 🟢 Live | 2027-01-01 | [Submit](https://marsx.dev/) |
+| 16 | **Micro SaaS Examples** | Niche | Niche builders, indie makers, specialists | Free/Paid | 48 | 🟢 Live | 2027-01-01 | [Submit](https://microsaasexamples.com) |
+| 17 | **DevTool** | Niche | Niche builders, indie makers, specialists | Free/Paid | 42 | 🟢 Live | 2027-01-01 | [Submit](https://devtool.io) |
+| 18 | **Made With ReactJS** | Niche | Niche builders, indie makers, specialists | Free/Paid | 42 | 🟢 Live | 2027-01-01 | [Submit](https://madewithreactjs.com/) |
+| 19 | **AwesomeIndie** | Niche | Niche builders, indie makers, specialists | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://awesomeindie.com) |
+| 20 | **CurateClick** | Niche | Niche builders, indie makers, specialists | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://curateclick.com/) |
+| 21 | **Dev Resources** | Niche | Niche builders, indie makers, specialists | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://devresourc.es/) |
+| 22 | **UK Internet Directory** | Niche | Niche builders, indie makers, specialists | Free/Paid | 41 | 🟢 Live | 2027-01-01 | [Submit](https://www.ukinternetdirectory.net/) |
+| 23 | **Fast Launch** | Niche | Niche builders, indie makers, specialists | Free/Paid | 40 | 🟢 Live | 2027-01-01 | [Submit](https://fastlaunch.dev/) |
+| 24 | **Made with Laravel** | Niche | Niche builders, indie makers, specialists | Free/Paid | 40 | 🟢 Live | 2027-01-01 | [Submit](https://madewithlaravel.com/) |
+| 25 | **DevHub** | Niche | Niche builders, indie makers, specialists | Free/Paid | 38 | 🟢 Live | 2027-01-01 | [Submit](https://devhub.best/) |
 
 ---
 
