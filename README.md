@@ -51,6 +51,7 @@ Essential launch platforms and Product Hunt alternatives covering daily leaderbo
 - **SEO Authority**: DA/DR 86
 - **Submission Link**: [https://producthunt.com/launch](https://producthunt.com/launch)
 - **Tips**: Launch on Tuesday-Thursday 12:01 AM PT. Engage with every comment. Quality matters more than speed.
+- [Feedvote](https://feedvote.app) - Public customer feedback boards, roadmaps, and changelogs with RSS feeds to engage launch users.
 
 ### FutureStack
 - **Status**: 🟢 Live · **Type**: Manual
