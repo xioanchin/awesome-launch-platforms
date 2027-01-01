@@ -1,0 +1,15 @@
+{
+  "name": "Rocket Sloth Launch",
+  "slug": "rocket-sloth-launch",
+  "tier": "tier-4",
+  "tagline": "Free directory for public web apps, games and tools built with AI coding tools.",
+  "category": "Vibe-coded apps and games",
+  "primary_audience": "Makers of web apps, games and tools built with AI coding tools",
+  "mau": "Unknown",
+  "cost": "Free",
+  "url": "https://rocketsloth.ai/launch",
+  "submit_url": "https://rocketsloth.ai/launch/submit",
+  "submission_type": "manual",
+  "tips": "Submit a working public HTTPS link for automated review. A screenshot is optional.",
+  "status": "unverified"
+}
