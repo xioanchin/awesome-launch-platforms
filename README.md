@@ -2,13 +2,13 @@
 
 > A curated, health-checked list of 1,000+ launch platforms, startup directories, and Product Hunt alternatives to launch your SaaS, promote a startup, or submit your AI and developer tool.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Platforms](https://img.shields.io/badge/Platforms-1252-blue) ![Verified Live](https://img.shields.io/badge/Verified%20Live-1027-brightgreen) ![MCP%20%2F%20API%20Ready](https://img.shields.io/badge/MCP%20%2F%20API%20Ready-12-purple) [![Follow Founder on X](https://img.shields.io/badge/X-@azy7o6-black?logo=x)](https://x.com/azy7o6)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Platforms](https://img.shields.io/badge/Platforms-1252-blue) ![Verified Live](https://img.shields.io/badge/Verified%20Live-1030-brightgreen) ![MCP%20%2F%20API%20Ready](https://img.shields.io/badge/MCP%20%2F%20API%20Ready-12-purple) [![Follow Founder on X](https://img.shields.io/badge/X-@azy7o6-black?logo=x)](https://x.com/azy7o6)
 
 > **Found this list useful?** Star this repo and follow the founder on X ([@azy7o6](https://x.com/azy7o6)) as a way of giving back.
 
 Every entry is stored as structured JSON in [`data/platforms/`](data/platforms/) so pull requests never conflict, dead links get flagged automatically by GitHub Actions, and tools can consume this dataset directly.
 
-> **Live Health Snapshot (2027-01-02):** **1252** total platforms · **1027** live (200 OK) · **196** WAF/check · **29** offline/paused
+> **Live Health Snapshot (2027-01-02):** **1252** total platforms · **1030** live (200 OK) · **193** WAF/check · **29** offline/paused
 
 > Maintained as an open dataset by Team FutureStack. For the full 2026 breakdown, DR comparisons, and 7-day rollout plan, see the [17 Best Launch Directories & Platforms for AI & SaaS (2026)](https://www.usefuturestack.com/blog/product-launch-platforms).
 
