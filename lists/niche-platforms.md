@@ -2,7 +2,7 @@
 
 > Full list of niche communities, vertical directories, and specialized launch platforms sorted by live status and DA/DR.
 
-← [Back to Main README](../README.md) · **90 platforms** · *Updated 2027-01-01*
+← [Back to Main README](../README.md) · **90 platforms** · *Updated 2027-01-02*
 
 | # | Name | Category | Primary Audience | Cost | DA/DR | Status | Verified | Submit |
 |---|------|----------|------------------|------|-------|--------|----------|--------|

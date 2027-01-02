@@ -2,7 +2,7 @@
 
 > Full list of AI tool directories, agent hubs, and developer launch platforms sorted by live status and DA/DR.
 
-← [Back to Main README](../README.md) · **215 platforms** · *Updated 2027-01-01*
+← [Back to Main README](../README.md) · **215 platforms** · *Updated 2027-01-02*
 
 | # | Name | Tagline | Best For | Cost | DA/DR | Status | Verified | Submit |
 |---|------|---------|----------|------|-------|--------|----------|--------|

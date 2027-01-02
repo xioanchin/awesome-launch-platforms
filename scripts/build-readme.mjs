@@ -491,7 +491,9 @@ async function main() {
 
     const readme = buildReadme(platforms);
     await fs.writeFile(README_PATH, readme, "utf8");
-    console.log(`Generated ${README_PATH} and category files in ${LISTS_DIR}`);
+    const indexPath = path.join(ROOT, "data", "directories.json");
+    await fs.writeFile(indexPath, JSON.stringify(platforms), "utf8");
+    console.log(`Generated ${README_PATH}, ${indexPath}, and category files in ${LISTS_DIR}`);
   }
 }
 

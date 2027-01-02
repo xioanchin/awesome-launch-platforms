@@ -2,7 +2,7 @@
 
 > Full list of tech startup directories, startup listing websites, and SaaS review platforms sorted by live status and DA/DR.
 
-← [Back to Main README](../README.md) · **910 platforms** · *Updated 2027-01-01*
+← [Back to Main README](../README.md) · **910 platforms** · *Updated 2027-01-02*
 
 | # | Name | Tagline | Cost | DA/DR | Status | Verified | Type | Submit |
 |---|------|---------|------|-------|--------|----------|------|--------|

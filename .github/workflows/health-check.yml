@@ -40,7 +40,7 @@ jobs:
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/platforms README.md lists
+            git add data/platforms data/directories.json README.md lists
             git commit -m "chore: update platform health checks and README"
             git push
           else

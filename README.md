@@ -8,7 +8,7 @@
 
 Every entry is stored as structured JSON in [`data/platforms/`](data/platforms/) so pull requests never conflict, dead links get flagged automatically by GitHub Actions, and tools can consume this dataset directly.
 
-> **Live Health Snapshot (2027-01-01):** **1253** total platforms · **1017** live (200 OK) · **203** WAF/check · **33** offline/paused
+> **Live Health Snapshot (2027-01-02):** **1253** total platforms · **1017** live (200 OK) · **203** WAF/check · **33** offline/paused
 
 > Maintained as an open dataset by Team FutureStack. For the full 2026 breakdown, DR comparisons, and 7-day rollout plan, see the [17 Best Launch Directories & Platforms for AI & SaaS (2026)](https://www.usefuturestack.com/blog/product-launch-platforms).
 
@@ -336,4 +336,4 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 
 **Happy Launching! 🎉**
 
-*Last Generated: 2027-01-01 · Do not edit README.md directly; edit JSON files in `data/platforms/` and run `npm run build`.*
+*Last Generated: 2027-01-02 · Do not edit README.md directly; edit JSON files in `data/platforms/` and run `npm run build`.*

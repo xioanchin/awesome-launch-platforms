@@ -2,7 +2,7 @@
 
 > Platforms that failed 3 consecutive automated health checks and are paused until they recover.
 
-← [Back to Main README](../README.md) · **33 platforms** · *Updated 2027-01-01*
+← [Back to Main README](../README.md) · **33 platforms** · *Updated 2027-01-02*
 
 | # | Name | Tagline | Cost | DA/DR | Status | Verified | Type | Submit |
 |---|------|---------|------|-------|--------|----------|------|--------|
